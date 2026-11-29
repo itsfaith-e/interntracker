@@ -1,5 +1,12 @@
 [
   {
+    "timestamp": "2026-11-29T01:53:56.532503+00:00",
+    "brands_checked": 247,
+    "new_jobs_found": 0,
+    "errors": [],
+    "new_jobs": []
+  },
+  {
     "timestamp": "2026-11-28T20:46:08.402398+00:00",
     "brands_checked": 247,
     "new_jobs_found": 0,
@@ -8469,29 +8476,6 @@
         "brand": "Later",
         "title": "Social Media Content Coordinator Co-op - Corporate Marketing",
         "url": "https://job-boards.greenhouse.io/later/jobs/8885717002"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-13T10:55:14.053599+00:00",
-    "brands_checked": 247,
-    "new_jobs_found": 3,
-    "errors": [],
-    "new_jobs": [
-      {
-        "brand": "Airbnb",
-        "title": "Market Manager, DACH",
-        "url": "https://careers.airbnb.com/positions/8272848?gh_jid=8272848"
-      },
-      {
-        "brand": "Airbnb",
-        "title": "Market Manager, Spain (Hotels)",
-        "url": "https://careers.airbnb.com/positions/8272923?gh_jid=8272923"
-      },
-      {
-        "brand": "CASETiFY",
-        "title": "Influencer Marketing Intern",
-        "url": "https://job-boards.greenhouse.io/casetify/jobs/6222849004"
       }
     ]
   }
