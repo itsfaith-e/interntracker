@@ -1,5 +1,93 @@
 [
   {
+    "timestamp": "2026-11-30T23:33:23.344874+00:00",
+    "brands_checked": 247,
+    "new_jobs_found": 16,
+    "errors": [],
+    "new_jobs": [
+      {
+        "brand": "Kering",
+        "title": "GINORI 1735 - Order Management & Logistics Intern",
+        "url": "https://www.kering.com/en/talent/job-offers/en/talent/job-offers/europe/ginori-1735-order-management-logistics-intern/"
+      },
+      {
+        "brand": "Maison Margiela",
+        "title": "Intern Orlatura",
+        "url": "https://careers.otb.net/search/?createNewAlert=false&q=intern/job/Pianezze-Intern-Orlatura/1378611457/"
+      },
+      {
+        "brand": "Balmain",
+        "title": "Internship (5)",
+        "url": "https://balmain-career.talent-soft.com/job/list-of-jobs.aspx?page=1&LCID=2057/job/list-of-jobs.aspx?changefacet=1&facet_Contract=2533"
+      },
+      {
+        "brand": "Coty",
+        "title": "Summer/Fall 2027 Electro-Mechanical Engineer Co-Op",
+        "url": "https://careers.coty.com/go/Internships-&-Apprenticeships/8766001/job/Hunt-Valley-SummerFall-2027-Electro-Mechanical-Engineer-Co-Op-MD-21030-2005/1423127733/"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Account Executive, Enterprise, Irish Market ",
+        "url": "https://stripe.com/jobs/search?gh_jid=8420599"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Customer Success Advisor",
+        "url": "https://stripe.com/jobs/search?gh_jid=8404140"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Integration Reliability Engineer, Payment Intelligence",
+        "url": "https://stripe.com/jobs/search?gh_jid=8429801"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Payments Fraud Investigator",
+        "url": "https://stripe.com/jobs/search?gh_jid=8329721"
+      },
+      {
+        "brand": "Robinhood",
+        "title": "Crypto Operations Specialist",
+        "url": "https://boards.greenhouse.io/robinhood/jobs/8417407?t=gh_src=&gh_jid=8417407"
+      },
+      {
+        "brand": "Robinhood",
+        "title": "Physical Security Operations Lead",
+        "url": "https://boards.greenhouse.io/robinhood/jobs/8430351?t=gh_src=&gh_jid=8430351"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Assistant Service Manager, Highland Park",
+        "url": "https://lucidmotors.com/careers/search/5311706007?gh_jid=5311706007"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Service Manager, Highland Park",
+        "url": "https://lucidmotors.com/careers/search/5311704007?gh_jid=5311704007"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Sr. Prototype Driver, Vehicle Test",
+        "url": "https://lucidmotors.com/careers/search/5297202007?gh_jid=5297202007"
+      },
+      {
+        "brand": "Apple",
+        "title": "DFM Intern",
+        "url": "https://jobs.apple.com/en-us/search?team=Internships-STDNT-INTRN/en-us/details/200696483-3715/dfm-intern?team=STDNT"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Engineering Manager, Engineering Trust",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5492812008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "IT Support Engineer ",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5487287008"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-11-30T10:19:53.411549+00:00",
     "brands_checked": 247,
     "new_jobs_found": 3,
@@ -8265,49 +8353,6 @@
         "brand": "Anthropic",
         "title": "Member of Editorial Staff, Economics & Policy",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5446581008"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-14T12:59:04.959999+00:00",
-    "brands_checked": 247,
-    "new_jobs_found": 7,
-    "errors": [],
-    "new_jobs": [
-      {
-        "brand": "Kering",
-        "title": "BOTTEGA VENETA - C&B Intern",
-        "url": "https://www.kering.com/en/talent/job-offers/en/talent/job-offers/asia/bottega-veneta-cb-intern/"
-      },
-      {
-        "brand": "Jacquemus",
-        "title": "PERMANENT CONTRACT PART TIME - OPERATIONS ASSOCIATE - LOS ANGELES - CENTURY CITYOn-site\u00a0\u2014Permanent Contract Part TimeLos Angeles, Bloogmindale's Century City",
-        "url": "https://jobs.eu.lever.co/jacquemus/d9c3c3fa-0e5f-4a01-b56f-8263314e2ec6"
-      },
-      {
-        "brand": "Jacquemus",
-        "title": "PERMANENT CONTRACT PART TIME - OPERATIONS ASSOCIATE - MIAMI - DESIGN DISTRICTOn-site\u00a0\u2014Permanent Contract Part TimeMiami, Design District",
-        "url": "https://jobs.eu.lever.co/jacquemus/36dbf517-26e5-4243-9081-a00f4f44699a"
-      },
-      {
-        "brand": "Hasbro",
-        "title": "Assoc Digital Producer",
-        "url": "https://job-boards.greenhouse.io/hasbro/jobs/4451162009"
-      },
-      {
-        "brand": "Stripe",
-        "title": "Software Engineer, Storage Integrations",
-        "url": "https://stripe.com/jobs/search?gh_jid=8231178"
-      },
-      {
-        "brand": "Anthropic",
-        "title": "IT Support Engineer",
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5439526008"
-      },
-      {
-        "brand": "Anthropic",
-        "title": "Recruiter, G&A",
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5449885008"
       }
     ]
   }
