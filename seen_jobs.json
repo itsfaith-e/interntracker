@@ -8280,7 +8280,7 @@
     "category": "Fashion Tech",
     "role_type": "Other",
     "first_seen": "2026-07-01T00:24:05.129917+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "CASETiFY::6019648004": {
     "id": "CASETiFY::6019648004",
@@ -13439,7 +13439,7 @@
     "category": "Creative Tech",
     "role_type": "Other",
     "first_seen": "2026-07-01T09:08:59.950055+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Figma::5802956004": {
     "id": "Figma::5802956004",
@@ -52588,7 +52588,7 @@
     "category": "Consumer Apps",
     "role_type": "Other",
     "first_seen": "2026-07-30T09:18:01.824195+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Kering::pomellatoprintern": {
     "id": "Kering::pomellatoprintern",
@@ -56691,7 +56691,7 @@
     "category": "Entertainment",
     "role_type": "Other",
     "first_seen": "2026-08-13T22:44:50.026988+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Letterboxd::associateinvestigatortrustandsafety": {
     "id": "Letterboxd::associateinvestigatortrustandsafety",
@@ -56713,7 +56713,7 @@
     "category": "Entertainment",
     "role_type": "Other",
     "first_seen": "2026-08-13T22:44:50.028187+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Airbnb::8128736": {
     "id": "Airbnb::8128736",
@@ -60816,7 +60816,7 @@
     "category": "Consumer Apps",
     "role_type": "Other",
     "first_seen": "2026-08-26T10:38:30.985223+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "The Trade Desk::5221004007": {
     "id": "The Trade Desk::5221004007",
@@ -71442,7 +71442,7 @@
     "category": "Productivity",
     "role_type": "Software Engineering",
     "first_seen": "2026-09-24T22:06:14.906327+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Stripe::8230300": {
     "id": "Stripe::8230300",
@@ -83652,7 +83652,7 @@
     "category": "Consumer Apps",
     "role_type": "Other",
     "first_seen": "2026-10-30T00:13:23.342448+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Stripe::8329743": {
     "id": "Stripe::8329743",
@@ -90230,7 +90230,7 @@
     "category": "Luxury Fashion",
     "role_type": "Marketing",
     "first_seen": "2026-11-18T17:51:42.135670+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Coty::globalbianalyticsinternship": {
     "id": "Coty::globalbianalyticsinternship",
@@ -90967,7 +90967,7 @@
     "category": "Creative Tech",
     "role_type": "Other",
     "first_seen": "2026-11-20T04:12:20.629561+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Airbnb::8231431": {
     "id": "Airbnb::8231431",
@@ -92441,7 +92441,7 @@
     "category": "Entertainment",
     "role_type": "Other",
     "first_seen": "2026-11-25T09:01:13.971542+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Stripe::8411217": {
     "id": "Stripe::8411217",
@@ -93101,6 +93101,39 @@
     "category": "Consumer Apps",
     "role_type": "Software Engineering",
     "first_seen": "2026-11-27T21:56:06.335429+00:00",
+    "status": "open"
+  },
+  "Kering::qeelinmarcomintern": {
+    "id": "Kering::qeelinmarcomintern",
+    "brand": "Kering",
+    "title": "QEELIN_Marcom Intern",
+    "location": "See posting",
+    "url": "https://www.kering.com/en/talent/job-offers/en/talent/job-offers/asia/qeelin_marcom-intern/",
+    "category": "Luxury Fashion",
+    "role_type": "Other",
+    "first_seen": "2026-11-30T10:19:56.615500+00:00",
+    "status": "open"
+  },
+  "Stripe::8364864": {
+    "id": "Stripe::8364864",
+    "brand": "Stripe",
+    "title": "Legal Entity Controller",
+    "location": "Bangalore",
+    "url": "https://stripe.com/jobs/search?gh_jid=8364864",
+    "category": "Consumer Apps",
+    "role_type": "Other",
+    "first_seen": "2026-11-30T10:22:28.912999+00:00",
+    "status": "open"
+  },
+  "Lucid Motors::5306595007": {
+    "id": "Lucid Motors::5306595007",
+    "brand": "Lucid Motors",
+    "title": "Integrated Content & Communications Intern",
+    "location": "Amsterdam, NH",
+    "url": "https://lucidmotors.com/careers/search/5306595007?gh_jid=5306595007",
+    "category": "Automotive",
+    "role_type": "Marketing",
+    "first_seen": "2026-11-30T10:22:47.511466+00:00",
     "status": "open"
   }
 }

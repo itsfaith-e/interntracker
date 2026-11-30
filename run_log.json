@@ -1,5 +1,28 @@
 [
   {
+    "timestamp": "2026-11-30T10:19:53.411549+00:00",
+    "brands_checked": 247,
+    "new_jobs_found": 3,
+    "errors": [],
+    "new_jobs": [
+      {
+        "brand": "Kering",
+        "title": "QEELIN_Marcom Intern",
+        "url": "https://www.kering.com/en/talent/job-offers/en/talent/job-offers/asia/qeelin_marcom-intern/"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Legal Entity Controller",
+        "url": "https://stripe.com/jobs/search?gh_jid=8364864"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Integrated Content & Communications Intern",
+        "url": "https://lucidmotors.com/careers/search/5306595007?gh_jid=5306595007"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-11-30T01:08:59.140363+00:00",
     "brands_checked": 247,
     "new_jobs_found": 0,
@@ -8285,39 +8308,6 @@
         "brand": "Anthropic",
         "title": "Recruiter, G&A",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5449885008"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-14T07:12:40.945324+00:00",
-    "brands_checked": 247,
-    "new_jobs_found": 5,
-    "errors": [],
-    "new_jobs": [
-      {
-        "brand": "Letterboxd",
-        "title": "Audio Production Associate",
-        "url": "https://www.linkedin.com/jobs/view/audio-production-associate-at-sourcebooks-4479238835?position=49&pageNum=0&refId=ckh2cCpjVBWah4HT77vQDw%3D%3D&trackingId=tMkCi%2BexqV6eR1Y2F19yWQ%3D%3D"
-      },
-      {
-        "brand": "Anthropic",
-        "title": "Developer Relations Manager, Claude Platform",
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5367562008"
-      },
-      {
-        "brand": "Anthropic",
-        "title": "Engineering Manager, Claude Platform",
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5378643008"
-      },
-      {
-        "brand": "Anthropic",
-        "title": "Staff+ Software Engineer, Platform Acceleration ",
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5451889008"
-      },
-      {
-        "brand": "CASETiFY",
-        "title": "Marketing Intern (Shenzhen)",
-        "url": "https://job-boards.greenhouse.io/casetify/jobs/5731880004"
       }
     ]
   }
