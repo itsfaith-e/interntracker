@@ -1,5 +1,188 @@
 [
   {
+    "timestamp": "2026-12-02T12:55:42.460047+00:00",
+    "brands_checked": 247,
+    "new_jobs_found": 35,
+    "errors": [],
+    "new_jobs": [
+      {
+        "brand": "Kering",
+        "title": "BOTTEGA VENETA Ready To Wear Collection Merchandising Intern (Curricular Internship)",
+        "url": "https://www.kering.com/en/talent/job-offers/en/talent/job-offers/europe/bottega-veneta-ready-to-wear-collection-merchandising-intern-curricular-internship/"
+      },
+      {
+        "brand": "Maison Margiela",
+        "title": "Shoes Designer Intern - MARCH 2027",
+        "url": "https://careers.otb.net/search/?createNewAlert=false&q=intern/job/Paris-Shoes-Designer-Intern-MARCH-2027/1377843357/"
+      },
+      {
+        "brand": "Coty",
+        "title": "Prestige Marketing Education Intern",
+        "url": "https://careers.coty.com/go/Internships-&-Apprenticeships/8766001/job/Amsterdam-Prestige-Marketing-Education-Intern-NH-1028VA/1462314133/"
+      },
+      {
+        "brand": "Coty",
+        "title": "Information Security and IT Compliance Intern",
+        "url": "https://careers.coty.com/go/Internships-&-Apprenticeships/8766001/job/Amsterdam-Information-Security-and-IT-Compliance-Intern-NH-1082VA/1462317133/"
+      },
+      {
+        "brand": "Coty",
+        "title": "Intern Business Analyst",
+        "url": "https://careers.coty.com/go/Internships-&-Apprenticeships/8766001/job/Amsterdam-Intern-Business-Analyst-NH-1082VA/1462296933/"
+      },
+      {
+        "brand": "Shark Beauty",
+        "title": "Spring 2027: HR Operations & AI InternNeedham, MA12/01/2026",
+        "url": "https://careers.sharkninja.com/search-jobs/intern/47204/1/job/needham/spring-2027-hr-operations-and-ai-intern/47204/104044733232"
+      },
+      {
+        "brand": "Shark Beauty",
+        "title": "Applied AI & Analytics InternNeedham, MA12/01/2026",
+        "url": "https://careers.sharkninja.com/search-jobs/intern/47204/1/job/needham/applied-ai-and-analytics-intern/47204/104044721568"
+      },
+      {
+        "brand": "Airbnb",
+        "title": "Legal Intern, General Counsel",
+        "url": "https://careers.airbnb.com/positions/8431597?gh_jid=8431597"
+      },
+      {
+        "brand": "Airbnb",
+        "title": "Legal Intern, Privacy",
+        "url": "https://careers.airbnb.com/positions/8431495?gh_jid=8431495"
+      },
+      {
+        "brand": "Duolingo",
+        "title": "Director of Learning Design, Language Learning",
+        "url": "https://careers.duolingo.com/jobs/8967441002?gh_jid=8967441002"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Americas Field Marketing, Velocity",
+        "url": "https://stripe.com/jobs/search?gh_jid=8332884"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Product Operations Manager",
+        "url": "https://stripe.com/jobs/search?gh_jid=8435342"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Renewals Specialist",
+        "url": "https://stripe.com/jobs/search?gh_jid=8432344"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Sales Manager, Tax",
+        "url": "https://stripe.com/jobs/search?gh_jid=8411219"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Staff Product Manager, Experimental Projects",
+        "url": "https://stripe.com/jobs/search?gh_jid=8422270"
+      },
+      {
+        "brand": "Robinhood",
+        "title": "Financial Analyst Intern (Summer 2027)",
+        "url": "https://boards.greenhouse.io/robinhood/jobs/8430220?t=gh_src=&gh_jid=8430220"
+      },
+      {
+        "brand": "Robinhood",
+        "title": "Internal Communications Intern (Summer 2027)",
+        "url": "https://boards.greenhouse.io/robinhood/jobs/8412429?t=gh_src=&gh_jid=8412429"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Director, Global Electrical, Wiring & ADAS Components, Supplier Industrialization",
+        "url": "https://lucidmotors.com/careers/search/5312870007?gh_jid=5312870007"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Intern, IT Infrastructure, Summer 2027",
+        "url": "https://lucidmotors.com/careers/search/5290758007?gh_jid=5290758007"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Sales Operations Intern",
+        "url": "https://lucidmotors.com/careers/search/5306666007?gh_jid=5306666007"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Service Technician, Roswell (1st shift)",
+        "url": "https://lucidmotors.com/careers/search/5313688007?gh_jid=5313688007"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Sr. Service Technician Roswell, 1st shift",
+        "url": "https://lucidmotors.com/careers/search/5313728007?gh_jid=5313728007"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Sr. Service Technician, Roswell (2nd Shift)",
+        "url": "https://lucidmotors.com/careers/search/5313727007?gh_jid=5313727007"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Studio Associate",
+        "url": "https://lucidmotors.com/careers/search/5311836007?gh_jid=5311836007"
+      },
+      {
+        "brand": "Apple",
+        "title": "Analog/Custom Design Automation Intern (m/f/d)",
+        "url": "https://jobs.apple.com/en-us/search?team=Internships-STDNT-INTRN/en-us/details/200697238-1731/analog-custom-design-automation-intern-m-f-d?team=STDNT"
+      },
+      {
+        "brand": "Apple",
+        "title": "Intern for Channel Partner, Ad Platforms",
+        "url": "https://jobs.apple.com/en-us/search?team=Internships-STDNT-INTRN/en-us/details/200696580-0351/intern-for-channel-partner-ad-platforms?team=STDNT"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Commercial Counsel, Product Partnerships",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5494132008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Community Engagement Manager, Data Centers (Ohio)",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5498412008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Content Marketing Manager, Enterprise",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497268008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Partner Account Manager, DACH",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5496899008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Partnership Strategy & Operations, Reseller Partnerships",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497274008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Product Manager, GTM Agents",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497327008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Strategy & Operations Lead, Marketplace and Tech Partnerships",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497273008"
+      },
+      {
+        "brand": "The Trade Desk",
+        "title": "Go-To-Market Training Director",
+        "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5301847007"
+      },
+      {
+        "brand": "The Trade Desk",
+        "title": "Staff Product Manager, Incrementality & Experimentation",
+        "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5313394007"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-01T14:48:00.751164+00:00",
     "brands_checked": 247,
     "new_jobs_found": 20,
@@ -8345,49 +8528,6 @@
         "brand": "Anthropic",
         "title": "Partner Account Manager, AI-Native/Boutique SI Partners",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5452909008"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-14T21:24:03.607321+00:00",
-    "brands_checked": 247,
-    "new_jobs_found": 7,
-    "errors": [],
-    "new_jobs": [
-      {
-        "brand": "Shark Beauty",
-        "title": "Spring 2027: Product Design Engineering Co-op, Shark (January to June)Needham, MA10/14/2026",
-        "url": "https://careers.sharkninja.com/search-jobs/intern/47204/1/job/needham/spring-2027-product-design-engineering-co-op-shark-january-to-june/47204/101962188816"
-      },
-      {
-        "brand": "Shark Beauty",
-        "title": "Spring 2027: Product Design Engineering Co-op, Ninja (January to June)Needham, MA10/14/2026",
-        "url": "https://careers.sharkninja.com/search-jobs/intern/47204/1/job/needham/spring-2027-product-design-engineering-co-op-ninja-january-to-june/47204/101962188736"
-      },
-      {
-        "brand": "Shark Beauty",
-        "title": "Spring 2027: Noise & Vibrations Engineering Co-op (January to June)Needham, MA10/14/2026",
-        "url": "https://careers.sharkninja.com/search-jobs/intern/47204/1/job/needham/spring-2027-noise-and-vibrations-engineering-co-op-january-to-june/47204/101962188656"
-      },
-      {
-        "brand": "Shark Beauty",
-        "title": "Spring 2027: Mechanical Systems Engineering Co-op, Ninja (January to June)Needham, MA10/14/2026",
-        "url": "https://careers.sharkninja.com/search-jobs/intern/47204/1/job/needham/spring-2027-mechanical-systems-engineering-co-op-ninja-january-to-june/47204/101956769472"
-      },
-      {
-        "brand": "Anthropic",
-        "title": "Anthropic STEM Fellow",
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5452403008"
-      },
-      {
-        "brand": "Scale AI",
-        "title": "Head of Strategic Partnerships, Global Systems Integrators",
-        "url": "https://job-boards.greenhouse.io/scaleai/jobs/4743368005"
-      },
-      {
-        "brand": "Later",
-        "title": "Data Science Co-op ",
-        "url": "https://job-boards.greenhouse.io/later/jobs/8889650002"
       }
     ]
   }
