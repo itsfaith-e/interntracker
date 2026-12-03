@@ -1,5 +1,173 @@
 [
   {
+    "timestamp": "2026-12-03T15:41:42.478988+00:00",
+    "brands_checked": 247,
+    "new_jobs_found": 32,
+    "errors": [],
+    "new_jobs": [
+      {
+        "brand": "Kering",
+        "title": "GUCCI Global Store Design Intern",
+        "url": "https://www.kering.com/en/talent/job-offers/en/talent/job-offers/europe/gucci-global-store-design-intern/"
+      },
+      {
+        "brand": "Kering",
+        "title": "BALENCIAGA Store Planning Intern",
+        "url": "https://www.kering.com/en/talent/job-offers/en/talent/job-offers/asia/balenciaga-store-planning-intern/"
+      },
+      {
+        "brand": "Kering",
+        "title": "BOTTEGA VENETA EMEA Wholesale Analysis Intern",
+        "url": "https://www.kering.com/en/talent/job-offers/en/talent/job-offers/europe/bottega-veneta-emea-wholesale-analysis-intern/"
+      },
+      {
+        "brand": "Coty",
+        "title": "Werkstudent Reporting & Analyse (m/w/d)",
+        "url": "https://careers.coty.com/go/Internships-&-Apprenticeships/8766001/job/Darmstadt-Werkstudent-Reporting-&-Analyse-%28mwd%29-HE-64295/1463074233/"
+      },
+      {
+        "brand": "Figma",
+        "title": "Manager, Trust & Safety",
+        "url": "https://boards.greenhouse.io/figma/jobs/6238506004?gh_jid=6238506004"
+      },
+      {
+        "brand": "Asana",
+        "title": "Head of Revenue Marketing",
+        "url": "https://www.asana.com/jobs/apply/8227264?gh_jid=8227264"
+      },
+      {
+        "brand": "Proton",
+        "title": "Engineering Manager - VPN",
+        "url": "https://job-boards.eu.greenhouse.io/proton/jobs/5049597101"
+      },
+      {
+        "brand": "Hasbro",
+        "title": "Category Licensing Manager - Maternity Contract",
+        "url": "https://job-boards.greenhouse.io/hasbro/jobs/4518701009"
+      },
+      {
+        "brand": "Hasbro",
+        "title": "Leave Specialist",
+        "url": "https://job-boards.greenhouse.io/hasbro/jobs/4530822009"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Account Executive, SMB Hunter",
+        "url": "https://stripe.com/jobs/search?gh_jid=8330808"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Channel Sales Executive, AWS",
+        "url": "https://stripe.com/jobs/search?gh_jid=8387826"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Executive Briefing Manager",
+        "url": "https://stripe.com/jobs/search?gh_jid=8430966"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Network Engineer",
+        "url": "https://stripe.com/jobs/search?gh_jid=8407673"
+      },
+      {
+        "brand": "Stripe",
+        "title": "People Consultant",
+        "url": "https://stripe.com/jobs/search?gh_jid=8439340"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Platform Partner Marketing Manager",
+        "url": "https://stripe.com/jobs/search?gh_jid=8404125"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Sales Manager, Northern Europe, SMB - New Business ",
+        "url": "https://stripe.com/jobs/search?gh_jid=8421107"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Chassis Electronics Architect, Vehicle Dynamics Control Systems",
+        "url": "https://lucidmotors.com/careers/search/5315189007?gh_jid=5315189007"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Service Advisor, Denver",
+        "url": "https://lucidmotors.com/careers/search/5309744007?gh_jid=5309744007"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Service Advisor, Phoenix",
+        "url": "https://lucidmotors.com/careers/search/5309663007?gh_jid=5309663007"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Service Manager, Scottsdale",
+        "url": "https://lucidmotors.com/careers/search/5311708007?gh_jid=5311708007"
+      },
+      {
+        "brand": "Apple",
+        "title": "Apple News Canada Intern",
+        "url": "https://jobs.apple.com/en-us/search?team=Internships-STDNT-INTRN/en-us/details/200696235-2550/apple-news-canada-intern?team=STDNT"
+      },
+      {
+        "brand": "Apple",
+        "title": "Research Intern on 3D/Video Foundation Models",
+        "url": "https://jobs.apple.com/en-us/search?team=Internships-STDNT-INTRN/en-us/details/200697425-0764/research-intern-on-3d-video-foundation-models?team=STDNT"
+      },
+      {
+        "brand": "Apple",
+        "title": "Intern - Adaptive Modeling Speech",
+        "url": "https://jobs.apple.com/en-us/search?team=Internships-STDNT-INTRN/en-us/details/200697450-1251/intern-adaptive-modeling-speech?team=STDNT"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Account Executive, Beneficial Deployments ",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499991008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "AI Outcomes Manager, Life Sciences",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5498624008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Data Center Architect, CSA",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5447807008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Enterprise Account Executive, DNB",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497724008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Manager, Customer Success",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497209008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Partner Account Manager, Benelux/Nordics",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497805008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Staff+ Software Engineer, Internal Tooling Platform",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499334008"
+      },
+      {
+        "brand": "Scale AI",
+        "title": " Staff Product Designer, Global Public Sector",
+        "url": "https://job-boards.greenhouse.io/scaleai/jobs/4565769005"
+      },
+      {
+        "brand": "Mercury",
+        "title": "Engineering Manager - Payroll ",
+        "url": "https://job-boards.greenhouse.io/mercury/jobs/6278482004"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-02T12:55:42.460047+00:00",
     "brands_checked": 247,
     "new_jobs_found": 35,
@@ -8495,39 +8663,6 @@
         "brand": "Anthropic",
         "title": "Director, Infrastructure Lease Accounting",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5441867008"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-15T00:01:21.618590+00:00",
-    "brands_checked": 247,
-    "new_jobs_found": 5,
-    "errors": [],
-    "new_jobs": [
-      {
-        "brand": "Prada Group",
-        "title": "Hr Organization Internship",
-        "url": "https://jobs.pradagroup.com/search/?createNewAlert=false&optionsFacetsDD_department=&optionsFacetsDD_country=&optionsFacetsDD_facility=&optionsFacetsDD_customfield1=&optionsFacetsDD_customfield2=&q=intern/job/Milano-Hr-Organization-Internship/1446473433/"
-      },
-      {
-        "brand": "Reformation",
-        "title": "Temporary Operations Associate, Part Time - North Park- Dallas, Tx",
-        "url": "https://job-boards.greenhouse.io/reformation/jobs/8282580"
-      },
-      {
-        "brand": "Airbnb",
-        "title": "Market Manager",
-        "url": "https://careers.airbnb.com/positions/8282333?gh_jid=8282333"
-      },
-      {
-        "brand": "Airbnb",
-        "title": "Market Manager",
-        "url": "https://careers.airbnb.com/positions/8265896?gh_jid=8265896"
-      },
-      {
-        "brand": "Anthropic",
-        "title": "Partner Account Manager, AI-Native/Boutique SI Partners",
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5452909008"
       }
     ]
   }
