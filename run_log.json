@@ -1,5 +1,83 @@
 [
   {
+    "timestamp": "2026-12-04T17:45:44.827800+00:00",
+    "brands_checked": 247,
+    "new_jobs_found": 14,
+    "errors": [],
+    "new_jobs": [
+      {
+        "brand": "Reformation",
+        "title": "Operations Associate, Temporary Part-Time - Stanford Shopping Center",
+        "url": "https://job-boards.greenhouse.io/reformation/jobs/8447270"
+      },
+      {
+        "brand": "Coty",
+        "title": "Intern Brand Management, Hugo Boss Fragrances (m/w/d)",
+        "url": "https://careers.coty.com/go/Internships-&-Apprenticeships/8766001/job/Darmstadt-Intern-Brand-Management%2C-Hugo-Boss-Fragrances-%28mwd%29-HE-64295/1463449633/"
+      },
+      {
+        "brand": "Coty",
+        "title": "Retail Media Intern (m/w/d)",
+        "url": "https://careers.coty.com/go/Internships-&-Apprenticeships/8766001/job/Darmstadt-Retail-Media-Intern-%28mwd%29-HE-64295/1463457433/"
+      },
+      {
+        "brand": "Airbnb",
+        "title": "Hotels Country Lead",
+        "url": "https://careers.airbnb.com/positions/8444340?gh_jid=8444340"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Frontend Engineer, Payments & Risk",
+        "url": "https://stripe.com/jobs/search?gh_jid=8289422"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Manager, Professional Services",
+        "url": "https://stripe.com/jobs/search?gh_jid=8293768"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Accounting Intern",
+        "url": "https://lucidmotors.com/careers/search/5316836007?gh_jid=5316836007"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Customer Care Specialist",
+        "url": "https://lucidmotors.com/careers/search/5296542007?gh_jid=5296542007"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Mobile Service Technician, San Diego",
+        "url": "https://lucidmotors.com/careers/search/5316995007?gh_jid=5316995007"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Applied AI Architect, Industries",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5502013008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "IP Counsel, Copyright",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5498882008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Manager, Account Executive - Strategic  AI Native Businesses",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5492007008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Strategic Pursuits Lead - APAC ",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499034008"
+      },
+      {
+        "brand": "Faire",
+        "title": "Scaled Success Manager",
+        "url": "https://boards.greenhouse.io/faire/jobs/8972354002?gh_jid=8972354002"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-04T08:52:59.137559+00:00",
     "brands_checked": 247,
     "new_jobs_found": 23,
@@ -8740,29 +8818,6 @@
         "brand": "The Trade Desk",
         "title": "Trading Specialist",
         "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5266367007"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-15T09:46:45.031403+00:00",
-    "brands_checked": 247,
-    "new_jobs_found": 3,
-    "errors": [],
-    "new_jobs": [
-      {
-        "brand": "Maison Margiela",
-        "title": "Footwear Materials R&D Intern",
-        "url": "https://careers.otb.net/search/?createNewAlert=false&q=intern/job/Marostica-Footwear-Materials-R&D-Intern/1374942157/"
-      },
-      {
-        "brand": "Stripe",
-        "title": "Account Executive, Product Sales - Payouts",
-        "url": "https://stripe.com/jobs/search?gh_jid=8273743"
-      },
-      {
-        "brand": "Klaviyo",
-        "title": "Large Enterprise Account Executive",
-        "url": "https://www.klaviyo.com/careers/jobs/8030698003?gh_jid=8030698003"
       }
     ]
   }
