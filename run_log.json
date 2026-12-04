@@ -1,5 +1,128 @@
 [
   {
+    "timestamp": "2026-12-04T08:52:59.137559+00:00",
+    "brands_checked": 247,
+    "new_jobs_found": 23,
+    "errors": [],
+    "new_jobs": [
+      {
+        "brand": "Figma",
+        "title": "Product Partner Manager, Emerging & Enterprise",
+        "url": "https://boards.greenhouse.io/figma/jobs/6276865004?gh_jid=6276865004"
+      },
+      {
+        "brand": "Asana",
+        "title": "Nonprofit Account Executive",
+        "url": "https://www.asana.com/jobs/apply/8442430?gh_jid=8442430"
+      },
+      {
+        "brand": "Asana",
+        "title": "Nonprofit Account Executive",
+        "url": "https://www.asana.com/jobs/apply/8414935?gh_jid=8414935"
+      },
+      {
+        "brand": "Proton",
+        "title": "Linux Hardware Systems Engineer",
+        "url": "https://job-boards.eu.greenhouse.io/proton/jobs/5058667101"
+      },
+      {
+        "brand": "Duolingo",
+        "title": "Learning Designer, Indian Languages",
+        "url": "https://careers.duolingo.com/jobs/8971749002?gh_jid=8971749002"
+      },
+      {
+        "brand": "Duolingo",
+        "title": "Manager, Strategy and Business Operations",
+        "url": "https://careers.duolingo.com/jobs/8971726002?gh_jid=8971726002"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Administrative Coordinator",
+        "url": "https://stripe.com/jobs/search?gh_jid=8442867"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Administrative Coordinator",
+        "url": "https://stripe.com/jobs/search?gh_jid=8435332"
+      },
+      {
+        "brand": "Stripe",
+        "title": "AI Solutions Program Manager, Finance",
+        "url": "https://stripe.com/jobs/search?gh_jid=8404118"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Partner Events Manager",
+        "url": "https://stripe.com/jobs/search?gh_jid=8407184"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Mobile Service Technician, Hayward",
+        "url": "https://lucidmotors.com/careers/search/5316125007?gh_jid=5316125007"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Service Advisor, Millbrae",
+        "url": "https://lucidmotors.com/careers/search/5315954007?gh_jid=5315954007"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Service Manager, Torrance",
+        "url": "https://lucidmotors.com/careers/search/5315234007?gh_jid=5315234007"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Service Technician, Torrance",
+        "url": "https://lucidmotors.com/careers/search/5300685007?gh_jid=5300685007"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Service Technician, Tysons Galleria, 1st ",
+        "url": "https://lucidmotors.com/careers/search/5308330007?gh_jid=5308330007"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Sr. Service Technician, Hayward",
+        "url": "https://lucidmotors.com/careers/search/5316121007?gh_jid=5316121007"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Staff Hardware Engineer, Low-Voltage ECUs ",
+        "url": "https://lucidmotors.com/careers/search/5213756007?gh_jid=5213756007"
+      },
+      {
+        "brand": "Apple",
+        "title": "2027 Apple Internship - Information Systems and Technology (Security)",
+        "url": "https://jobs.apple.com/en-us/search?team=Internships-STDNT-INTRN/en-us/details/200697663-3278/2027-apple-internship-information-systems-and-technology-security?team=STDNT"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Forward Deployed  Engineer",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497409008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Internal Mobility Partner",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5498426008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Safeguards Enforcement Analyst, CBRNE Evaluations",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5498583008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Safeguards Enforcement Analyst, Integrity & Authenticity Evaluations",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5498585008"
+      },
+      {
+        "brand": "Scale AI",
+        "title": "NeurIPS 2026 - Job Application",
+        "url": "https://job-boards.greenhouse.io/scaleai/jobs/4760481005"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-03T15:41:42.478988+00:00",
     "brands_checked": 247,
     "new_jobs_found": 32,
@@ -8640,29 +8763,6 @@
         "brand": "Klaviyo",
         "title": "Large Enterprise Account Executive",
         "url": "https://www.klaviyo.com/careers/jobs/8030698003?gh_jid=8030698003"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-15T05:00:02.916475+00:00",
-    "brands_checked": 247,
-    "new_jobs_found": 3,
-    "errors": [],
-    "new_jobs": [
-      {
-        "brand": "Stripe",
-        "title": "Product Manager, Global Self-Serve Product",
-        "url": "https://stripe.com/jobs/search?gh_jid=8267105"
-      },
-      {
-        "brand": "Apple",
-        "title": "App Store Marketing Intern",
-        "url": "https://jobs.apple.com/en-us/search?team=Internships-STDNT-INTRN/en-us/details/200688724-0351/app-store-marketing-intern?team=STDNT"
-      },
-      {
-        "brand": "Anthropic",
-        "title": "Director, Infrastructure Lease Accounting",
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5441867008"
       }
     ]
   }
