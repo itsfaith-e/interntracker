@@ -82607,7 +82607,7 @@
     "category": "Creative Tech",
     "role_type": "Other",
     "first_seen": "2026-10-27T20:30:21.793493+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Stripe::8319459": {
     "id": "Stripe::8319459",
@@ -90439,7 +90439,7 @@
     "category": "Luxury Fashion",
     "role_type": "Other",
     "first_seen": "2026-11-18T23:58:26.875475+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Shark Beauty::associateprogrammanagerneedhamma11182026": {
     "id": "Shark Beauty::associateprogrammanagerneedhamma11182026",
@@ -94916,6 +94916,28 @@
     "category": "Cool Startups",
     "role_type": "Marketing",
     "first_seen": "2026-12-05T00:46:45.692259+00:00",
+    "status": "open"
+  },
+  "Anthropic::5498587008": {
+    "id": "Anthropic::5498587008",
+    "brand": "Anthropic",
+    "title": "Safeguards Enforcement Analyst, Child Safety Evaluations",
+    "location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5498587008",
+    "category": "Cool Startups / AI",
+    "role_type": "Other",
+    "first_seen": "2026-12-05T08:53:13.931181+00:00",
+    "status": "open"
+  },
+  "Anthropic::5503213008": {
+    "id": "Anthropic::5503213008",
+    "brand": "Anthropic",
+    "title": "Safeguards Enforcement Analyst, Elections",
+    "location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503213008",
+    "category": "Cool Startups / AI",
+    "role_type": "Other",
+    "first_seen": "2026-12-05T08:53:13.931757+00:00",
     "status": "open"
   }
 }

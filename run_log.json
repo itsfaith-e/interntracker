@@ -1,5 +1,23 @@
 [
   {
+    "timestamp": "2026-12-05T08:50:03.350791+00:00",
+    "brands_checked": 247,
+    "new_jobs_found": 2,
+    "errors": [],
+    "new_jobs": [
+      {
+        "brand": "Anthropic",
+        "title": "Safeguards Enforcement Analyst, Child Safety Evaluations",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5498587008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Safeguards Enforcement Analyst, Elections",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503213008"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-05T00:42:31.954088+00:00",
     "brands_checked": 247,
     "new_jobs_found": 22,
@@ -8775,134 +8793,6 @@
         "brand": "Anthropic",
         "title": "Technical Program Manager, SOX Compliance",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5453550008"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-15T18:54:31.649373+00:00",
-    "brands_checked": 247,
-    "new_jobs_found": 24,
-    "errors": [],
-    "new_jobs": [
-      {
-        "brand": "Kering",
-        "title": "SAINT LAURENT EMEA FINANCIAL CONTROLLING INTERN H/F",
-        "url": "https://www.kering.com/en/talent/job-offers/en/talent/job-offers/europe/saint-laurent-emea-financial-controlling-intern-hf/"
-      },
-      {
-        "brand": "Lululemon",
-        "title": "Contract Educator | International Plaza (Must be open Saturday, Sunday)",
-        "url": "https://careers.lululemon.com/en_US/careers/JobDetail/Contract-Educator-International-Plaza-Must-be-open-Saturday-Sunday/65116"
-      },
-      {
-        "brand": "Shark Beauty",
-        "title": "Robo/Sharks Internship | Robotics & Mechatronics | SharkNinja CareersApply to Robo/Sharks, SharkNinja's early-career robotics internship. Work on real products alongside world-class engineers in Needham, MA. July 13\u2013September 4, 2026. Applications close June 29.06/24/2026",
-        "url": "https://careers.sharkninja.com/search-jobs/intern/47204/1/robosharks"
-      },
-      {
-        "brand": "Shark Beauty",
-        "title": "AI/Sharks: The Applied AI Early Edge LabAI/Sharks isn't a typical internship program. It's a 3 to 18-month sprint where interns, co-ops, and recent graduates work on real business problems, build production-ready AI solutions, and leave a measurable mark on the company \u2014 before their last day.\r\n\r\nFrom week one, you're scoped to a live brief, paired with a Technical Team Lead, and building toward something that will go live. No case studies. No shadow projects. No busy work. Just real problems, real tools, and real impact.05/11/2026",
-        "url": "https://careers.sharkninja.com/search-jobs/intern/47204/1/ai-sharks"
-      },
-      {
-        "brand": "Shark Beauty",
-        "title": "SharkNinja Early Talent | Launch Your Career HereExplore early talent opportunities at SharkNinja. From internships to graduate programs, join a team of bold thinkers building 5-star products that impact millions of homes worldwide.09/24/2025",
-        "url": "https://careers.sharkninja.com/search-jobs/intern/47204/1/earlytalent"
-      },
-      {
-        "brand": "Shark Beauty",
-        "title": "SharkNinja Jailbreak EDU NeedhamSharkNinja\u2019s Jailbreak LIVE brought together 4,000+ employees and top students for a global AI hackathon. Discover how we\u2019re unlocking innovation and empowering the next generation of builders.05/08/2026",
-        "url": "https://careers.sharkninja.com/search-jobs/intern/47204/1/jailbreakeduneedham"
-      },
-      {
-        "brand": "Crunchyroll",
-        "title": "Director, Regional Operations",
-        "url": "https://boards.greenhouse.io/crunchyroll/jobs/8282354?gh_jid=8282354"
-      },
-      {
-        "brand": "Duolingo",
-        "title": "People Relations Business Partner",
-        "url": "https://careers.duolingo.com/jobs/8891322002?gh_jid=8891322002"
-      },
-      {
-        "brand": "Stripe",
-        "title": "Account Executive - Bridge",
-        "url": "https://stripe.com/jobs/search?gh_jid=8215824"
-      },
-      {
-        "brand": "Stripe",
-        "title": "Staff Software Engineer, Alloy Integrations",
-        "url": "https://stripe.com/jobs/search?gh_jid=8257935"
-      },
-      {
-        "brand": "Lucid Motors",
-        "title": " Mobile Service Technician, Costa Mesa",
-        "url": "https://lucidmotors.com/careers/search/5266635007?gh_jid=5266635007"
-      },
-      {
-        "brand": "Lucid Motors",
-        "title": "Mobile Service Technician, Millbrae",
-        "url": "https://lucidmotors.com/careers/search/5193518007?gh_jid=5193518007"
-      },
-      {
-        "brand": "Lucid Motors",
-        "title": "Mobile Service Technician, Mission Viejo ",
-        "url": "https://lucidmotors.com/careers/search/5266487007?gh_jid=5266487007"
-      },
-      {
-        "brand": "Lucid Motors",
-        "title": "Service Advisor, Mission Viejo",
-        "url": "https://lucidmotors.com/careers/search/5266498007?gh_jid=5266498007"
-      },
-      {
-        "brand": "Lucid Motors",
-        "title": "Service Advisor, Scottsdale",
-        "url": "https://lucidmotors.com/careers/search/5266479007?gh_jid=5266479007"
-      },
-      {
-        "brand": "Lucid Motors",
-        "title": "Service Assistant, Mission Viejo (2nd Shift)",
-        "url": "https://lucidmotors.com/careers/search/5256419007?gh_jid=5256419007"
-      },
-      {
-        "brand": "Lucid Motors",
-        "title": "Service Supervisor, Mission Viejo (2nd shift)",
-        "url": "https://lucidmotors.com/careers/search/5254798007?gh_jid=5254798007"
-      },
-      {
-        "brand": "Lucid Motors",
-        "title": "Service Technician, Costa Mesa",
-        "url": "https://lucidmotors.com/careers/search/5266622007?gh_jid=5266622007"
-      },
-      {
-        "brand": "Lucid Motors",
-        "title": "Service Technician, Costa Mesa 2nd shift",
-        "url": "https://lucidmotors.com/careers/search/5266615007?gh_jid=5266615007"
-      },
-      {
-        "brand": "Lucid Motors",
-        "title": "Service Technician, Millbrae (2nd shift)",
-        "url": "https://lucidmotors.com/careers/search/5266664007?gh_jid=5266664007"
-      },
-      {
-        "brand": "Lucid Motors",
-        "title": "Service Technician, Mission Viejo (2nd Shift)",
-        "url": "https://lucidmotors.com/careers/search/5256397007?gh_jid=5256397007"
-      },
-      {
-        "brand": "Anthropic",
-        "title": "Community Engagement Manager, Data Centers (Louisiana)",
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5452691008"
-      },
-      {
-        "brand": "Anthropic",
-        "title": "Community Engagement Manager, Data Centers (New York)",
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5452922008"
-      },
-      {
-        "brand": "Anthropic",
-        "title": "Community Engagement Manager, Data Centers (Virginia & West Virginia)",
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5452699008"
       }
     ]
   }
