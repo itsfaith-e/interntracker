@@ -1,5 +1,123 @@
 [
   {
+    "timestamp": "2026-12-05T00:42:31.954088+00:00",
+    "brands_checked": 247,
+    "new_jobs_found": 22,
+    "errors": [],
+    "new_jobs": [
+      {
+        "brand": "Kering",
+        "title": "BALENCIAGA - Events Intern - March 2027 (F/M)",
+        "url": "https://www.kering.com/en/talent/job-offers/en/talent/job-offers/europe/balenciaga-events-intern-march-2027-fm/"
+      },
+      {
+        "brand": "Kering",
+        "title": "BALENCIAGA - Assistant Packaging Intern - March 2027 (F/M)",
+        "url": "https://www.kering.com/en/talent/job-offers/en/talent/job-offers/europe/balenciaga-assistant-packaging-intern-march-2027-fm/"
+      },
+      {
+        "brand": "Asana",
+        "title": "Contract Negotiator",
+        "url": "https://www.asana.com/jobs/apply/8356289?gh_jid=8356289"
+      },
+      {
+        "brand": "Twitch",
+        "title": "Software Engineer I, Ads",
+        "url": "https://job-boards.greenhouse.io/twitch/jobs/8971865002"
+      },
+      {
+        "brand": "Airbnb",
+        "title": "Creative Production Lead",
+        "url": "https://careers.airbnb.com/positions/8367920?gh_jid=8367920"
+      },
+      {
+        "brand": "Stripe",
+        "title": "People Process Optimization Specialist",
+        "url": "https://stripe.com/jobs/search?gh_jid=8386608"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Product Lead, Authorization Boost",
+        "url": "https://stripe.com/jobs/search?gh_jid=8447249"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Homologation Engineer - Passive Safety",
+        "url": "https://lucidmotors.com/careers/search/5254772007?gh_jid=5254772007"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Mobile Technician, Denver",
+        "url": "https://lucidmotors.com/careers/search/5316116007?gh_jid=5316116007"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Mobile Technician, Las Vegas",
+        "url": "https://lucidmotors.com/careers/search/5316091007?gh_jid=5316091007"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Parts Advisor, Torrance",
+        "url": "https://lucidmotors.com/careers/search/5317228007?gh_jid=5317228007"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Sr. Service Technician, Phoenix",
+        "url": "https://lucidmotors.com/careers/search/5317188007?gh_jid=5317188007"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Commercial Counsel, Procurement",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499848008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Manager, Strategic Account Executive, Energy & Resources",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501829008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Manager, Strategic Account Executive, Industrials",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501804008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Manager, Strategic Account Executive, Manufacturing",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501828008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Manager, Strategic Account Executive, Semiconductors & High Tech",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501827008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Offensive Hardware Security Engineer, Platform Security",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501536008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Product Policy Manager, Technical Policy",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499871008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Red Team Engineer, Safeguards",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501564008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Security Software Engineer, Claude Code",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501749008"
+      },
+      {
+        "brand": "Vercel",
+        "title": "Marketing Operations Manager",
+        "url": "https://job-boards.greenhouse.io/vercel/jobs/6280828004"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-04T17:45:44.827800+00:00",
     "brands_checked": 247,
     "new_jobs_found": 14,
@@ -8785,39 +8903,6 @@
         "brand": "Anthropic",
         "title": "Community Engagement Manager, Data Centers (Virginia & West Virginia)",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5452699008"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-15T14:42:48.503435+00:00",
-    "brands_checked": 247,
-    "new_jobs_found": 5,
-    "errors": [],
-    "new_jobs": [
-      {
-        "brand": "Valentino",
-        "title": "Store Planning Intern",
-        "url": "https://jobs.valentino.com/search/?createNewAlert=false&q=intern&locationsearch=&optionsFacetsDD_country=&optionsFacetsDD_facility=/job/Milano-Store-Planning-Intern/1448037433/"
-      },
-      {
-        "brand": "Reformation",
-        "title": "Temporary Operations Associate, Part Time - Short Hills",
-        "url": "https://job-boards.greenhouse.io/reformation/jobs/8283798"
-      },
-      {
-        "brand": "Stripe",
-        "title": "Corporate Accounting Analyst (Bangalore)",
-        "url": "https://stripe.com/jobs/search?gh_jid=8273713"
-      },
-      {
-        "brand": "Stripe",
-        "title": "Technical Program Manager, Extensibility Platform",
-        "url": "https://stripe.com/jobs/search?gh_jid=8282859"
-      },
-      {
-        "brand": "The Trade Desk",
-        "title": "Trading Specialist",
-        "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5266367007"
       }
     ]
   }
