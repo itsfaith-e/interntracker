@@ -1,5 +1,12 @@
 [
   {
+    "timestamp": "2026-12-05T23:53:15.275940+00:00",
+    "brands_checked": 247,
+    "new_jobs_found": 0,
+    "errors": [],
+    "new_jobs": []
+  },
+  {
     "timestamp": "2026-12-05T17:47:53.378782+00:00",
     "brands_checked": 247,
     "new_jobs_found": 0,
@@ -8744,24 +8751,6 @@
         "brand": "CASETiFY",
         "title": "Partnerships Intern (Korean Speaker)",
         "url": "https://job-boards.greenhouse.io/casetify/jobs/6226342004"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-16T00:15:47.874974+00:00",
-    "brands_checked": 247,
-    "new_jobs_found": 2,
-    "errors": [],
-    "new_jobs": [
-      {
-        "brand": "Anthropic",
-        "title": "Applied AI Engineer, Startups (Life Sciences)",
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5454650008"
-      },
-      {
-        "brand": "Anthropic",
-        "title": "Applied AI Engineer, Startups (Physical AI)",
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5454673008"
       }
     ]
   }
