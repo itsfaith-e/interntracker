@@ -1,5 +1,12 @@
 [
   {
+    "timestamp": "2026-12-05T17:47:53.378782+00:00",
+    "brands_checked": 247,
+    "new_jobs_found": 0,
+    "errors": [],
+    "new_jobs": []
+  },
+  {
     "timestamp": "2026-12-05T08:50:03.350791+00:00",
     "brands_checked": 247,
     "new_jobs_found": 2,
@@ -8755,44 +8762,6 @@
         "brand": "Anthropic",
         "title": "Applied AI Engineer, Startups (Physical AI)",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5454673008"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-15T21:58:46.249771+00:00",
-    "brands_checked": 247,
-    "new_jobs_found": 6,
-    "errors": [],
-    "new_jobs": [
-      {
-        "brand": "Asana",
-        "title": "Corporate Strategy and Planning Lead",
-        "url": "https://www.asana.com/jobs/apply/8244205?gh_jid=8244205"
-      },
-      {
-        "brand": "Duolingo",
-        "title": "Data Scientist, Intern",
-        "url": "https://careers.duolingo.com/jobs/8888721002?gh_jid=8888721002"
-      },
-      {
-        "brand": "Stripe",
-        "title": "Engineering Manager, Self Serve Direct Onboarding",
-        "url": "https://stripe.com/jobs/search?gh_jid=8238489"
-      },
-      {
-        "brand": "Stripe",
-        "title": "Workplace Design Coordinator",
-        "url": "https://stripe.com/jobs/search?gh_jid=8275261"
-      },
-      {
-        "brand": "Anthropic",
-        "title": "Technical Program Manager, Corporate Engineering",
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5453548008"
-      },
-      {
-        "brand": "Anthropic",
-        "title": "Technical Program Manager, SOX Compliance",
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5453550008"
       }
     ]
   }
