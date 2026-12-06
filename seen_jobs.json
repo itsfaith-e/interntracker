@@ -45911,7 +45911,7 @@
     "category": "Travel",
     "role_type": "Other",
     "first_seen": "2026-07-11T16:00:50.088389+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Stripe::8050878": {
     "id": "Stripe::8050878",
@@ -90098,7 +90098,7 @@
     "category": "Consumer Tech",
     "role_type": "Software Engineering",
     "first_seen": "2026-11-18T01:13:46.146921+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Anthropic::5485582008": {
     "id": "Anthropic::5485582008",
@@ -90571,7 +90571,7 @@
     "category": "Consumer Tech",
     "role_type": "Software Engineering",
     "first_seen": "2026-11-19T07:11:06.947551+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Anthropic::5474013008": {
     "id": "Anthropic::5474013008",
@@ -91627,7 +91627,7 @@
     "category": "Consumer Tech",
     "role_type": "Other",
     "first_seen": "2026-11-22T18:19:15.657597+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Stripe::8407180": {
     "id": "Stripe::8407180",
@@ -94685,7 +94685,7 @@
     "category": "Luxury Fashion",
     "role_type": "Other",
     "first_seen": "2026-12-05T00:42:33.847756+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Kering::balenciagaassistantpackaginginternmarch2027fm": {
     "id": "Kering::balenciagaassistantpackaginginternmarch2027fm",
