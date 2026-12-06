@@ -45911,7 +45911,7 @@
     "category": "Travel",
     "role_type": "Other",
     "first_seen": "2026-07-11T16:00:50.088389+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Stripe::8050878": {
     "id": "Stripe::8050878",
@@ -62928,7 +62928,7 @@
     "category": "Cool Startups / AI",
     "role_type": "Other",
     "first_seen": "2026-09-02T08:07:19.859640+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Anthropic::5410006008": {
     "id": "Anthropic::5410006008",
@@ -76700,7 +76700,7 @@
     "category": "Consumer Apps",
     "role_type": "AI / Machine Learning",
     "first_seen": "2026-10-08T19:45:54.390482+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Faire::8877587002": {
     "id": "Faire::8877587002",
@@ -82849,7 +82849,7 @@
     "category": "Consumer Apps",
     "role_type": "Software Engineering",
     "first_seen": "2026-10-28T11:05:33.476278+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Lucid Motors::5277952007": {
     "id": "Lucid Motors::5277952007",

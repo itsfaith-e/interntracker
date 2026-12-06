@@ -1,5 +1,12 @@
 [
   {
+    "timestamp": "2026-12-06T22:39:51.141698+00:00",
+    "brands_checked": 247,
+    "new_jobs_found": 0,
+    "errors": [],
+    "new_jobs": []
+  },
+  {
     "timestamp": "2026-12-06T15:53:41.362142+00:00",
     "brands_checked": 247,
     "new_jobs_found": 0,
@@ -8631,64 +8638,6 @@
         "brand": "Mercury",
         "title": "Head of Social & Community",
         "url": "https://job-boards.greenhouse.io/mercury/jobs/6209147004"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-16T14:36:29.207517+00:00",
-    "brands_checked": 247,
-    "new_jobs_found": 10,
-    "errors": [],
-    "new_jobs": [
-      {
-        "brand": "Kering",
-        "title": "GINORI 1735 - Human Resources Intern",
-        "url": "https://www.kering.com/en/talent/job-offers/en/talent/job-offers/europe/ginori-1735-human-resources-intern/"
-      },
-      {
-        "brand": "Coty",
-        "title": "Marketing Intern - Rimmel",
-        "url": "https://careers.coty.com/go/Internships-&-Apprenticeships/8766001/job/London-Marketing-Intern-Rimmel-LND-SW19-4DR/1448569033/"
-      },
-      {
-        "brand": "Stripe",
-        "title": "Account Executive, SMB Commercial, Grower",
-        "url": "https://stripe.com/jobs/search?gh_jid=8286655"
-      },
-      {
-        "brand": "Stripe",
-        "title": "Account Executive - Startup SaaS Platforms, Scaled UK Hunter",
-        "url": "https://stripe.com/jobs/search?gh_jid=8288876"
-      },
-      {
-        "brand": "Stripe",
-        "title": "Team Lead, Managed Support",
-        "url": "https://stripe.com/jobs/search?gh_jid=8288538"
-      },
-      {
-        "brand": "Lucid Motors",
-        "title": "Customer Care Specialist",
-        "url": "https://lucidmotors.com/careers/search/5256443007?gh_jid=5256443007"
-      },
-      {
-        "brand": "Lucid Motors",
-        "title": "Sr. Electrical Engineer, Inverter",
-        "url": "https://lucidmotors.com/careers/search/5212729007?gh_jid=5212729007"
-      },
-      {
-        "brand": "Lucid Motors",
-        "title": "Sr. Service Technician, San Jose",
-        "url": "https://lucidmotors.com/careers/search/5193514007?gh_jid=5193514007"
-      },
-      {
-        "brand": "Anthropic",
-        "title": "Applied AI Architect, Partnerships",
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5447368008"
-      },
-      {
-        "brand": "CASETiFY",
-        "title": "Accounting Officer (\u6703\u8a08\u5c08\u54e1)",
-        "url": "https://job-boards.greenhouse.io/casetify/jobs/6226429004"
       }
     ]
   }
