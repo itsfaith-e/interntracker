@@ -1,5 +1,12 @@
 [
   {
+    "timestamp": "2026-12-06T06:15:32.555164+00:00",
+    "brands_checked": 247,
+    "new_jobs_found": 0,
+    "errors": [],
+    "new_jobs": []
+  },
+  {
     "timestamp": "2026-12-05T23:53:15.275940+00:00",
     "brands_checked": 247,
     "new_jobs_found": 0,
@@ -8723,34 +8730,6 @@
         "brand": "Klaviyo",
         "title": "Mid Enterprise Account Executive",
         "url": "https://www.klaviyo.com/careers/jobs/8034555003?gh_jid=8034555003"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-16T04:50:08.833350+00:00",
-    "brands_checked": 247,
-    "new_jobs_found": 4,
-    "errors": [],
-    "new_jobs": [
-      {
-        "brand": "Apple",
-        "title": "Wireless Software & AI/ML Engineer Intern - Beijing",
-        "url": "https://jobs.apple.com/en-us/search?team=Internships-STDNT-INTRN/en-us/details/200688346-0351/wireless-software-ai-ml-engineer-intern-beijing?team=STDNT"
-      },
-      {
-        "brand": "Anthropic",
-        "title": "Staff+ Software Engineer, Enterprise (Full Stack)",
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5454882008"
-      },
-      {
-        "brand": "The Trade Desk",
-        "title": "Product Manager II",
-        "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5267140007"
-      },
-      {
-        "brand": "CASETiFY",
-        "title": "Partnerships Intern (Korean Speaker)",
-        "url": "https://job-boards.greenhouse.io/casetify/jobs/6226342004"
       }
     ]
   }
