@@ -1,5 +1,83 @@
 [
   {
+    "timestamp": "2026-12-07T15:59:04.339327+00:00",
+    "brands_checked": 247,
+    "new_jobs_found": 14,
+    "errors": [],
+    "new_jobs": [
+      {
+        "brand": "Kering",
+        "title": "BALENCIAGA - E-Merchandiser Intern - February 2027 (F/M)",
+        "url": "https://www.kering.com/en/talent/job-offers/en/talent/job-offers/europe/balenciaga-e-merchandiser-intern-february-2027-fm/"
+      },
+      {
+        "brand": "Balmain",
+        "title": "Internship (4)",
+        "url": "https://balmain-career.talent-soft.com/job/list-of-jobs.aspx?page=1&LCID=2057/job/list-of-jobs.aspx?changefacet=1&facet_Contract=2533"
+      },
+      {
+        "brand": "ALO Yoga",
+        "title": "Director of Accounting, EMEA",
+        "url": "https://boards.greenhouse.io/aloyoga/jobs/6280525004?gh_jid=6280525004"
+      },
+      {
+        "brand": "Figma",
+        "title": "Director, Creative Brand Expression",
+        "url": "https://boards.greenhouse.io/figma/jobs/6277088004?gh_jid=6277088004"
+      },
+      {
+        "brand": "Hasbro",
+        "title": "Retail Development Manager - Contract",
+        "url": "https://job-boards.greenhouse.io/hasbro/jobs/4520198009"
+      },
+      {
+        "brand": "Apple",
+        "title": "Internship - Character Animation with Neural Networks",
+        "url": "https://jobs.apple.com/en-us/search?team=Internships-STDNT-INTRN/en-us/details/200697249-2114/internship-character-animation-with-neural-networks?team=STDNT"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "APAC Regional Workplace Manager",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5500029008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Head of Digital Natives & Startups, ASEAN",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5502037008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Head of Industries, ASEAN",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5502035008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Office Experience Coordinator - Distributed Offices",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5498173008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Office Experience Coordinator - Distributed Offices",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5498169008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Product Engineer, Finetuning ",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503755008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Staff+ Software Engineer, ML Infrastructure",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499347008"
+      },
+      {
+        "brand": "CASETiFY",
+        "title": "Visual Merchandising(VM) Associate (Korea - Seoul)",
+        "url": "https://job-boards.greenhouse.io/casetify/jobs/6281607004"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-07T04:03:10.776874+00:00",
     "brands_checked": 247,
     "new_jobs_found": 1,
@@ -8540,49 +8618,6 @@
         "brand": "Anthropic",
         "title": "Technical Program Manager, Science Strategy & Communications",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5455454008"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-16T21:56:30.566236+00:00",
-    "brands_checked": 247,
-    "new_jobs_found": 7,
-    "errors": [],
-    "new_jobs": [
-      {
-        "brand": "Stripe",
-        "title": "Indirect Tax Advisory Consultant",
-        "url": "https://stripe.com/jobs/search?gh_jid=8282721"
-      },
-      {
-        "brand": "Lucid Motors",
-        "title": "Global Supply Manager, Exteriors",
-        "url": "https://lucidmotors.com/careers/search/5247208007?gh_jid=5247208007"
-      },
-      {
-        "brand": "Lucid Motors",
-        "title": "Global Supply Manager, Exteriors",
-        "url": "https://lucidmotors.com/careers/search/5247206007?gh_jid=5247206007"
-      },
-      {
-        "brand": "Lucid Motors",
-        "title": "Product Manager, Multi-Modal Digital Experiences",
-        "url": "https://lucidmotors.com/careers/search/5252483007?gh_jid=5252483007"
-      },
-      {
-        "brand": "Lucid Motors",
-        "title": "Studio Associate",
-        "url": "https://lucidmotors.com/careers/search/5267667007?gh_jid=5267667007"
-      },
-      {
-        "brand": "Scale AI",
-        "title": "Safety Research Scholar - Human Frontier Labs",
-        "url": "https://job-boards.greenhouse.io/scaleai/jobs/4744402005"
-      },
-      {
-        "brand": "Klaviyo",
-        "title": "Large Enterprise Account Executive",
-        "url": "https://www.klaviyo.com/careers/jobs/8036117003?gh_jid=8036117003"
       }
     ]
   }
