@@ -45911,7 +45911,7 @@
     "category": "Travel",
     "role_type": "Other",
     "first_seen": "2026-07-11T16:00:50.088389+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Stripe::8050878": {
     "id": "Stripe::8050878",
@@ -60618,7 +60618,7 @@
     "category": "Luxury Fashion",
     "role_type": "Other",
     "first_seen": "2026-08-25T20:58:12.627883+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Anthropic::5400362008": {
     "id": "Anthropic::5400362008",
@@ -86611,7 +86611,7 @@
     "category": "Luxury Fashion",
     "role_type": "Other",
     "first_seen": "2026-11-06T11:53:01.537795+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Lucid Motors::5287005007": {
     "id": "Lucid Motors::5287005007",
@@ -90241,7 +90241,7 @@
     "category": "Beauty",
     "role_type": "Data Analytics",
     "first_seen": "2026-11-18T17:52:51.826293+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Stripe::8392755": {
     "id": "Stripe::8392755",
@@ -92826,7 +92826,7 @@
     "category": "Beauty",
     "role_type": "Other",
     "first_seen": "2026-11-26T20:26:03.133333+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Proton::5047491101": {
     "id": "Proton::5047491101",
@@ -94938,6 +94938,17 @@
     "category": "Cool Startups / AI",
     "role_type": "Other",
     "first_seen": "2026-12-05T08:53:13.931757+00:00",
+    "status": "open"
+  },
+  "Stripe::8441541": {
+    "id": "Stripe::8441541",
+    "brand": "Stripe",
+    "title": "Account Executive, China (Grower)",
+    "location": "Singapore",
+    "url": "https://stripe.com/jobs/search?gh_jid=8441541",
+    "category": "Consumer Apps",
+    "role_type": "Other",
+    "first_seen": "2026-12-07T04:05:49.140133+00:00",
     "status": "open"
   }
 }
