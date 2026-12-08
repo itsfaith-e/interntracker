@@ -1,5 +1,188 @@
 [
   {
+    "timestamp": "2026-12-08T04:55:53.696540+00:00",
+    "brands_checked": 247,
+    "new_jobs_found": 35,
+    "errors": [],
+    "new_jobs": [
+      {
+        "brand": "Kering",
+        "title": "BOUCHERON - Stage Assistant(e) PCRM International(e)",
+        "url": "https://www.kering.com/en/talent/job-offers/en/talent/job-offers/europe/boucheron-stage-assistante-pcrm-internationale/"
+      },
+      {
+        "brand": "Khaite",
+        "title": "Product Development Manager, RTW",
+        "url": "https://job-boards.greenhouse.io/khaite/jobs/5504079008"
+      },
+      {
+        "brand": "ALO Yoga",
+        "title": "Cybersecurity Engineer - Identity & Access Management",
+        "url": "https://boards.greenhouse.io/aloyoga/jobs/6279327004?gh_jid=6279327004"
+      },
+      {
+        "brand": "Pinterest",
+        "title": "Software Engineer Intern, AI Enablement (USA)",
+        "url": "https://www.pinterestcareers.com/jobs/?search=intern&pagesize=20#results/jobs/8443043/software-engineer-intern-ai-enablement-usa/?gh_jid=8443043"
+      },
+      {
+        "brand": "Figma",
+        "title": "Growth Marketing Manager - Figma Weave (New York, United States) ",
+        "url": "https://boards.greenhouse.io/figma/jobs/6278330004?gh_jid=6278330004"
+      },
+      {
+        "brand": "Hasbro",
+        "title": "Game Designer (Contract/Temporary) - D&D Universes Beyond",
+        "url": "https://job-boards.greenhouse.io/hasbro/jobs/4538545009"
+      },
+      {
+        "brand": "Hasbro",
+        "title": "Program Manager, Licensed Consumer Products",
+        "url": "https://job-boards.greenhouse.io/hasbro/jobs/4535214009"
+      },
+      {
+        "brand": "Duolingo",
+        "title": "Creative Technology, Thrive Intern",
+        "url": "https://careers.duolingo.com/jobs/8974248002?gh_jid=8974248002"
+      },
+      {
+        "brand": "Duolingo",
+        "title": "Motion Designer Thrive Intern",
+        "url": "https://careers.duolingo.com/jobs/8974212002?gh_jid=8974212002"
+      },
+      {
+        "brand": "Duolingo",
+        "title": "Technical Animator, Thrive Intern",
+        "url": "https://careers.duolingo.com/jobs/8974266002?gh_jid=8974266002"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Account Executive, Enterprise (Grower) ",
+        "url": "https://stripe.com/jobs/search?gh_jid=8431967"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Account Executive, Startups (Grower - France)",
+        "url": "https://stripe.com/jobs/search?gh_jid=8456595"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Growth Marketing Manager, Lifecycle",
+        "url": "https://stripe.com/jobs/search?gh_jid=8257502"
+      },
+      {
+        "brand": "Stripe",
+        "title": "GTM Program Manager, Pricing & Product Changes",
+        "url": "https://stripe.com/jobs/search?gh_jid=8397979"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Recruiting Business Operations Analyst",
+        "url": "https://stripe.com/jobs/search?gh_jid=8404120"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Security GRC Analyst, BBSA",
+        "url": "https://stripe.com/jobs/search?gh_jid=8443028"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Support Process Program Manager",
+        "url": "https://stripe.com/jobs/search?gh_jid=8439330"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Delivery Associate",
+        "url": "https://lucidmotors.com/careers/search/5318873007?gh_jid=5318873007"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Sr. TPM, Electronics",
+        "url": "https://lucidmotors.com/careers/search/5281965007?gh_jid=5281965007"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Technical Program Manager II, Vehicle Validation",
+        "url": "https://lucidmotors.com/careers/search/5286318007?gh_jid=5286318007"
+      },
+      {
+        "brand": "Apple",
+        "title": "Apple Legal Intern - Shanghai",
+        "url": "https://jobs.apple.com/en-us/search?team=Internships-STDNT-INTRN/en-us/details/200696895-3715/apple-legal-intern-shanghai?team=STDNT"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Area Lead, Data Center Security - (Texas East)",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499504008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Audio Producer",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503145008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Audio Technical Director and Producer",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503229008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Community Marketing Manager",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503250008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Compute & Infrastructure Counsel, Networks & Datacenter Operations",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501579008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Filmmaker, Editorial Creative",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503159008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Platform Security Engineering \u2014 Robotics Security Researcher",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5502405008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Procurement Operations Business Partner, Compute Infrastructure",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503155008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Product Manager, Platform Intelligence",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5504571008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Recruiting Coordinator [contract]",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5041174008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Research Engineer, Visual Safety",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503602008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Sales & Use Tax Lead, Infrastructure",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503134008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Supplier Industrialization Engineer",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5504201008"
+      },
+      {
+        "brand": "The Trade Desk",
+        "title": "Staff Product Manager, Experimentation",
+        "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5319385007"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-07T15:59:04.339327+00:00",
     "brands_checked": 247,
     "new_jobs_found": 14,
@@ -8605,19 +8788,6 @@
         "brand": "Anthropic",
         "title": "Policy Design Manager, Integrity and Authenticity",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5453573008"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-17T00:13:04.914329+00:00",
-    "brands_checked": 247,
-    "new_jobs_found": 1,
-    "errors": [],
-    "new_jobs": [
-      {
-        "brand": "Anthropic",
-        "title": "Technical Program Manager, Science Strategy & Communications",
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5455454008"
       }
     ]
   }
