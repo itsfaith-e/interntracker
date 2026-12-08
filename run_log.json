@@ -1,5 +1,98 @@
 [
   {
+    "timestamp": "2026-12-08T16:21:16.794199+00:00",
+    "brands_checked": 247,
+    "new_jobs_found": 17,
+    "errors": [],
+    "new_jobs": [
+      {
+        "brand": "Kering",
+        "title": "KERING Group Talent Intern (stage)",
+        "url": "https://www.kering.com/en/talent/job-offers/en/talent/job-offers/europe/kering-group-talent-intern-stage/"
+      },
+      {
+        "brand": "Coty",
+        "title": "Commercial Intern - Boots",
+        "url": "https://careers.coty.com/go/Internships-&-Apprenticeships/8766001/job/London-Commercial-Intern-Boots-LND-SW19-4DR/1464136433/"
+      },
+      {
+        "brand": "Shark Beauty",
+        "title": "Spring 2027: Product Development Co-op, Shark (January to June)Needham, MA12/08/2026",
+        "url": "https://careers.sharkninja.com/search-jobs/intern/47204/1/job/needham/spring-2027-product-development-co-op-shark-january-to-june/47204/104342903136"
+      },
+      {
+        "brand": "Shark Beauty",
+        "title": "Spring 2027: Product Development Co-op, Ninja (January to June)Needham, MA12/08/2026",
+        "url": "https://careers.sharkninja.com/search-jobs/intern/47204/1/job/needham/spring-2027-product-development-co-op-ninja-january-to-june/47204/104342903072"
+      },
+      {
+        "brand": "Proton",
+        "title": "Head of Marketing Technology",
+        "url": "https://job-boards.eu.greenhouse.io/proton/jobs/5072342101"
+      },
+      {
+        "brand": "Hasbro",
+        "title": "Key Account Manager - T\u00fcrkiye",
+        "url": "https://job-boards.greenhouse.io/hasbro/jobs/4531838009"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Technical Account Manager ",
+        "url": "https://stripe.com/jobs/search?gh_jid=8324988"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Autotechnicus Marketing & PR Fleet",
+        "url": "https://lucidmotors.com/careers/search/5319899007?gh_jid=5319899007"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Service Assistant, Millbrae (2nd shift)",
+        "url": "https://lucidmotors.com/careers/search/5320332007?gh_jid=5320332007"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Service Concierge, Millbrae",
+        "url": "https://lucidmotors.com/careers/search/5312321007?gh_jid=5312321007"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Service Detailer, Millbrae",
+        "url": "https://lucidmotors.com/careers/search/5312319007?gh_jid=5312319007"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "EMEA Tax Compliance Lead",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503786008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Insider Risk Investigator",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503126008"
+      },
+      {
+        "brand": "The Trade Desk",
+        "title": " Applied Scientist II, Deep Learning Forecasting",
+        "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5320148007"
+      },
+      {
+        "brand": "The Trade Desk",
+        "title": "Applied Scientist II, Deep Learning Forecasting",
+        "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5320099007"
+      },
+      {
+        "brand": "The Trade Desk",
+        "title": "Copy of Applied Scientist II, Deep Learning Forecasting",
+        "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5320144007"
+      },
+      {
+        "brand": "CASETiFY",
+        "title": "Marketing Intern (Korea - Seoul)",
+        "url": "https://job-boards.greenhouse.io/casetify/jobs/6283163004"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-08T04:55:53.696540+00:00",
     "brands_checked": 247,
     "new_jobs_found": 35,
@@ -8772,23 +8865,5 @@
     "new_jobs_found": 0,
     "errors": [],
     "new_jobs": []
-  },
-  {
-    "timestamp": "2026-10-17T04:50:41.605037+00:00",
-    "brands_checked": 247,
-    "new_jobs_found": 2,
-    "errors": [],
-    "new_jobs": [
-      {
-        "brand": "Anthropic",
-        "title": "Customer Success Manager, Enterprise Tech",
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5454800008"
-      },
-      {
-        "brand": "Anthropic",
-        "title": "Policy Design Manager, Integrity and Authenticity",
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5453573008"
-      }
-    ]
   }
 ]

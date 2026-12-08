@@ -47572,7 +47572,7 @@
     "category": "Consumer Apps",
     "role_type": "Other",
     "first_seen": "2026-07-16T07:25:14.895718+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Stripe::8059299": {
     "id": "Stripe::8059299",
@@ -52808,7 +52808,7 @@
     "category": "Consumer Apps",
     "role_type": "Other",
     "first_seen": "2026-07-30T20:22:10.222804+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Lucid Motors::5190145007": {
     "id": "Lucid Motors::5190145007",
@@ -54260,7 +54260,7 @@
     "category": "Consumer Apps / Travel",
     "role_type": "Other",
     "first_seen": "2026-08-05T16:19:19.985835+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Stripe::6686634": {
     "id": "Stripe::6686634",
@@ -62389,7 +62389,7 @@
     "category": "Consumer Apps",
     "role_type": "Software Engineering",
     "first_seen": "2026-09-01T00:46:20.381573+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Stripe::8157838": {
     "id": "Stripe::8157838",
@@ -71486,7 +71486,7 @@
     "category": "Consumer Apps",
     "role_type": "Other",
     "first_seen": "2026-09-24T22:07:25.620108+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Stripe::8163193": {
     "id": "Stripe::8163193",
@@ -79241,7 +79241,7 @@
     "category": "Consumer Apps",
     "role_type": "Other",
     "first_seen": "2026-10-16T14:39:52.273336+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Stripe::8288876": {
     "id": "Stripe::8288876",
@@ -80825,7 +80825,7 @@
     "category": "Consumer Tech",
     "role_type": "Data Analytics",
     "first_seen": "2026-10-21T12:17:03.841138+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Apple::mdstpminterndata": {
     "id": "Apple::mdstpminterndata",
@@ -84631,7 +84631,7 @@
     "category": "Cool Startups / AI",
     "role_type": "Other",
     "first_seen": "2026-11-03T03:41:04.311186+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Figma::6236341004": {
     "id": "Figma::6236341004",
@@ -85764,7 +85764,7 @@
     "category": "Cool Startups / AI",
     "role_type": "Data Analytics",
     "first_seen": "2026-11-04T21:30:32.601182+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Anthropic::5471118008": {
     "id": "Anthropic::5471118008",
@@ -86622,7 +86622,7 @@
     "category": "Automotive",
     "role_type": "Marketing",
     "first_seen": "2026-11-06T11:55:48.851525+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Apple::internshipreasoningandagenticcapabilitiesofllms": {
     "id": "Apple::internshipreasoningandagenticcapabilitiesofllms",
@@ -89845,7 +89845,7 @@
     "category": "Beauty",
     "role_type": "Design",
     "first_seen": "2026-11-17T18:27:06.847588+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Hasbro::4510359009": {
     "id": "Hasbro::4510359009",
@@ -90516,7 +90516,7 @@
     "category": "Automotive",
     "role_type": "Other",
     "first_seen": "2026-11-19T00:01:40.358613+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "The Trade Desk::5294056007": {
     "id": "The Trade Desk::5294056007",
@@ -90604,7 +90604,7 @@
     "category": "Luxury Fashion",
     "role_type": "Other",
     "first_seen": "2026-11-19T16:42:44.669736+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Prada Group::miumiucrminternheadoffice": {
     "id": "Prada Group::miumiucrminternheadoffice",
@@ -91440,7 +91440,7 @@
     "category": "Consumer Tech",
     "role_type": "Software Engineering",
     "first_seen": "2026-11-20T21:30:19.988493+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Anthropic::5490974008": {
     "id": "Anthropic::5490974008",
@@ -93332,7 +93332,7 @@
     "category": "Consumer Apps",
     "role_type": "Other",
     "first_seen": "2026-12-01T14:50:33.442727+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Robinhood::8417892": {
     "id": "Robinhood::8417892",
@@ -95114,7 +95114,7 @@
     "category": "Luxury Fashion",
     "role_type": "Other",
     "first_seen": "2026-12-08T04:55:56.974469+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Khaite::5504079008": {
     "id": "Khaite::5504079008",
@@ -95488,6 +95488,193 @@
     "category": "Ad Tech",
     "role_type": "Product Management",
     "first_seen": "2026-12-08T05:01:06.499292+00:00",
+    "status": "open"
+  },
+  "Kering::keringgrouptalentinternstage": {
+    "id": "Kering::keringgrouptalentinternstage",
+    "brand": "Kering",
+    "title": "KERING Group Talent Intern (stage)",
+    "location": "See posting",
+    "url": "https://www.kering.com/en/talent/job-offers/en/talent/job-offers/europe/kering-group-talent-intern-stage/",
+    "category": "Luxury Fashion",
+    "role_type": "Other",
+    "first_seen": "2026-12-08T16:21:19.099391+00:00",
+    "status": "open"
+  },
+  "Coty::commercialinternboots": {
+    "id": "Coty::commercialinternboots",
+    "brand": "Coty",
+    "title": "Commercial Intern - Boots",
+    "location": "See posting",
+    "url": "https://careers.coty.com/go/Internships-&-Apprenticeships/8766001/job/London-Commercial-Intern-Boots-LND-SW19-4DR/1464136433/",
+    "category": "Beauty",
+    "role_type": "Other",
+    "first_seen": "2026-12-08T16:22:36.531219+00:00",
+    "status": "open"
+  },
+  "Shark Beauty::spring2027productdevelopmentcoopsharkjanuarytojuneneedhamma1": {
+    "id": "Shark Beauty::spring2027productdevelopmentcoopsharkjanuarytojuneneedhamma1",
+    "brand": "Shark Beauty",
+    "title": "Spring 2027: Product Development Co-op, Shark (January to June)Needham, MA12/08/2026",
+    "location": "See posting",
+    "url": "https://careers.sharkninja.com/search-jobs/intern/47204/1/job/needham/spring-2027-product-development-co-op-shark-january-to-june/47204/104342903136",
+    "category": "Beauty",
+    "role_type": "Other",
+    "first_seen": "2026-12-08T16:22:55.682848+00:00",
+    "status": "open"
+  },
+  "Shark Beauty::spring2027productdevelopmentcoopninjajanuarytojuneneedhamma1": {
+    "id": "Shark Beauty::spring2027productdevelopmentcoopninjajanuarytojuneneedhamma1",
+    "brand": "Shark Beauty",
+    "title": "Spring 2027: Product Development Co-op, Ninja (January to June)Needham, MA12/08/2026",
+    "location": "See posting",
+    "url": "https://careers.sharkninja.com/search-jobs/intern/47204/1/job/needham/spring-2027-product-development-co-op-ninja-january-to-june/47204/104342903072",
+    "category": "Beauty",
+    "role_type": "Other",
+    "first_seen": "2026-12-08T16:22:55.682933+00:00",
+    "status": "open"
+  },
+  "Proton::5072342101": {
+    "id": "Proton::5072342101",
+    "brand": "Proton",
+    "title": "Head of Marketing Technology",
+    "location": "London, UK",
+    "url": "https://job-boards.eu.greenhouse.io/proton/jobs/5072342101",
+    "category": "Productivity",
+    "role_type": "Marketing",
+    "first_seen": "2026-12-08T16:23:44.794816+00:00",
+    "status": "open"
+  },
+  "Hasbro::4531838009": {
+    "id": "Hasbro::4531838009",
+    "brand": "Hasbro",
+    "title": "Key Account Manager - T\u00fcrkiye",
+    "location": "T\u00fcrkiye",
+    "url": "https://job-boards.greenhouse.io/hasbro/jobs/4531838009",
+    "category": "Entertainment",
+    "role_type": "Other",
+    "first_seen": "2026-12-08T16:24:06.128136+00:00",
+    "status": "open"
+  },
+  "Stripe::8324988": {
+    "id": "Stripe::8324988",
+    "brand": "Stripe",
+    "title": "Technical Account Manager ",
+    "location": "Ireland ",
+    "url": "https://stripe.com/jobs/search?gh_jid=8324988",
+    "category": "Consumer Apps",
+    "role_type": "Other",
+    "first_seen": "2026-12-08T16:24:19.411278+00:00",
+    "status": "open"
+  },
+  "Lucid Motors::5319899007": {
+    "id": "Lucid Motors::5319899007",
+    "brand": "Lucid Motors",
+    "title": "Autotechnicus Marketing & PR Fleet",
+    "location": "Hilversum, NH",
+    "url": "https://lucidmotors.com/careers/search/5319899007?gh_jid=5319899007",
+    "category": "Automotive",
+    "role_type": "Marketing",
+    "first_seen": "2026-12-08T16:24:39.418382+00:00",
+    "status": "open"
+  },
+  "Lucid Motors::5320332007": {
+    "id": "Lucid Motors::5320332007",
+    "brand": "Lucid Motors",
+    "title": "Service Assistant, Millbrae (2nd shift)",
+    "location": "Millbrae, CA",
+    "url": "https://lucidmotors.com/careers/search/5320332007?gh_jid=5320332007",
+    "category": "Automotive",
+    "role_type": "Other",
+    "first_seen": "2026-12-08T16:24:39.478885+00:00",
+    "status": "open"
+  },
+  "Lucid Motors::5312321007": {
+    "id": "Lucid Motors::5312321007",
+    "brand": "Lucid Motors",
+    "title": "Service Concierge, Millbrae",
+    "location": "Millbrae, CA",
+    "url": "https://lucidmotors.com/careers/search/5312321007?gh_jid=5312321007",
+    "category": "Automotive",
+    "role_type": "Other",
+    "first_seen": "2026-12-08T16:24:39.481736+00:00",
+    "status": "open"
+  },
+  "Lucid Motors::5312319007": {
+    "id": "Lucid Motors::5312319007",
+    "brand": "Lucid Motors",
+    "title": "Service Detailer, Millbrae",
+    "location": "Millbrae, CA",
+    "url": "https://lucidmotors.com/careers/search/5312319007?gh_jid=5312319007",
+    "category": "Automotive",
+    "role_type": "Other",
+    "first_seen": "2026-12-08T16:24:39.482096+00:00",
+    "status": "open"
+  },
+  "Anthropic::5503786008": {
+    "id": "Anthropic::5503786008",
+    "brand": "Anthropic",
+    "title": "EMEA Tax Compliance Lead",
+    "location": "Dublin, IE",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503786008",
+    "category": "Cool Startups / AI",
+    "role_type": "Other",
+    "first_seen": "2026-12-08T16:25:02.371904+00:00",
+    "status": "open"
+  },
+  "Anthropic::5503126008": {
+    "id": "Anthropic::5503126008",
+    "brand": "Anthropic",
+    "title": "Insider Risk Investigator",
+    "location": "Boston, MA; New York City, NY; Washington, DC",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503126008",
+    "category": "Cool Startups / AI",
+    "role_type": "Other",
+    "first_seen": "2026-12-08T16:25:02.385258+00:00",
+    "status": "open"
+  },
+  "The Trade Desk::5320148007": {
+    "id": "The Trade Desk::5320148007",
+    "brand": "The Trade Desk",
+    "title": " Applied Scientist II, Deep Learning Forecasting",
+    "location": "New York",
+    "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5320148007",
+    "category": "Ad Tech",
+    "role_type": "Other",
+    "first_seen": "2026-12-08T16:25:19.530463+00:00",
+    "status": "open"
+  },
+  "The Trade Desk::5320099007": {
+    "id": "The Trade Desk::5320099007",
+    "brand": "The Trade Desk",
+    "title": "Applied Scientist II, Deep Learning Forecasting",
+    "location": "San Jose",
+    "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5320099007",
+    "category": "Ad Tech",
+    "role_type": "Other",
+    "first_seen": "2026-12-08T16:25:19.530665+00:00",
+    "status": "open"
+  },
+  "The Trade Desk::5320144007": {
+    "id": "The Trade Desk::5320144007",
+    "brand": "The Trade Desk",
+    "title": "Copy of Applied Scientist II, Deep Learning Forecasting",
+    "location": "Bellevue",
+    "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5320144007",
+    "category": "Ad Tech",
+    "role_type": "Other",
+    "first_seen": "2026-12-08T16:25:19.533208+00:00",
+    "status": "open"
+  },
+  "CASETiFY::6283163004": {
+    "id": "CASETiFY::6283163004",
+    "brand": "CASETiFY",
+    "title": "Marketing Intern (Korea - Seoul)",
+    "location": "Seoul, Seoul, South Korea",
+    "url": "https://job-boards.greenhouse.io/casetify/jobs/6283163004",
+    "category": "Fashion Tech",
+    "role_type": "Marketing",
+    "first_seen": "2026-12-08T16:25:40.538712+00:00",
     "status": "open"
   }
 }
