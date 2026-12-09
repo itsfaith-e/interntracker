@@ -45284,7 +45284,7 @@
     "category": "Beauty",
     "role_type": "Other",
     "first_seen": "2026-07-11T13:32:20.518901+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Coty::travelretailcommercialintern": {
     "id": "Coty::travelretailcommercialintern",
@@ -53600,7 +53600,7 @@
     "category": "Luxury Fashion",
     "role_type": "Other",
     "first_seen": "2026-08-03T22:09:52.631620+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Kering::bottegavenetainventorycontrolintern": {
     "id": "Kering::bottegavenetainventorycontrolintern",
@@ -53864,7 +53864,7 @@
     "category": "Consumer Apps",
     "role_type": "Other",
     "first_seen": "2026-08-04T15:58:30.690176+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Stripe::7986004": {
     "id": "Stripe::7986004",
@@ -55239,7 +55239,7 @@
     "category": "Cool Startups / AI",
     "role_type": "Software Engineering",
     "first_seen": "2026-08-10T09:27:02.776846+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Gymshark::4949416101": {
     "id": "Gymshark::4949416101",
@@ -56691,7 +56691,7 @@
     "category": "Entertainment",
     "role_type": "Other",
     "first_seen": "2026-08-13T22:44:50.026988+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Letterboxd::associateinvestigatortrustandsafety": {
     "id": "Letterboxd::associateinvestigatortrustandsafety",
@@ -56713,7 +56713,7 @@
     "category": "Entertainment",
     "role_type": "Other",
     "first_seen": "2026-08-13T22:44:50.028187+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Airbnb::8128736": {
     "id": "Airbnb::8128736",
@@ -58286,7 +58286,7 @@
     "category": "Cool Startups / AI",
     "role_type": "AI / Machine Learning",
     "first_seen": "2026-08-19T14:38:09.481988+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Anthropic::5387827008": {
     "id": "Anthropic::5387827008",
@@ -60618,7 +60618,7 @@
     "category": "Luxury Fashion",
     "role_type": "Other",
     "first_seen": "2026-08-25T20:58:12.627883+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Anthropic::5400362008": {
     "id": "Anthropic::5400362008",
@@ -69418,7 +69418,7 @@
     "category": "Consumer Apps",
     "role_type": "Other",
     "first_seen": "2026-09-18T17:37:26.540412+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Stripe::7472519": {
     "id": "Stripe::7472519",
@@ -76205,7 +76205,7 @@
     "category": "Fashion Tech",
     "role_type": "Other",
     "first_seen": "2026-10-07T20:10:10.955908+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Kering::gucciassociatestoredirectorhonoluluroyalhawaiian": {
     "id": "Kering::gucciassociatestoredirectorhonoluluroyalhawaiian",
@@ -79494,7 +79494,7 @@
     "category": "Automotive",
     "role_type": "Product Management",
     "first_seen": "2026-10-16T21:59:35.933999+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Lucid Motors::5267667007": {
     "id": "Lucid Motors::5267667007",
@@ -80572,7 +80572,7 @@
     "category": "Automotive",
     "role_type": "Other",
     "first_seen": "2026-10-20T19:55:39.016001+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Lucid Motors::5268683007": {
     "id": "Lucid Motors::5268683007",
@@ -84081,7 +84081,7 @@
     "category": "Fashion Tech / Ecomm",
     "role_type": "Ecommerce",
     "first_seen": "2026-10-30T18:49:31.713282+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "ALO Yoga::6235318004": {
     "id": "ALO Yoga::6235318004",
@@ -85445,7 +85445,7 @@
     "category": "Consumer Apps",
     "role_type": "Other",
     "first_seen": "2026-11-04T15:14:49.431121+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Robinhood::8070690": {
     "id": "Robinhood::8070690",
@@ -87568,7 +87568,7 @@
     "category": "Productivity",
     "role_type": "Other",
     "first_seen": "2026-11-10T12:16:41.802750+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Stripe::8158943": {
     "id": "Stripe::8158943",
@@ -90241,7 +90241,7 @@
     "category": "Beauty",
     "role_type": "Data Analytics",
     "first_seen": "2026-11-18T17:52:51.826293+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Stripe::8392755": {
     "id": "Stripe::8392755",
@@ -91231,7 +91231,7 @@
     "category": "Luxury Fashion",
     "role_type": "Other",
     "first_seen": "2026-11-20T21:27:02.235688+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Coty::accountingandtaxintern": {
     "id": "Coty::accountingandtaxintern",
@@ -92441,7 +92441,7 @@
     "category": "Entertainment",
     "role_type": "Other",
     "first_seen": "2026-11-25T09:01:13.971542+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Stripe::8411217": {
     "id": "Stripe::8411217",
@@ -96137,6 +96137,105 @@
     "category": "Ad Tech",
     "role_type": "Other",
     "first_seen": "2026-12-09T02:06:21.484982+00:00",
+    "status": "open"
+  },
+  "Coty::praktikantwerkstudentmwdsalesteammllerdach": {
+    "id": "Coty::praktikantwerkstudentmwdsalesteammllerdach",
+    "brand": "Coty",
+    "title": "Praktikant / Werkstudent (m/w/d) Sales Team M\u00fcller DACH",
+    "location": "See posting",
+    "url": "https://careers.coty.com/go/Internships-&-Apprenticeships/8766001/job/Darmstadt-Praktikant-Werkstudent-%28mwd%29-Sales-Team-M%C3%BCller-DACH-HE-64295/1464672733/",
+    "category": "Beauty",
+    "role_type": "Other",
+    "first_seen": "2026-12-09T15:18:09.545482+00:00",
+    "status": "open"
+  },
+  "Coty::internsalesdouglasteammwd": {
+    "id": "Coty::internsalesdouglasteammwd",
+    "brand": "Coty",
+    "title": "Intern Sales, Douglas Team (m/w/d)",
+    "location": "See posting",
+    "url": "https://careers.coty.com/go/Internships-&-Apprenticeships/8766001/job/Darmstadt-Intern-Sales%2C-Douglas-Team-%28mwd%29-HE-64295/1464660133/",
+    "category": "Beauty",
+    "role_type": "Other",
+    "first_seen": "2026-12-09T15:18:09.545636+00:00",
+    "status": "open"
+  },
+  "Coty::supplychaininternorderprocessing": {
+    "id": "Coty::supplychaininternorderprocessing",
+    "brand": "Coty",
+    "title": "Supply Chain Intern (Order Processing)",
+    "location": "See posting",
+    "url": "https://careers.coty.com/go/Internships-&-Apprenticeships/8766001/job/Kuala-Lumpur-Supply-Chain-Intern-%28Order-Processing%29-10-47810/1442666333/",
+    "category": "Beauty",
+    "role_type": "Other",
+    "first_seen": "2026-12-09T15:18:09.547436+00:00",
+    "status": "open"
+  },
+  "Figma::6280488004": {
+    "id": "Figma::6280488004",
+    "brand": "Figma",
+    "title": "Customer Support Specialist (Bengaluru, India)",
+    "location": "Bengaluru, India",
+    "url": "https://boards.greenhouse.io/figma/jobs/6280488004?gh_jid=6280488004",
+    "category": "Creative Tech",
+    "role_type": "Other",
+    "first_seen": "2026-12-09T15:18:41.265894+00:00",
+    "status": "open"
+  },
+  "Airbnb::8467045": {
+    "id": "Airbnb::8467045",
+    "brand": "Airbnb",
+    "title": "Law Enforcement Engagement Regional Lead, APAC",
+    "location": "Sydney, Australia",
+    "url": "https://careers.airbnb.com/positions/8467045?gh_jid=8467045",
+    "category": "Consumer Apps / Travel",
+    "role_type": "Other",
+    "first_seen": "2026-12-09T15:19:31.039134+00:00",
+    "status": "open"
+  },
+  "Airbnb::8463123": {
+    "id": "Airbnb::8463123",
+    "brand": "Airbnb",
+    "title": "Law Enforcement Engagement Regional Lead, APAC",
+    "location": "Singapore",
+    "url": "https://careers.airbnb.com/positions/8463123?gh_jid=8463123",
+    "category": "Consumer Apps / Travel",
+    "role_type": "Other",
+    "first_seen": "2026-12-09T15:19:31.039390+00:00",
+    "status": "open"
+  },
+  "Stripe::8405750": {
+    "id": "Stripe::8405750",
+    "brand": "Stripe",
+    "title": "Engineering Manager - Risk Engineering",
+    "location": "Dublin ",
+    "url": "https://stripe.com/jobs/search?gh_jid=8405750",
+    "category": "Consumer Apps",
+    "role_type": "Other",
+    "first_seen": "2026-12-09T15:19:38.838929+00:00",
+    "status": "open"
+  },
+  "Lucid Motors::5320727007": {
+    "id": "Lucid Motors::5320727007",
+    "brand": "Lucid Motors",
+    "title": "Intern, Supply Chain - Summer 2027 ",
+    "location": "Southfield, MI",
+    "url": "https://lucidmotors.com/careers/search/5320727007?gh_jid=5320727007",
+    "category": "Automotive",
+    "role_type": "Other",
+    "first_seen": "2026-12-09T15:19:55.635573+00:00",
+    "status": "open"
+  },
+  "Anthropic::5505693008": {
+    "id": "Anthropic::5505693008",
+    "brand": "Anthropic",
+    "title": "Finance & Strategy, GTM AMER Sales",
+    "location": "San Francisco, CA",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5505693008",
+    "category": "Cool Startups / AI",
+    "role_type": "Other",
+    "first_seen": "2026-12-09T15:20:07.781083+00:00",
     "status": "open"
   }
 }
