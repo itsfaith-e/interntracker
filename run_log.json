@@ -1,5 +1,223 @@
 [
   {
+    "timestamp": "2026-12-09T02:00:55.901194+00:00",
+    "brands_checked": 247,
+    "new_jobs_found": 42,
+    "errors": [],
+    "new_jobs": [
+      {
+        "brand": "Khaite",
+        "title": "Product Development, Knitwear Intern, Spring 2027",
+        "url": "https://job-boards.greenhouse.io/khaite/jobs/5505828008"
+      },
+      {
+        "brand": "Reformation",
+        "title": "Operations Associate, Temporary Part-Time - Fillmore",
+        "url": "https://job-boards.greenhouse.io/reformation/jobs/8463995"
+      },
+      {
+        "brand": "ALO Yoga",
+        "title": "Manager, Security Operations Center (SOC)",
+        "url": "https://boards.greenhouse.io/aloyoga/jobs/6281027004?gh_jid=6281027004"
+      },
+      {
+        "brand": "Figma",
+        "title": "Content Strategist",
+        "url": "https://boards.greenhouse.io/figma/jobs/6282461004?gh_jid=6282461004"
+      },
+      {
+        "brand": "Figma",
+        "title": "Manager, Creative Operations",
+        "url": "https://boards.greenhouse.io/figma/jobs/6278354004?gh_jid=6278354004"
+      },
+      {
+        "brand": "Figma",
+        "title": "Product Marketing Manager, Expressive Design",
+        "url": "https://boards.greenhouse.io/figma/jobs/6281209004?gh_jid=6281209004"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Android Engineer, Terminal, US",
+        "url": "https://stripe.com/jobs/search?gh_jid=8465328"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Design Engineer, Design AI",
+        "url": "https://stripe.com/jobs/search?gh_jid=8464634"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Manager, Recruiting and Interviewing Operations",
+        "url": "https://stripe.com/jobs/search?gh_jid=8438345"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Product Designer, Design AI",
+        "url": "https://stripe.com/jobs/search?gh_jid=8464591"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Product Designer, Revenue",
+        "url": "https://stripe.com/jobs/search?gh_jid=8448104"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Sales Manager, AI Startups - Grower",
+        "url": "https://stripe.com/jobs/search?gh_jid=8458015"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Software Engineer, Differentiated Onboarding",
+        "url": "https://stripe.com/jobs/search?gh_jid=8419657"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Software Engineer, Terminal Developer Productivity",
+        "url": "https://stripe.com/jobs/search?gh_jid=8318506"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Global Supply Manager (Electronic Components/Wiring Harness)",
+        "url": "https://lucidmotors.com/careers/search/5184024007?gh_jid=5184024007"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Intern, AI Strategy and Governance, Summer 2027",
+        "url": "https://lucidmotors.com/careers/search/5290803007?gh_jid=5290803007"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Intern, AI Strategy and Value Realization, Summer 2027",
+        "url": "https://lucidmotors.com/careers/search/5290807007?gh_jid=5290807007"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Intern, IT AI Engineering, Summer 2027",
+        "url": "https://lucidmotors.com/careers/search/5290776007?gh_jid=5290776007"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Intern, Supplier Industrialization Engineer, Summer 2027 ",
+        "url": "https://lucidmotors.com/careers/search/5321001007?gh_jid=5321001007"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Staff TPM, Electronics",
+        "url": "https://lucidmotors.com/careers/search/5281963007?gh_jid=5281963007"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Supply Chain Intern - Business Operations, Summer 2027",
+        "url": "https://lucidmotors.com/careers/search/5290872007?gh_jid=5290872007"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Community Engagement Manager, Data Centres (United Kingdom)",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5504935008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Data Center Mechanical Engineer",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5447795008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "GTM Support & Automation Analyst",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5448733008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Hardware Systems Engineer, Signal Integrity",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5505954008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Hardware Systems Engineer, Thermal",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5505796008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Manager, Compute Infrastructure Procurement Operations - Equipment Lease Administration",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5502282008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Product Designer",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5152817008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Public Sector Partner Program Lead",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5487213008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Research Counsel, Bio & Life Sciences",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5505985008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Research Engineer / Scientist,  Pretraining Alignment",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506000008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Staff+ Software Engineer, Multi-Agent Systems",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5505465008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Staff+ Software Engineer, Safeguards Model Releases",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5505736008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Structural Engineer, Data Center Infrastructure",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499889008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Technical Solutions Specialist, Data Operations ",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5504612008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Web Designer",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503196008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Web Designer, Editorial",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503193008"
+      },
+      {
+        "brand": "Scale AI",
+        "title": "Program Manager, Ethics & Compliance",
+        "url": "https://job-boards.greenhouse.io/scaleai/jobs/4761121005"
+      },
+      {
+        "brand": "Scale AI",
+        "title": "Site Reliability Engineer, Infrastructure & Security",
+        "url": "https://job-boards.greenhouse.io/scaleai/jobs/4761821005"
+      },
+      {
+        "brand": "Vercel",
+        "title": "Equity Plan Manager",
+        "url": "https://job-boards.greenhouse.io/vercel/jobs/6284012004"
+      },
+      {
+        "brand": "Mercury",
+        "title": "Software Engineering Intern - Summer 2027",
+        "url": "https://job-boards.greenhouse.io/mercury/jobs/6284031004"
+      },
+      {
+        "brand": "The Trade Desk",
+        "title": "Associate Manager, Accounts Payable",
+        "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5320519007"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-08T16:21:16.794199+00:00",
     "brands_checked": 247,
     "new_jobs_found": 17,
@@ -8854,13 +9072,6 @@
   },
   {
     "timestamp": "2026-10-17T13:05:43.069675+00:00",
-    "brands_checked": 247,
-    "new_jobs_found": 0,
-    "errors": [],
-    "new_jobs": []
-  },
-  {
-    "timestamp": "2026-10-17T09:02:35.362293+00:00",
     "brands_checked": 247,
     "new_jobs_found": 0,
     "errors": [],
