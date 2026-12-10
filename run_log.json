@@ -1,5 +1,153 @@
 [
   {
+    "timestamp": "2026-12-10T22:04:16.887131+00:00",
+    "brands_checked": 247,
+    "new_jobs_found": 28,
+    "errors": [],
+    "new_jobs": [
+      {
+        "brand": "Kering",
+        "title": "GUCCI Global Business Planning Intern",
+        "url": "https://www.kering.com/en/talent/job-offers/en/talent/job-offers/europe/gucci-global-business-planning-intern/"
+      },
+      {
+        "brand": "Balmain",
+        "title": "Internship (3)",
+        "url": "https://balmain-career.talent-soft.com/job/list-of-jobs.aspx?page=1&LCID=2057/job/list-of-jobs.aspx?changefacet=1&facet_Contract=2533"
+      },
+      {
+        "brand": "ALO Yoga",
+        "title": "Asset Protection Specialist, Retail - Yorkdale",
+        "url": "https://boards.greenhouse.io/aloyoga/jobs/6285858004?gh_jid=6285858004"
+      },
+      {
+        "brand": "Figma",
+        "title": "Customer Support Specialist",
+        "url": "https://boards.greenhouse.io/figma/jobs/6277975004?gh_jid=6277975004"
+      },
+      {
+        "brand": "Figma",
+        "title": "L&D & Onboarding Partner",
+        "url": "https://boards.greenhouse.io/figma/jobs/6281313004?gh_jid=6281313004"
+      },
+      {
+        "brand": "Figma",
+        "title": "Product Designer, FigJam",
+        "url": "https://boards.greenhouse.io/figma/jobs/6282422004?gh_jid=6282422004"
+      },
+      {
+        "brand": "Asana",
+        "title": "Software Engineer Intern",
+        "url": "https://www.asana.com/jobs/apply/8443370?gh_jid=8443370"
+      },
+      {
+        "brand": "Asana",
+        "title": "Software Engineer Intern",
+        "url": "https://www.asana.com/jobs/apply/8443383?gh_jid=8443383"
+      },
+      {
+        "brand": "Asana",
+        "title": "Software Engineer Intern",
+        "url": "https://www.asana.com/jobs/apply/8443434?gh_jid=8443434"
+      },
+      {
+        "brand": "Hasbro",
+        "title": "Key Account Specialist - T\u00fcrkiye",
+        "url": "https://job-boards.greenhouse.io/hasbro/jobs/4543605009"
+      },
+      {
+        "brand": "Airbnb",
+        "title": "Market Manager, Greece",
+        "url": "https://careers.airbnb.com/positions/8463862?gh_jid=8463862"
+      },
+      {
+        "brand": "Airbnb",
+        "title": "Team Lead, Account Management ",
+        "url": "https://careers.airbnb.com/positions/8336959?gh_jid=8336959"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Account Executive, Enterprise Marketplaces (Grower)",
+        "url": "https://stripe.com/jobs/search?gh_jid=8431965"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Account Executive, Product (Payouts Velocity Lifecycle) ",
+        "url": "https://stripe.com/jobs/search?gh_jid=8467498"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Data Insights Specialist",
+        "url": "https://stripe.com/jobs/search?gh_jid=8352145"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Paid Media Lead, OpenRouter",
+        "url": "https://stripe.com/jobs/search?gh_jid=8440115"
+      },
+      {
+        "brand": "Stripe",
+        "title": "People Support Associate (Recruitment Coordination)",
+        "url": "https://stripe.com/jobs/search?gh_jid=8447243"
+      },
+      {
+        "brand": "Stripe",
+        "title": "People Support Associate (Talent Mobility)",
+        "url": "https://stripe.com/jobs/search?gh_jid=8447237"
+      },
+      {
+        "brand": "Robinhood",
+        "title": "Manager, Global Mobility & Immigration",
+        "url": "https://boards.greenhouse.io/robinhood/jobs/8473628?t=gh_src=&gh_jid=8473628"
+      },
+      {
+        "brand": "Robinhood",
+        "title": "Operations Risk & Controls Specialist",
+        "url": "https://boards.greenhouse.io/robinhood/jobs/8473446?t=gh_src=&gh_jid=8473446"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Mobile Service Technician, Raleigh-Durham, NC ",
+        "url": "https://lucidmotors.com/careers/search/5280328007?gh_jid=5280328007"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Account Executive, Beneficial Deployments - India",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5505190008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Compute & Infrastructure Counsel, Regulatory Compliance",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5504676008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Copywriter, Enterprise",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503183008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Copywriter, Policy",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503180008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Data Center Operations Lead - Partner Site Operations",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507342008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "EMEA Communications Associate",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506393008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Manager, Account Executive - Startups",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5502443008"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-10T05:52:49.286959+00:00",
     "brands_checked": 247,
     "new_jobs_found": 44,
@@ -9332,13 +9480,6 @@
   },
   {
     "timestamp": "2026-10-17T21:37:01.190491+00:00",
-    "brands_checked": 247,
-    "new_jobs_found": 0,
-    "errors": [],
-    "new_jobs": []
-  },
-  {
-    "timestamp": "2026-10-17T19:03:27.322841+00:00",
     "brands_checked": 247,
     "new_jobs_found": 0,
     "errors": [],
