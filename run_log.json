@@ -1,5 +1,233 @@
 [
   {
+    "timestamp": "2026-12-10T05:52:49.286959+00:00",
+    "brands_checked": 247,
+    "new_jobs_found": 44,
+    "errors": [],
+    "new_jobs": [
+      {
+        "brand": "Reformation",
+        "title": "Operations Associate, Part Time - Flatiron",
+        "url": "https://job-boards.greenhouse.io/reformation/jobs/8306394"
+      },
+      {
+        "brand": "Net-a-Porter",
+        "title": "Affiliate & Influencer Associate Marketing Manager @ NET-A-PORTERNew York, NY, USA",
+        "url": "https://career.net-a-porter.com/open-positions?tx_gessulatjobs_search%5Baction%5D=search&tx_gessulatjobs_search%5Bcontroller%5D=JobSearch&cHash=f49ca6871206f33b7627ed1b85bbbb6d/open-positions/job-detail/affiliate-influencer-associate-marketing-manager-net-a-porter-r-17672-1"
+      },
+      {
+        "brand": "ALO Yoga",
+        "title": "SOC Analyst",
+        "url": "https://boards.greenhouse.io/aloyoga/jobs/6281137004?gh_jid=6281137004"
+      },
+      {
+        "brand": "Figma",
+        "title": "Director, Product Management - Design Systems",
+        "url": "https://boards.greenhouse.io/figma/jobs/6283245004?gh_jid=6283245004"
+      },
+      {
+        "brand": "Figma",
+        "title": "Solutions Consultant, Strategic",
+        "url": "https://boards.greenhouse.io/figma/jobs/6284146004?gh_jid=6284146004"
+      },
+      {
+        "brand": "Asana",
+        "title": "Content Marketing Lead",
+        "url": "https://www.asana.com/jobs/apply/8470433?gh_jid=8470433"
+      },
+      {
+        "brand": "Asana",
+        "title": "Technical Lead, Performance & Scalability",
+        "url": "https://www.asana.com/jobs/apply/8367463?gh_jid=8367463"
+      },
+      {
+        "brand": "Lucid Software",
+        "title": "NA Customer Success Manager",
+        "url": "https://job-boards.greenhouse.io/lucidsoftware/jobs/6285198004"
+      },
+      {
+        "brand": "Lucid Software",
+        "title": "Sales Engineer Intern - Summer 2027",
+        "url": "https://job-boards.greenhouse.io/lucidsoftware/jobs/5751217004"
+      },
+      {
+        "brand": "Riot Games",
+        "title": "Illustration Art Intern, Teamfight Tactics - Summer 2027InternshipsInternshipsLos Angeles, USA",
+        "url": "https://www.riotgames.com/en/work-with-us#search=intern/en/j/8356873"
+      },
+      {
+        "brand": "Crunchyroll",
+        "title": "Staff Software Engineer, Emerging Experiences",
+        "url": "https://boards.greenhouse.io/crunchyroll/jobs/8463425?gh_jid=8463425"
+      },
+      {
+        "brand": "Crunchyroll",
+        "title": "Staff Software Engineer, Studio & Experimentation",
+        "url": "https://boards.greenhouse.io/crunchyroll/jobs/8463375?gh_jid=8463375"
+      },
+      {
+        "brand": "Hasbro",
+        "title": "Electrical Engineer",
+        "url": "https://job-boards.greenhouse.io/hasbro/jobs/4532977009"
+      },
+      {
+        "brand": "Duolingo",
+        "title": "Director of Product Design",
+        "url": "https://careers.duolingo.com/jobs/8979122002?gh_jid=8979122002"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Account Executive Product (Billing) - China",
+        "url": "https://stripe.com/jobs/search?gh_jid=8416478"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Account Executive , Startups - Hunter ",
+        "url": "https://stripe.com/jobs/search?gh_jid=8413509"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Customer Success Manager (French-speaking)",
+        "url": "https://stripe.com/jobs/search?gh_jid=8469389"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Customer Success Manager (French-speaking)",
+        "url": "https://stripe.com/jobs/search?gh_jid=8469387"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Integrated Campaigns Manager, OpenRouter",
+        "url": "https://stripe.com/jobs/search?gh_jid=8445140"
+      },
+      {
+        "brand": "Stripe",
+        "title": "People Support Associate (Core Ops)",
+        "url": "https://stripe.com/jobs/search?gh_jid=8447255"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Sales Manager, AI Startups - Grower",
+        "url": "https://stripe.com/jobs/search?gh_jid=8458010"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Strategic Account Executive, AI Startups - Grower",
+        "url": "https://stripe.com/jobs/search?gh_jid=8383698"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Technical Recruiter (Fixed Term Contract)",
+        "url": "https://stripe.com/jobs/search?gh_jid=8163183"
+      },
+      {
+        "brand": "Robinhood",
+        "title": "Android Engineer",
+        "url": "https://boards.greenhouse.io/robinhood/jobs/7776330?t=gh_src=&gh_jid=7776330"
+      },
+      {
+        "brand": "Robinhood",
+        "title": "Network Engineer",
+        "url": "https://boards.greenhouse.io/robinhood/jobs/8458813?t=gh_src=&gh_jid=8458813"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Intern, Supply Chain - Summer 2027 ",
+        "url": "https://lucidmotors.com/careers/search/5321776007?gh_jid=5321776007"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Intern, Supply Chain - Summer 2027 ",
+        "url": "https://lucidmotors.com/careers/search/5321869007?gh_jid=5321869007"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Mobile Service Technician - Detroit, MI",
+        "url": "https://lucidmotors.com/careers/search/5321609007?gh_jid=5321609007"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Parts Advisor, King of Prussia",
+        "url": "https://lucidmotors.com/careers/search/5318552007?gh_jid=5318552007"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Parts Advisor, Plainview",
+        "url": "https://lucidmotors.com/careers/search/5296709007?gh_jid=5296709007"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Service Advisor, Plainview",
+        "url": "https://lucidmotors.com/careers/search/5320243007?gh_jid=5320243007"
+      },
+      {
+        "brand": "Apple",
+        "title": "RF Hardware Engineer Intern (Multi-Radio Coexistence) - Shanghai or Shenzhen",
+        "url": "https://jobs.apple.com/en-us/search?team=Internships-STDNT-INTRN/en-us/details/200696498-3715/rf-hardware-engineer-intern-multi-radio-coexistence-shanghai-or-shenzhen?team=STDNT"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Applied AI Engineering Manager, Beneficial Deployments,  Life Sciences (AI in Molecular Design)",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506988008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Area Lead, Data Center Security (Texas West)",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499517008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Chip Design Verification Engineer",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506994008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Chip Physical Design Engineer",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506813008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Copywriter, Web",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503175008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "International Policy Lead, Technical Government Partnerships",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506885008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Safeguards Enforcement Analyst, Conventional Weapons",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503554008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "[Seoul] Applied AI Architect, Cyber",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507449008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "[Tokyo] Applied AI Architect, Cyber",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507447008"
+      },
+      {
+        "brand": "Scale AI",
+        "title": "Growth Strategy & Operations Manager",
+        "url": "https://job-boards.greenhouse.io/scaleai/jobs/4761957005"
+      },
+      {
+        "brand": "Scale AI",
+        "title": "Product Operations Lead",
+        "url": "https://job-boards.greenhouse.io/scaleai/jobs/4759780005"
+      },
+      {
+        "brand": "Klaviyo",
+        "title": "Deal Desk Specialist",
+        "url": "https://www.klaviyo.com/careers/jobs/8227762003?gh_jid=8227762003"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-09T15:17:05.484436+00:00",
     "brands_checked": 247,
     "new_jobs_found": 9,
@@ -9111,13 +9339,6 @@
   },
   {
     "timestamp": "2026-10-17T19:03:27.322841+00:00",
-    "brands_checked": 247,
-    "new_jobs_found": 0,
-    "errors": [],
-    "new_jobs": []
-  },
-  {
-    "timestamp": "2026-10-17T16:35:12.155773+00:00",
     "brands_checked": 247,
     "new_jobs_found": 0,
     "errors": [],
