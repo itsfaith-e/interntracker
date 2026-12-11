@@ -1,5 +1,58 @@
 [
   {
+    "timestamp": "2026-12-11T11:41:38.886312+00:00",
+    "brands_checked": 247,
+    "new_jobs_found": 9,
+    "errors": [],
+    "new_jobs": [
+      {
+        "brand": "Kering",
+        "title": "BOTTEGA VENETA EMEA Architecture Intern (Curricular Internship Only)",
+        "url": "https://www.kering.com/en/talent/job-offers/en/talent/job-offers/europe/bottega-veneta-emea-architecture-intern-curricular-internship-only/"
+      },
+      {
+        "brand": "Figma",
+        "title": "Manager, Designer Advocates - Figma Weave (New York, United States)",
+        "url": "https://boards.greenhouse.io/figma/jobs/6266096004?gh_jid=6266096004"
+      },
+      {
+        "brand": "Lucid Software",
+        "title": "Product Manager, Business Systems",
+        "url": "https://job-boards.greenhouse.io/lucidsoftware/jobs/6288917004"
+      },
+      {
+        "brand": "Crunchyroll",
+        "title": "Manager, eCommerce Design",
+        "url": "https://boards.greenhouse.io/crunchyroll/jobs/8473633?gh_jid=8473633"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Intern, ADAS Product Benchmarking & Analytics, Summer 2027",
+        "url": "https://lucidmotors.com/careers/search/5290782007?gh_jid=5290782007"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Service Technician, Toronto",
+        "url": "https://lucidmotors.com/careers/search/5323219007?gh_jid=5323219007"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Grants Manager, Corporate Philanthropy",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507497008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Staff+ Software Engineer, Multi-Agent Systems",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5508560008"
+      },
+      {
+        "brand": "Klaviyo",
+        "title": "Commercial Account Executive - ANZ",
+        "url": "https://www.klaviyo.com/careers/jobs/8208755003?gh_jid=8208755003"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-10T22:04:16.887131+00:00",
     "brands_checked": 247,
     "new_jobs_found": 28,
@@ -9473,13 +9526,6 @@
   },
   {
     "timestamp": "2026-10-17T23:48:26.945745+00:00",
-    "brands_checked": 247,
-    "new_jobs_found": 0,
-    "errors": [],
-    "new_jobs": []
-  },
-  {
-    "timestamp": "2026-10-17T21:37:01.190491+00:00",
     "brands_checked": 247,
     "new_jobs_found": 0,
     "errors": [],
