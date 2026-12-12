@@ -65799,7 +65799,7 @@
     "category": "Beauty",
     "role_type": "Other",
     "first_seen": "2026-09-10T19:06:23.863395+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Stripe::8126984": {
     "id": "Stripe::8126984",
@@ -97468,6 +97468,17 @@
     "category": "Fashion Tech / Ecomm",
     "role_type": "Other",
     "first_seen": "2026-12-12T05:23:45.252397+00:00",
+    "status": "open"
+  },
+  "Hasbro::4549527009": {
+    "id": "Hasbro::4549527009",
+    "brand": "Hasbro",
+    "title": "Associate Manager, Global Events (Contingent/Contract)",
+    "location": "Renton, Washington, United States",
+    "url": "https://job-boards.greenhouse.io/hasbro/jobs/4549527009",
+    "category": "Entertainment",
+    "role_type": "Other",
+    "first_seen": "2026-12-12T21:00:02.565248+00:00",
     "status": "open"
   }
 }

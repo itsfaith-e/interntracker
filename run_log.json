@@ -1,5 +1,23 @@
 [
   {
+    "timestamp": "2026-12-12T20:57:39.701042+00:00",
+    "brands_checked": 246,
+    "new_jobs_found": 1,
+    "errors": [
+      {
+        "brand": "Later",
+        "error": "'NoneType' object has no attribute 'lower'"
+      }
+    ],
+    "new_jobs": [
+      {
+        "brand": "Hasbro",
+        "title": "Associate Manager, Global Events (Contingent/Contract)",
+        "url": "https://job-boards.greenhouse.io/hasbro/jobs/4549527009"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-12T05:19:24.264871+00:00",
     "brands_checked": 246,
     "new_jobs_found": 31,
@@ -9676,19 +9694,6 @@
         "brand": "Lucid Motors",
         "title": "Software Support Engineer",
         "url": "https://lucidmotors.com/careers/search/5213585007?gh_jid=5213585007"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-18T03:27:53.049520+00:00",
-    "brands_checked": 247,
-    "new_jobs_found": 1,
-    "errors": [],
-    "new_jobs": [
-      {
-        "brand": "Anthropic",
-        "title": "Manager, Account Executive",
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5391356008"
       }
     ]
   }
