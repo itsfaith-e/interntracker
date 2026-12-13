@@ -1,5 +1,17 @@
 [
   {
+    "timestamp": "2026-12-13T09:01:55.909052+00:00",
+    "brands_checked": 246,
+    "new_jobs_found": 0,
+    "errors": [
+      {
+        "brand": "Later",
+        "error": "'NoneType' object has no attribute 'lower'"
+      }
+    ],
+    "new_jobs": []
+  },
+  {
     "timestamp": "2026-12-12T20:57:39.701042+00:00",
     "brands_checked": 246,
     "new_jobs_found": 1,
@@ -9683,18 +9695,5 @@
     "new_jobs_found": 0,
     "errors": [],
     "new_jobs": []
-  },
-  {
-    "timestamp": "2026-10-18T08:17:24.953512+00:00",
-    "brands_checked": 247,
-    "new_jobs_found": 1,
-    "errors": [],
-    "new_jobs": [
-      {
-        "brand": "Lucid Motors",
-        "title": "Software Support Engineer",
-        "url": "https://lucidmotors.com/careers/search/5213585007?gh_jid=5213585007"
-      }
-    ]
   }
 ]
