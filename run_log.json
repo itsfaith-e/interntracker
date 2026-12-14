@@ -1,5 +1,68 @@
 [
   {
+    "timestamp": "2026-12-14T16:08:09.657927+00:00",
+    "brands_checked": 246,
+    "new_jobs_found": 10,
+    "errors": [
+      {
+        "brand": "Later",
+        "error": "'NoneType' object has no attribute 'lower'"
+      }
+    ],
+    "new_jobs": [
+      {
+        "brand": "Figma",
+        "title": "AI Engineer",
+        "url": "https://boards.greenhouse.io/figma/jobs/6283943004?gh_jid=6283943004"
+      },
+      {
+        "brand": "Asana",
+        "title": "Customer Success Manager (Korean speaking)",
+        "url": "https://www.asana.com/jobs/apply/8350821?gh_jid=8350821"
+      },
+      {
+        "brand": "Hasbro",
+        "title": "QC Engineer",
+        "url": "https://job-boards.greenhouse.io/hasbro/jobs/4534113009"
+      },
+      {
+        "brand": "Airbnb",
+        "title": "Market Manager",
+        "url": "https://careers.airbnb.com/positions/8485107?gh_jid=8485107"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Product Support Manager ",
+        "url": "https://stripe.com/jobs/search?gh_jid=8353947"
+      },
+      {
+        "brand": "Robinhood",
+        "title": "Fraud Investigator",
+        "url": "https://boards.greenhouse.io/robinhood/jobs/8477226?t=gh_src=&gh_jid=8477226"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Applied AI Architect (Tokyo)",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509643008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Cybersecurity Sales Specialist",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509434008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Cybersecurity Sales Specialist",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509432008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Staff+ Research Engineer, RL Data",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509744008"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-14T01:14:43.790676+00:00",
     "brands_checked": 246,
     "new_jobs_found": 2,
@@ -9698,18 +9761,5 @@
     "new_jobs_found": 0,
     "errors": [],
     "new_jobs": []
-  },
-  {
-    "timestamp": "2026-10-18T16:23:14.247828+00:00",
-    "brands_checked": 247,
-    "new_jobs_found": 1,
-    "errors": [],
-    "new_jobs": [
-      {
-        "brand": "Anthropic",
-        "title": "Principal Engineer Capacity/Compute",
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5456039008"
-      }
-    ]
   }
 ]
