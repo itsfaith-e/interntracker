@@ -1,5 +1,28 @@
 [
   {
+    "timestamp": "2026-12-14T01:14:43.790676+00:00",
+    "brands_checked": 246,
+    "new_jobs_found": 2,
+    "errors": [
+      {
+        "brand": "Later",
+        "error": "'NoneType' object has no attribute 'lower'"
+      }
+    ],
+    "new_jobs": [
+      {
+        "brand": "Lucid Motors",
+        "title": "Maintenance Technician",
+        "url": "https://lucidmotors.com/careers/search/5299719007?gh_jid=5299719007"
+      },
+      {
+        "brand": "StockX",
+        "title": "Engineering Manager",
+        "url": "https://job-boards.greenhouse.io/stockx/jobs/8980341002"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-13T09:01:55.909052+00:00",
     "brands_checked": 246,
     "new_jobs_found": 0,
@@ -9688,12 +9711,5 @@
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5456039008"
       }
     ]
-  },
-  {
-    "timestamp": "2026-10-18T12:44:06.769305+00:00",
-    "brands_checked": 247,
-    "new_jobs_found": 0,
-    "errors": [],
-    "new_jobs": []
   }
 ]
