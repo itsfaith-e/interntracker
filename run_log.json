@@ -1,5 +1,143 @@
 [
   {
+    "timestamp": "2026-12-15T12:55:44.157724+00:00",
+    "brands_checked": 246,
+    "new_jobs_found": 25,
+    "errors": [
+      {
+        "brand": "Later",
+        "error": "'NoneType' object has no attribute 'lower'"
+      }
+    ],
+    "new_jobs": [
+      {
+        "brand": "Kering",
+        "title": "BOTTEGA VENETA EMEA HR Intern",
+        "url": "https://www.kering.com/en/talent/job-offers/en/talent/job-offers/europe/bottega-veneta-emea-hr-intern/"
+      },
+      {
+        "brand": "Kering",
+        "title": "SAINT LAURENT West Coast Visual Merchandising Spring Intern",
+        "url": "https://www.kering.com/en/talent/job-offers/en/talent/job-offers/northern-america/saint-laurent-west-coast-visual-merchandising-spring-intern/"
+      },
+      {
+        "brand": "Theory",
+        "title": "Associate Planner",
+        "url": "https://www.linkedin.com/jobs/view/associate-planner-at-theory-4502242094?refId=elmOXB7VEApYjDt0Q%2BOCzw%3D%3D&trackingId=UGQbKws5vnGy7Pz%2F3jLv3g%3D%3D"
+      },
+      {
+        "brand": "Coty",
+        "title": "Intern HR (m/w/d)",
+        "url": "https://careers.coty.com/go/Internships-&-Apprenticeships/8766001/job/Darmstadt-Intern-HR-%28mwd%29-HE-64295/1466279433/"
+      },
+      {
+        "brand": "Coty",
+        "title": "Marketing Prestige intern - Burberry, Kylie and Lancster",
+        "url": "https://careers.coty.com/go/Internships-&-Apprenticeships/8766001/job/Amsterdam-Marketing-Prestige-intern-Burberry%2C-Kylie-and-Lancster-NH-1082VA/1461506833/"
+      },
+      {
+        "brand": "Shark Beauty",
+        "title": "Social /Shark Social Studio Co-op Spring 2027 (January to June 2027)Irvine, CA12/11/2026",
+        "url": "https://careers.sharkninja.com/search-jobs/intern/47204/1/job/irvine/social-shark-social-studio-co-op-spring-2027-january-to-june-2027/47204/104482705488"
+      },
+      {
+        "brand": "Figma",
+        "title": "Communications Manager (S\u00e3o Paulo, Brazil)",
+        "url": "https://boards.greenhouse.io/figma/jobs/6291419004?gh_jid=6291419004"
+      },
+      {
+        "brand": "Crunchyroll",
+        "title": "Finance Transformation Change Manager",
+        "url": "https://boards.greenhouse.io/crunchyroll/jobs/8471498?gh_jid=8471498"
+      },
+      {
+        "brand": "A24",
+        "title": "Publicity Intern (Remote)Remote",
+        "url": "https://a24films.com/jobs/jobs/8485745"
+      },
+      {
+        "brand": "Airbnb",
+        "title": "Market Manager, Indonesia",
+        "url": "https://careers.airbnb.com/positions/8382057?gh_jid=8382057"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Commercial Counsel",
+        "url": "https://stripe.com/jobs/search?gh_jid=8466019"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Finance & Strategy Analyst, Crypto",
+        "url": "https://stripe.com/jobs/search?gh_jid=8477964"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Head of Startup & Investor Partnership, EMEA",
+        "url": "https://stripe.com/jobs/search?gh_jid=8437830"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Program Manager, Solutions Architecture (Product Interlock)",
+        "url": "https://stripe.com/jobs/search?gh_jid=8465119"
+      },
+      {
+        "brand": "Robinhood",
+        "title": "Android Engineer, Crypto Core Trading",
+        "url": "https://boards.greenhouse.io/robinhood/jobs/8477674?t=gh_src=&gh_jid=8477674"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Associate Service Technician ( 2nd Shift ) Tysons Galleria",
+        "url": "https://lucidmotors.com/careers/search/5190155007?gh_jid=5190155007"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Sr. Staff Paralegal Litigation",
+        "url": "https://lucidmotors.com/careers/search/5315712007?gh_jid=5315712007"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Staff Analyst, Risk Compliance Financial Services",
+        "url": "https://lucidmotors.com/careers/search/5311684007?gh_jid=5311684007"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Manager, Strategic Account Executive, Tech",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503976008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Staff+ Software Engineer, Developer Experience",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5510980008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Strategic Business Development Lead, Cyber",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5510787008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Strategic Operations Manager",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5510744008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Workday Business Systems Analyst, PATT",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509366008"
+      },
+      {
+        "brand": "Scale AI",
+        "title": "Strategic Finance Manager, Corporate",
+        "url": "https://job-boards.greenhouse.io/scaleai/jobs/4757373005"
+      },
+      {
+        "brand": "Klaviyo",
+        "title": "IT Specialist",
+        "url": "https://www.klaviyo.com/careers/jobs/8231493003?gh_jid=8231493003"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-14T16:08:09.657927+00:00",
     "brands_checked": 246,
     "new_jobs_found": 10,
@@ -9750,13 +9888,6 @@
   },
   {
     "timestamp": "2026-10-18T21:18:07.765695+00:00",
-    "brands_checked": 247,
-    "new_jobs_found": 0,
-    "errors": [],
-    "new_jobs": []
-  },
-  {
-    "timestamp": "2026-10-18T18:47:52.305267+00:00",
     "brands_checked": 247,
     "new_jobs_found": 0,
     "errors": [],
