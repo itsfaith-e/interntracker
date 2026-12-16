@@ -45911,7 +45911,7 @@
     "category": "Travel",
     "role_type": "Other",
     "first_seen": "2026-07-11T16:00:50.088389+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Stripe::8050878": {
     "id": "Stripe::8050878",
@@ -59815,7 +59815,7 @@
     "category": "Cool Startups / AI",
     "role_type": "Other",
     "first_seen": "2026-08-24T15:43:46.946006+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Scale AI::4622826005": {
     "id": "Scale AI::4622826005",
@@ -67383,7 +67383,7 @@
     "category": "Consumer Apps",
     "role_type": "Software Engineering",
     "first_seen": "2026-09-14T23:23:38.784961+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Lucid Motors::5238048007": {
     "id": "Lucid Motors::5238048007",
@@ -70991,7 +70991,7 @@
     "category": "Cool Startups / AI",
     "role_type": "AI / Machine Learning",
     "first_seen": "2026-09-23T13:01:34.881310+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Anthropic::5431235008": {
     "id": "Anthropic::5431235008",
@@ -71959,7 +71959,7 @@
     "category": "Premium Fashion",
     "role_type": "Other",
     "first_seen": "2026-09-25T19:54:02.502670+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Coty::supplychainplanninginternexo": {
     "id": "Coty::supplychainplanninginternexo",
@@ -74786,7 +74786,7 @@
     "category": "Consumer Apps",
     "role_type": "Other",
     "first_seen": "2026-10-05T15:11:51.221616+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Stripe::8248096": {
     "id": "Stripe::8248096",
@@ -79549,7 +79549,7 @@
     "category": "Cool Startups / AI",
     "role_type": "Other",
     "first_seen": "2026-10-17T04:53:32.630001+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Anthropic::5453573008": {
     "id": "Anthropic::5453573008",
@@ -80396,7 +80396,7 @@
     "category": "Luxury Fashion",
     "role_type": "Other",
     "first_seen": "2026-10-20T15:44:55.556571+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Disney::disneyliveentertainmentindustrialdesigninternspring2027waltd": {
     "id": "Disney::disneyliveentertainmentindustrialdesigninternspring2027waltd",
@@ -83179,7 +83179,7 @@
     "category": "Premium Fashion",
     "role_type": "Other",
     "first_seen": "2026-10-29T01:37:02.532578+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Stripe::8154295": {
     "id": "Stripe::8154295",
@@ -83905,7 +83905,7 @@
     "category": "Consumer Apps",
     "role_type": "Other",
     "first_seen": "2026-10-30T18:47:43.989193+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Stripe::8330131": {
     "id": "Stripe::8330131",
@@ -85082,7 +85082,7 @@
     "category": "Creative Tech",
     "role_type": "Design",
     "first_seen": "2026-11-04T00:08:32.395067+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Figma::6240900004": {
     "id": "Figma::6240900004",
@@ -85610,7 +85610,7 @@
     "category": "Creative Tech",
     "role_type": "Marketing",
     "first_seen": "2026-11-04T21:28:07.407509+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Hasbro::4479105009": {
     "id": "Hasbro::4479105009",
@@ -86501,7 +86501,7 @@
     "category": "Gaming",
     "role_type": "Other",
     "first_seen": "2026-11-06T03:35:44.505555+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Crunchyroll::8304955": {
     "id": "Crunchyroll::8304955",
@@ -86875,7 +86875,7 @@
     "category": "Creative Tech",
     "role_type": "Other",
     "first_seen": "2026-11-06T23:43:49.651168+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Lucid Software::6250081004": {
     "id": "Lucid Software::6250081004",
@@ -86963,7 +86963,7 @@
     "category": "Cool Startups / AI",
     "role_type": "Other",
     "first_seen": "2026-11-06T23:45:32.951919+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Scale AI::4751693005": {
     "id": "Scale AI::4751693005",
@@ -87821,7 +87821,7 @@
     "category": "Automotive",
     "role_type": "Other",
     "first_seen": "2026-11-10T19:59:07.472874+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Lucid Motors::5277819007": {
     "id": "Lucid Motors::5277819007",
@@ -88657,7 +88657,7 @@
     "category": "Cool Startups",
     "role_type": "Other",
     "first_seen": "2026-11-12T19:41:45.756513+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Coty::electromechanicalengineercoop": {
     "id": "Coty::electromechanicalengineercoop",
@@ -89526,7 +89526,7 @@
     "category": "Automotive",
     "role_type": "Other",
     "first_seen": "2026-11-17T01:02:25.092609+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Lucid Motors::5190143007": {
     "id": "Lucid Motors::5190143007",
@@ -89691,7 +89691,7 @@
     "category": "Cool Startups / AI",
     "role_type": "AI / Machine Learning",
     "first_seen": "2026-11-17T01:03:27.435107+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Anthropic::5484144008": {
     "id": "Anthropic::5484144008",
@@ -90692,7 +90692,7 @@
     "category": "Consumer Apps",
     "role_type": "Data Analytics",
     "first_seen": "2026-11-19T16:45:38.161081+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Lucid Motors::5302000007": {
     "id": "Lucid Motors::5302000007",
@@ -91440,7 +91440,7 @@
     "category": "Consumer Tech",
     "role_type": "Software Engineering",
     "first_seen": "2026-11-20T21:30:19.988493+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Anthropic::5490974008": {
     "id": "Anthropic::5490974008",
@@ -93651,7 +93651,7 @@
     "category": "Consumer Apps",
     "role_type": "Marketing",
     "first_seen": "2026-12-02T12:58:27.330137+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Stripe::8435342": {
     "id": "Stripe::8435342",
@@ -94289,7 +94289,7 @@
     "category": "Productivity",
     "role_type": "Other",
     "first_seen": "2026-12-04T08:55:04.714112+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Asana::8414935": {
     "id": "Asana::8414935",
@@ -98403,6 +98403,292 @@
     "category": "Cool Startups",
     "role_type": "Software Engineering",
     "first_seen": "2026-12-16T17:32:20.064574+00:00",
+    "status": "open"
+  },
+  "Notion::internalcommunicationsleadepdsanfranciscocalifornia": {
+    "id": "Notion::internalcommunicationsleadepdsanfranciscocalifornia",
+    "brand": "Notion",
+    "title": "Internal Communications Lead, EPDSan Francisco, California",
+    "location": "San Francisco",
+    "url": "https://jobs.ashbyhq.com/notion/fa8774a1-cf25-4837-913f-a295d1aa93da",
+    "category": "Productivity",
+    "role_type": "Marketing",
+    "first_seen": "2026-12-16T23:32:42.825067+00:00",
+    "status": "open"
+  },
+  "Airbnb::8496231": {
+    "id": "Airbnb::8496231",
+    "brand": "Airbnb",
+    "title": "Market Associate",
+    "location": "California, United States, Oregon, United States, Washington, United States, Hawaii, United States",
+    "url": "https://careers.airbnb.com/positions/8496231?gh_jid=8496231",
+    "category": "Consumer Apps / Travel",
+    "role_type": "Other",
+    "first_seen": "2026-12-16T23:33:39.603784+00:00",
+    "status": "open"
+  },
+  "Stripe::8470912": {
+    "id": "Stripe::8470912",
+    "brand": "Stripe",
+    "title": "Account Executive, Enterprise (Grower)",
+    "location": "Chicago",
+    "url": "https://stripe.com/jobs/search?gh_jid=8470912",
+    "category": "Consumer Apps",
+    "role_type": "Other",
+    "first_seen": "2026-12-16T23:33:45.033497+00:00",
+    "status": "open"
+  },
+  "Robinhood::8469698": {
+    "id": "Robinhood::8469698",
+    "brand": "Robinhood",
+    "title": "Associate Product Manager",
+    "location": "New York, NY",
+    "url": "https://boards.greenhouse.io/robinhood/jobs/8469698?t=gh_src=&gh_jid=8469698",
+    "category": "Consumer Apps",
+    "role_type": "Product Management",
+    "first_seen": "2026-12-16T23:33:48.645394+00:00",
+    "status": "open"
+  },
+  "Robinhood::8469660": {
+    "id": "Robinhood::8469660",
+    "brand": "Robinhood",
+    "title": "Finance & Strategy Analyst",
+    "location": "New York, NY",
+    "url": "https://boards.greenhouse.io/robinhood/jobs/8469660?t=gh_src=&gh_jid=8469660",
+    "category": "Consumer Apps",
+    "role_type": "Other",
+    "first_seen": "2026-12-16T23:33:48.652128+00:00",
+    "status": "open"
+  },
+  "Robinhood::8477136": {
+    "id": "Robinhood::8477136",
+    "brand": "Robinhood",
+    "title": "Software Engineer",
+    "location": "Menlo Park, CA",
+    "url": "https://boards.greenhouse.io/robinhood/jobs/8477136?t=gh_src=&gh_jid=8477136",
+    "category": "Consumer Apps",
+    "role_type": "Software Engineering",
+    "first_seen": "2026-12-16T23:33:48.663491+00:00",
+    "status": "open"
+  },
+  "Robinhood::8477132": {
+    "id": "Robinhood::8477132",
+    "brand": "Robinhood",
+    "title": "Software Engineer",
+    "location": "Menlo Park, CA",
+    "url": "https://boards.greenhouse.io/robinhood/jobs/8477132?t=gh_src=&gh_jid=8477132",
+    "category": "Consumer Apps",
+    "role_type": "Software Engineering",
+    "first_seen": "2026-12-16T23:33:48.663630+00:00",
+    "status": "open"
+  },
+  "Robinhood::8469412": {
+    "id": "Robinhood::8469412",
+    "brand": "Robinhood",
+    "title": "Software Engineer",
+    "location": "Bellevue, WA",
+    "url": "https://boards.greenhouse.io/robinhood/jobs/8469412?t=gh_src=&gh_jid=8469412",
+    "category": "Consumer Apps",
+    "role_type": "Software Engineering",
+    "first_seen": "2026-12-16T23:33:48.663765+00:00",
+    "status": "open"
+  },
+  "Robinhood::8477126": {
+    "id": "Robinhood::8477126",
+    "brand": "Robinhood",
+    "title": "Software Engineer",
+    "location": "New York, NY",
+    "url": "https://boards.greenhouse.io/robinhood/jobs/8477126?t=gh_src=&gh_jid=8477126",
+    "category": "Consumer Apps",
+    "role_type": "Software Engineering",
+    "first_seen": "2026-12-16T23:33:48.663893+00:00",
+    "status": "open"
+  },
+  "Robinhood::8477099": {
+    "id": "Robinhood::8477099",
+    "brand": "Robinhood",
+    "title": "Software Engineer",
+    "location": "New York, NY",
+    "url": "https://boards.greenhouse.io/robinhood/jobs/8477099?t=gh_src=&gh_jid=8477099",
+    "category": "Consumer Apps",
+    "role_type": "Software Engineering",
+    "first_seen": "2026-12-16T23:33:48.664007+00:00",
+    "status": "open"
+  },
+  "Robinhood::8469399": {
+    "id": "Robinhood::8469399",
+    "brand": "Robinhood",
+    "title": "Software Engineer ",
+    "location": "Menlo Park, CA",
+    "url": "https://boards.greenhouse.io/robinhood/jobs/8469399?t=gh_src=&gh_jid=8469399",
+    "category": "Consumer Apps",
+    "role_type": "Software Engineering",
+    "first_seen": "2026-12-16T23:33:48.664215+00:00",
+    "status": "open"
+  },
+  "Robinhood::8469139": {
+    "id": "Robinhood::8469139",
+    "brand": "Robinhood",
+    "title": "Software Engineer ",
+    "location": "Menlo Park, CA",
+    "url": "https://boards.greenhouse.io/robinhood/jobs/8469139?t=gh_src=&gh_jid=8469139",
+    "category": "Consumer Apps",
+    "role_type": "Software Engineering",
+    "first_seen": "2026-12-16T23:33:48.664319+00:00",
+    "status": "open"
+  },
+  "Robinhood::8469740": {
+    "id": "Robinhood::8469740",
+    "brand": "Robinhood",
+    "title": "Staff Software Engineer",
+    "location": "Menlo Park, CA",
+    "url": "https://boards.greenhouse.io/robinhood/jobs/8469740?t=gh_src=&gh_jid=8469740",
+    "category": "Consumer Apps",
+    "role_type": "Software Engineering",
+    "first_seen": "2026-12-16T23:33:48.667086+00:00",
+    "status": "open"
+  },
+  "Robinhood::8469737": {
+    "id": "Robinhood::8469737",
+    "brand": "Robinhood",
+    "title": "Trading Specialist",
+    "location": "New York, NY",
+    "url": "https://boards.greenhouse.io/robinhood/jobs/8469737?t=gh_src=&gh_jid=8469737",
+    "category": "Consumer Apps",
+    "role_type": "Other",
+    "first_seen": "2026-12-16T23:33:48.668841+00:00",
+    "status": "open"
+  },
+  "Lucid Motors::5283645007": {
+    "id": "Lucid Motors::5283645007",
+    "brand": "Lucid Motors",
+    "title": "Associate Service Technician, Roswell",
+    "location": "Roswell, GA",
+    "url": "https://lucidmotors.com/careers/search/5283645007?gh_jid=5283645007",
+    "category": "Automotive",
+    "role_type": "Other",
+    "first_seen": "2026-12-16T23:34:35.541928+00:00",
+    "status": "open"
+  },
+  "Lucid Motors::5321643007": {
+    "id": "Lucid Motors::5321643007",
+    "brand": "Lucid Motors",
+    "title": "Manager, Design Studio Prototype Manufacturing",
+    "location": "Newark, CA",
+    "url": "https://lucidmotors.com/careers/search/5321643007?gh_jid=5321643007",
+    "category": "Automotive",
+    "role_type": "Other",
+    "first_seen": "2026-12-16T23:34:35.572034+00:00",
+    "status": "open"
+  },
+  "Apple::machinelearningengineerinternspeechsynthesisandaudioundersta": {
+    "id": "Apple::machinelearningengineerinternspeechsynthesisandaudioundersta",
+    "brand": "Apple",
+    "title": "Machine Learning Engineer Intern - Speech Synthesis and Audio Understanding",
+    "location": "See posting",
+    "url": "https://jobs.apple.com/en-us/search?team=Internships-STDNT-INTRN/en-us/details/200698170-4170/machine-learning-engineer-intern-speech-synthesis-and-audio-understanding?team=STDNT",
+    "category": "Consumer Tech",
+    "role_type": "Data Analytics",
+    "first_seen": "2026-12-16T23:34:43.044781+00:00",
+    "status": "open"
+  },
+  "Anthropic::5506181008": {
+    "id": "Anthropic::5506181008",
+    "brand": "Anthropic",
+    "title": "Corporate Finance & Strategy, Applied Research",
+    "location": "San Francisco, CA",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506181008",
+    "category": "Cool Startups / AI",
+    "role_type": "Other",
+    "first_seen": "2026-12-16T23:34:53.264248+00:00",
+    "status": "open"
+  },
+  "Anthropic::5509049008": {
+    "id": "Anthropic::5509049008",
+    "brand": "Anthropic",
+    "title": "Finance & Strategy Compute, Non-Accelerator",
+    "location": "New York City, NY; San Francisco, CA",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509049008",
+    "category": "Cool Startups / AI",
+    "role_type": "Other",
+    "first_seen": "2026-12-16T23:34:53.279124+00:00",
+    "status": "open"
+  },
+  "Anthropic::5511457008": {
+    "id": "Anthropic::5511457008",
+    "brand": "Anthropic",
+    "title": "Global Head of Design, Engineering, and Construction ",
+    "location": "Remote-Friendly (Travel Required), United States",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5511457008",
+    "category": "Cool Startups / AI",
+    "role_type": "Other",
+    "first_seen": "2026-12-16T23:34:53.281573+00:00",
+    "status": "open"
+  },
+  "Anthropic::5499863008": {
+    "id": "Anthropic::5499863008",
+    "brand": "Anthropic",
+    "title": "Policy Development, Technical AI Governance",
+    "location": "New York City, NY; San Francisco, CA",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499863008",
+    "category": "Cool Startups / AI",
+    "role_type": "AI / Machine Learning",
+    "first_seen": "2026-12-16T23:34:53.302750+00:00",
+    "status": "open"
+  },
+  "Anthropic::5512426008": {
+    "id": "Anthropic::5512426008",
+    "brand": "Anthropic",
+    "title": "Research Scientist, Life Sciences (Infectious Disease)",
+    "location": "San Francisco, CA | New York City, NY",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5512426008",
+    "category": "Cool Startups / AI",
+    "role_type": "Other",
+    "first_seen": "2026-12-16T23:34:53.318296+00:00",
+    "status": "open"
+  },
+  "The Trade Desk::5176019007": {
+    "id": "The Trade Desk::5176019007",
+    "brand": "The Trade Desk",
+    "title": "General Manager, Value Added Resellers",
+    "location": "New York",
+    "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5176019007",
+    "category": "Ad Tech",
+    "role_type": "Other",
+    "first_seen": "2026-12-16T23:35:18.248594+00:00",
+    "status": "open"
+  },
+  "Klaviyo::8237086003": {
+    "id": "Klaviyo::8237086003",
+    "brand": "Klaviyo",
+    "title": "Deliverability Strategist",
+    "location": "San Francisco, CA",
+    "url": "https://www.klaviyo.com/careers/jobs/8237086003?gh_jid=8237086003",
+    "category": "Fashion Tech / Ecomm",
+    "role_type": "Other",
+    "first_seen": "2026-12-16T23:35:28.809786+00:00",
+    "status": "open"
+  },
+  "Klaviyo::8235757003": {
+    "id": "Klaviyo::8235757003",
+    "brand": "Klaviyo",
+    "title": "Deliverability Strategist",
+    "location": "Boston, MA",
+    "url": "https://www.klaviyo.com/careers/jobs/8235757003?gh_jid=8235757003",
+    "category": "Fashion Tech / Ecomm",
+    "role_type": "Other",
+    "first_seen": "2026-12-16T23:35:28.810048+00:00",
+    "status": "open"
+  },
+  "Klaviyo::8237084003": {
+    "id": "Klaviyo::8237084003",
+    "brand": "Klaviyo",
+    "title": "Deliverability Strategist",
+    "location": "Denver, CO",
+    "url": "https://www.klaviyo.com/careers/jobs/8237084003?gh_jid=8237084003",
+    "category": "Fashion Tech / Ecomm",
+    "role_type": "Other",
+    "first_seen": "2026-12-16T23:35:28.810297+00:00",
     "status": "open"
   }
 }

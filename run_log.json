@@ -1,5 +1,148 @@
 [
   {
+    "timestamp": "2026-12-16T23:31:00.390630+00:00",
+    "brands_checked": 246,
+    "new_jobs_found": 26,
+    "errors": [
+      {
+        "brand": "Later",
+        "error": "'NoneType' object has no attribute 'lower'"
+      }
+    ],
+    "new_jobs": [
+      {
+        "brand": "Notion",
+        "title": "Internal Communications Lead, EPDSan Francisco, California",
+        "url": "https://jobs.ashbyhq.com/notion/fa8774a1-cf25-4837-913f-a295d1aa93da"
+      },
+      {
+        "brand": "Airbnb",
+        "title": "Market Associate",
+        "url": "https://careers.airbnb.com/positions/8496231?gh_jid=8496231"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Account Executive, Enterprise (Grower)",
+        "url": "https://stripe.com/jobs/search?gh_jid=8470912"
+      },
+      {
+        "brand": "Robinhood",
+        "title": "Associate Product Manager",
+        "url": "https://boards.greenhouse.io/robinhood/jobs/8469698?t=gh_src=&gh_jid=8469698"
+      },
+      {
+        "brand": "Robinhood",
+        "title": "Finance & Strategy Analyst",
+        "url": "https://boards.greenhouse.io/robinhood/jobs/8469660?t=gh_src=&gh_jid=8469660"
+      },
+      {
+        "brand": "Robinhood",
+        "title": "Software Engineer",
+        "url": "https://boards.greenhouse.io/robinhood/jobs/8477136?t=gh_src=&gh_jid=8477136"
+      },
+      {
+        "brand": "Robinhood",
+        "title": "Software Engineer",
+        "url": "https://boards.greenhouse.io/robinhood/jobs/8477132?t=gh_src=&gh_jid=8477132"
+      },
+      {
+        "brand": "Robinhood",
+        "title": "Software Engineer",
+        "url": "https://boards.greenhouse.io/robinhood/jobs/8469412?t=gh_src=&gh_jid=8469412"
+      },
+      {
+        "brand": "Robinhood",
+        "title": "Software Engineer",
+        "url": "https://boards.greenhouse.io/robinhood/jobs/8477126?t=gh_src=&gh_jid=8477126"
+      },
+      {
+        "brand": "Robinhood",
+        "title": "Software Engineer",
+        "url": "https://boards.greenhouse.io/robinhood/jobs/8477099?t=gh_src=&gh_jid=8477099"
+      },
+      {
+        "brand": "Robinhood",
+        "title": "Software Engineer ",
+        "url": "https://boards.greenhouse.io/robinhood/jobs/8469399?t=gh_src=&gh_jid=8469399"
+      },
+      {
+        "brand": "Robinhood",
+        "title": "Software Engineer ",
+        "url": "https://boards.greenhouse.io/robinhood/jobs/8469139?t=gh_src=&gh_jid=8469139"
+      },
+      {
+        "brand": "Robinhood",
+        "title": "Staff Software Engineer",
+        "url": "https://boards.greenhouse.io/robinhood/jobs/8469740?t=gh_src=&gh_jid=8469740"
+      },
+      {
+        "brand": "Robinhood",
+        "title": "Trading Specialist",
+        "url": "https://boards.greenhouse.io/robinhood/jobs/8469737?t=gh_src=&gh_jid=8469737"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Associate Service Technician, Roswell",
+        "url": "https://lucidmotors.com/careers/search/5283645007?gh_jid=5283645007"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Manager, Design Studio Prototype Manufacturing",
+        "url": "https://lucidmotors.com/careers/search/5321643007?gh_jid=5321643007"
+      },
+      {
+        "brand": "Apple",
+        "title": "Machine Learning Engineer Intern - Speech Synthesis and Audio Understanding",
+        "url": "https://jobs.apple.com/en-us/search?team=Internships-STDNT-INTRN/en-us/details/200698170-4170/machine-learning-engineer-intern-speech-synthesis-and-audio-understanding?team=STDNT"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Corporate Finance & Strategy, Applied Research",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506181008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Finance & Strategy Compute, Non-Accelerator",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509049008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Global Head of Design, Engineering, and Construction ",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5511457008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Policy Development, Technical AI Governance",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499863008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Research Scientist, Life Sciences (Infectious Disease)",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5512426008"
+      },
+      {
+        "brand": "The Trade Desk",
+        "title": "General Manager, Value Added Resellers",
+        "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5176019007"
+      },
+      {
+        "brand": "Klaviyo",
+        "title": "Deliverability Strategist",
+        "url": "https://www.klaviyo.com/careers/jobs/8237086003?gh_jid=8237086003"
+      },
+      {
+        "brand": "Klaviyo",
+        "title": "Deliverability Strategist",
+        "url": "https://www.klaviyo.com/careers/jobs/8235757003?gh_jid=8235757003"
+      },
+      {
+        "brand": "Klaviyo",
+        "title": "Deliverability Strategist",
+        "url": "https://www.klaviyo.com/careers/jobs/8237084003?gh_jid=8237084003"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-16T17:28:53.025734+00:00",
     "brands_checked": 246,
     "new_jobs_found": 14,
@@ -10113,24 +10256,6 @@
         "brand": "Anthropic",
         "title": "Software Engineer, Memory & Search",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5456453008"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-19T03:39:18.768210+00:00",
-    "brands_checked": 247,
-    "new_jobs_found": 2,
-    "errors": [],
-    "new_jobs": [
-      {
-        "brand": "Anthropic",
-        "title": "Principal Engineer Capacity/Compute",
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5456406008"
-      },
-      {
-        "brand": "Anthropic",
-        "title": "Principal Engineer Capacity/Compute",
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5456405008"
       }
     ]
   }
