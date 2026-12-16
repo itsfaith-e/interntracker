@@ -1,5 +1,183 @@
 [
   {
+    "timestamp": "2026-12-16T06:22:34.663935+00:00",
+    "brands_checked": 246,
+    "new_jobs_found": 33,
+    "errors": [
+      {
+        "brand": "Later",
+        "error": "'NoneType' object has no attribute 'lower'"
+      }
+    ],
+    "new_jobs": [
+      {
+        "brand": "Kering",
+        "title": "KERING EYEWEAR International Key Accounts Sales Specialist",
+        "url": "https://www.kering.com/en/talent/job-offers/en/talent/job-offers/europe/kering-eyewear-international-key-accounts-sales-specialist/"
+      },
+      {
+        "brand": "Kering",
+        "title": "BOUCHERON - Talent Development Intern - march 2027 F/H/X",
+        "url": "https://www.kering.com/en/talent/job-offers/en/talent/job-offers/europe/boucheron-talent-development-intern-march-2027-fhx/"
+      },
+      {
+        "brand": "Shark Beauty",
+        "title": "Summer 2027: AI Sharks Applied AI & Analytics Intern (May to August)Needham, MA12/01/2026",
+        "url": "https://careers.sharkninja.com/search-jobs/intern/47204/1/job/needham/summer-2027-ai-sharks-applied-ai-and-analytics-intern-may-to-august/47204/104044721568"
+      },
+      {
+        "brand": "Figma",
+        "title": "Events Manager, Partnerships",
+        "url": "https://boards.greenhouse.io/figma/jobs/6286031004?gh_jid=6286031004"
+      },
+      {
+        "brand": "Figma",
+        "title": "HRIS Program Manager, Integrations",
+        "url": "https://boards.greenhouse.io/figma/jobs/6290543004?gh_jid=6290543004"
+      },
+      {
+        "brand": "Asana",
+        "title": "Designated Support Engineer NAMER",
+        "url": "https://www.asana.com/jobs/apply/8304617?gh_jid=8304617"
+      },
+      {
+        "brand": "Asana",
+        "title": "Part Time Workplace Coordinator - Vancouver",
+        "url": "https://www.asana.com/jobs/apply/8418172?gh_jid=8418172"
+      },
+      {
+        "brand": "Hasbro",
+        "title": "Publishing Product Development Manager",
+        "url": "https://job-boards.greenhouse.io/hasbro/jobs/4547316009"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Monetization and Contract Success (MACS) Specialist",
+        "url": "https://stripe.com/jobs/search?gh_jid=8486680"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Payments Fraud Investigator",
+        "url": "https://stripe.com/jobs/search?gh_jid=8486948"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Specialist Solutions Architect, Money Management ",
+        "url": "https://stripe.com/jobs/search?gh_jid=8467496"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Technical Account Manager",
+        "url": "https://stripe.com/jobs/search?gh_jid=8384777"
+      },
+      {
+        "brand": "Robinhood",
+        "title": "Applications Engineer, Corporate Systems",
+        "url": "https://boards.greenhouse.io/robinhood/jobs/8348044?t=gh_src=&gh_jid=8348044"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Intern, IT Applications Engineering, Summer 2027",
+        "url": "https://lucidmotors.com/careers/search/5290760007?gh_jid=5290760007"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Mobile Service Technician, Costa Mesa",
+        "url": "https://lucidmotors.com/careers/search/5327347007?gh_jid=5327347007"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": " Service Advisor, Mission Viejo",
+        "url": "https://lucidmotors.com/careers/search/5327328007?gh_jid=5327328007"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Service Assistant, Mission Viejo",
+        "url": "https://lucidmotors.com/careers/search/5293503007?gh_jid=5293503007"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Service Parts Advisor, Costa Mesa",
+        "url": "https://lucidmotors.com/careers/search/5327358007?gh_jid=5327358007"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Service Supervisor, Mission Viejo (2nd shift)",
+        "url": "https://lucidmotors.com/careers/search/5327323007?gh_jid=5327323007"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Service Technician, Costa Mesa",
+        "url": "https://lucidmotors.com/careers/search/5327392007?gh_jid=5327392007"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Service Technician, Mission Viejo",
+        "url": "https://lucidmotors.com/careers/search/5327303007?gh_jid=5327303007"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Service Technician, Mission Viejo (2nd Shift)",
+        "url": "https://lucidmotors.com/careers/search/5327313007?gh_jid=5327313007"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Sr. Body Repair Paint Technician",
+        "url": "https://lucidmotors.com/careers/search/5231342007?gh_jid=5231342007"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Customer Program Manager, Campaigns",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5511626008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Director, State & Local Tax",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5511571008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Enterprise Account Executive, Tech",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5504358008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Legal Operations Engineer",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5510279008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Policy Development, Safety Practices & Standards",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5511630008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Scaled Adoption Manager",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5510792008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Scaled Enablement Program Manager",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5511483008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Transaction Specialist",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5510789008"
+      },
+      {
+        "brand": "Mercury",
+        "title": "Staff Product Designer - Personal Banking",
+        "url": "https://job-boards.greenhouse.io/mercury/jobs/6291979004"
+      },
+      {
+        "brand": "The Trade Desk",
+        "title": "IT Systems Engineer - Endpoint & Automation",
+        "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5327857007"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-15T12:55:44.157724+00:00",
     "brands_checked": 246,
     "new_jobs_found": 25,
@@ -9885,12 +10063,5 @@
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5454535008"
       }
     ]
-  },
-  {
-    "timestamp": "2026-10-18T21:18:07.765695+00:00",
-    "brands_checked": 247,
-    "new_jobs_found": 0,
-    "errors": [],
-    "new_jobs": []
   }
 ]

@@ -22261,7 +22261,7 @@
     "category": "Consumer Apps",
     "role_type": "Other",
     "first_seen": "2026-07-01T09:24:18.058245+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Stripe::8023529": {
     "id": "Stripe::8023529",
@@ -43546,7 +43546,7 @@
     "category": "Consumer Apps",
     "role_type": "Other",
     "first_seen": "2026-07-08T10:00:00.412285+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Lucid Motors::5126017007": {
     "id": "Lucid Motors::5126017007",
@@ -45240,7 +45240,7 @@
     "category": "Beauty",
     "role_type": "Marketing",
     "first_seen": "2026-07-11T13:32:20.518535+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Coty::merchandisingintern": {
     "id": "Coty::merchandisingintern",
@@ -46934,7 +46934,7 @@
     "category": "Cool Startups / AI",
     "role_type": "Software Engineering",
     "first_seen": "2026-07-14T20:16:50.286707+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Shark Beauty::fall2026industrialdesigncoopaugustthroughdecemberneedhamma07": {
     "id": "Shark Beauty::fall2026industrialdesigncoopaugustthroughdecemberneedhamma07",
@@ -47605,7 +47605,7 @@
     "category": "Luxury Fashion",
     "role_type": "Other",
     "first_seen": "2026-07-16T09:34:54.336740+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Airbnb::8066835": {
     "id": "Airbnb::8066835",
@@ -48188,7 +48188,7 @@
     "category": "Consumer Apps / Travel",
     "role_type": "Other",
     "first_seen": "2026-07-17T23:27:08.493477+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Airbnb::7862109": {
     "id": "Airbnb::7862109",
@@ -48199,7 +48199,7 @@
     "category": "Consumer Apps / Travel",
     "role_type": "Other",
     "first_seen": "2026-07-17T23:27:08.496715+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Lucid Motors::5190181007": {
     "id": "Lucid Motors::5190181007",
@@ -51488,7 +51488,7 @@
     "category": "Consumer Apps",
     "role_type": "Other",
     "first_seen": "2026-07-27T17:02:12.070360+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Stripe::8081754": {
     "id": "Stripe::8081754",
@@ -55008,7 +55008,7 @@
     "category": "Automotive",
     "role_type": "Other",
     "first_seen": "2026-08-07T19:01:52.171495+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Robinhood::8109753": {
     "id": "Robinhood::8109753",
@@ -56691,7 +56691,7 @@
     "category": "Entertainment",
     "role_type": "Other",
     "first_seen": "2026-08-13T22:44:50.026988+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Letterboxd::associateinvestigatortrustandsafety": {
     "id": "Letterboxd::associateinvestigatortrustandsafety",
@@ -56713,7 +56713,7 @@
     "category": "Entertainment",
     "role_type": "Other",
     "first_seen": "2026-08-13T22:44:50.028187+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Airbnb::8128736": {
     "id": "Airbnb::8128736",
@@ -61520,7 +61520,7 @@
     "category": "Premium Fashion",
     "role_type": "Other",
     "first_seen": "2026-08-28T17:38:10.258449+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Theory::seasonalsupportassociate": {
     "id": "Theory::seasonalsupportassociate",
@@ -63159,7 +63159,7 @@
     "category": "Cool Startups / AI",
     "role_type": "Software Engineering",
     "first_seen": "2026-09-02T17:06:34.880787+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Scale AI::4729820005": {
     "id": "Scale AI::4729820005",
@@ -68252,7 +68252,7 @@
     "category": "Cool Startups / AI",
     "role_type": "IT & Technical Operations",
     "first_seen": "2026-09-16T17:36:34.283476+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Anthropic::5421541008": {
     "id": "Anthropic::5421541008",
@@ -72003,7 +72003,7 @@
     "category": "Consumer Apps",
     "role_type": "Other",
     "first_seen": "2026-09-25T19:57:38.962963+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Stripe::8231575": {
     "id": "Stripe::8231575",
@@ -73664,7 +73664,7 @@
     "category": "Consumer Tech",
     "role_type": "Other",
     "first_seen": "2026-10-01T14:23:49.568034+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Anthropic::5440799008": {
     "id": "Anthropic::5440799008",
@@ -76238,7 +76238,7 @@
     "category": "Premium Fashion",
     "role_type": "Other",
     "first_seen": "2026-10-08T00:20:22.042442+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "ALO Yoga::6219001004": {
     "id": "ALO Yoga::6219001004",
@@ -76458,7 +76458,7 @@
     "category": "Luxury Fashion",
     "role_type": "Other",
     "first_seen": "2026-10-08T13:56:12.927494+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Coty::internshipproductmanagerassistant": {
     "id": "Coty::internshipproductmanagerassistant",
@@ -77283,7 +77283,7 @@
     "category": "Cool Startups / AI",
     "role_type": "Software Engineering",
     "first_seen": "2026-10-09T19:42:56.566147+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Vercel::6221327004": {
     "id": "Vercel::6221327004",
@@ -78911,7 +78911,7 @@
     "category": "Automotive",
     "role_type": "Other",
     "first_seen": "2026-10-15T18:58:03.958076+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Lucid Motors::5266622007": {
     "id": "Lucid Motors::5266622007",
@@ -80330,7 +80330,7 @@
     "category": "Consumer Tech",
     "role_type": "Other",
     "first_seen": "2026-10-20T11:06:08.486745+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Apple::researchscientistinternhumancentricgenerativeai": {
     "id": "Apple::researchscientistinternhumancentricgenerativeai",
@@ -82145,7 +82145,7 @@
     "category": "Consumer Apps",
     "role_type": "Other",
     "first_seen": "2026-10-26T14:00:38.338669+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Lucid Motors::5272079007": {
     "id": "Lucid Motors::5272079007",
@@ -83047,7 +83047,7 @@
     "category": "Cool Startups",
     "role_type": "Other",
     "first_seen": "2026-10-28T17:19:17.529305+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Reformation::8331646": {
     "id": "Reformation::8331646",
@@ -84521,7 +84521,7 @@
     "category": "Automotive",
     "role_type": "Other",
     "first_seen": "2026-11-02T22:29:20.571753+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Lucid Motors::5281340007": {
     "id": "Lucid Motors::5281340007",
@@ -84532,7 +84532,7 @@
     "category": "Automotive",
     "role_type": "Other",
     "first_seen": "2026-11-02T22:29:20.580322+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Lucid Motors::5279152007": {
     "id": "Lucid Motors::5279152007",
@@ -84917,7 +84917,7 @@
     "category": "Automotive",
     "role_type": "Other",
     "first_seen": "2026-11-03T19:16:02.731029+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Lucid Motors::5279146007": {
     "id": "Lucid Motors::5279146007",
@@ -85049,7 +85049,7 @@
     "category": "Cool Startups",
     "role_type": "Software Engineering",
     "first_seen": "2026-11-03T19:17:33.667475+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Reformation::8346521": {
     "id": "Reformation::8346521",
@@ -86523,7 +86523,7 @@
     "category": "Consumer Apps",
     "role_type": "Data Analytics",
     "first_seen": "2026-11-06T03:36:17.034532+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Stripe::8332683": {
     "id": "Stripe::8332683",
@@ -87788,7 +87788,7 @@
     "category": "Consumer Apps",
     "role_type": "Data Analytics",
     "first_seen": "2026-11-10T19:58:25.951337+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Stripe::8368621": {
     "id": "Stripe::8368621",
@@ -87810,7 +87810,7 @@
     "category": "Consumer Apps",
     "role_type": "Other",
     "first_seen": "2026-11-10T19:58:48.378343+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Lucid Motors::5277813007": {
     "id": "Lucid Motors::5277813007",
@@ -89944,7 +89944,7 @@
     "category": "Premium Fashion",
     "role_type": "Other",
     "first_seen": "2026-11-18T01:11:11.479107+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Coty::supplychainplanninginternmsp": {
     "id": "Coty::supplychainplanninginternmsp",
@@ -90318,7 +90318,7 @@
     "category": "Consumer Apps",
     "role_type": "Other",
     "first_seen": "2026-11-18T17:54:17.497353+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Stripe::7917880": {
     "id": "Stripe::7917880",
@@ -90362,7 +90362,7 @@
     "category": "Automotive",
     "role_type": "Other",
     "first_seen": "2026-11-18T17:55:10.411347+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Lucid Motors::5299220007": {
     "id": "Lucid Motors::5299220007",
@@ -90670,7 +90670,7 @@
     "category": "Beauty",
     "role_type": "Other",
     "first_seen": "2026-11-19T16:44:23.885302+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Hasbro::4503910009": {
     "id": "Hasbro::4503910009",
@@ -90725,7 +90725,7 @@
     "category": "Automotive",
     "role_type": "Other",
     "first_seen": "2026-11-19T16:45:56.640098+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Lucid Motors::5206337007": {
     "id": "Lucid Motors::5206337007",
@@ -90736,7 +90736,7 @@
     "category": "Automotive",
     "role_type": "Other",
     "first_seen": "2026-11-19T16:45:56.645098+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "The Trade Desk::5301677007": {
     "id": "The Trade Desk::5301677007",
@@ -91231,7 +91231,7 @@
     "category": "Luxury Fashion",
     "role_type": "Other",
     "first_seen": "2026-11-20T21:27:02.235688+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Coty::accountingandtaxintern": {
     "id": "Coty::accountingandtaxintern",
@@ -91440,7 +91440,7 @@
     "category": "Consumer Tech",
     "role_type": "Software Engineering",
     "first_seen": "2026-11-20T21:30:19.988493+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Anthropic::5490974008": {
     "id": "Anthropic::5490974008",
@@ -91495,7 +91495,7 @@
     "category": "Cool Startups / AI",
     "role_type": "Other",
     "first_seen": "2026-11-20T21:30:57.426999+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "The Trade Desk::5303458007": {
     "id": "The Trade Desk::5303458007",
@@ -92441,7 +92441,7 @@
     "category": "Entertainment",
     "role_type": "Other",
     "first_seen": "2026-11-25T09:01:13.971542+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Stripe::8411217": {
     "id": "Stripe::8411217",
@@ -93552,7 +93552,7 @@
     "category": "Luxury Fashion",
     "role_type": "Other",
     "first_seen": "2026-12-02T12:55:55.393989+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Coty::prestigemarketingeducationintern": {
     "id": "Coty::prestigemarketingeducationintern",
@@ -93607,7 +93607,7 @@
     "category": "Beauty",
     "role_type": "Data Analytics",
     "first_seen": "2026-12-02T12:57:14.075963+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Airbnb::8431597": {
     "id": "Airbnb::8431597",
@@ -93816,7 +93816,7 @@
     "category": "Consumer Tech",
     "role_type": "Other",
     "first_seen": "2026-12-02T12:59:18.011973+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Anthropic::5494132008": {
     "id": "Anthropic::5494132008",
@@ -94795,7 +94795,7 @@
     "category": "Automotive",
     "role_type": "Other",
     "first_seen": "2026-12-05T00:45:35.887433+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Lucid Motors::5317188007": {
     "id": "Lucid Motors::5317188007",
@@ -94971,7 +94971,7 @@
     "category": "Luxury Fashion",
     "role_type": "Other",
     "first_seen": "2026-12-07T15:59:26.338471+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "ALO Yoga::6280525004": {
     "id": "ALO Yoga::6280525004",
@@ -95059,7 +95059,7 @@
     "category": "Cool Startups / AI",
     "role_type": "Other",
     "first_seen": "2026-12-07T16:02:54.725650+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Anthropic::5498169008": {
     "id": "Anthropic::5498169008",
@@ -96742,7 +96742,7 @@
     "category": "Luxury Fashion",
     "role_type": "Other",
     "first_seen": "2026-12-10T22:04:42.829205+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "ALO Yoga::6285858004": {
     "id": "ALO Yoga::6285858004",
@@ -97116,7 +97116,7 @@
     "category": "Cool Startups / AI",
     "role_type": "Software Engineering",
     "first_seen": "2026-12-11T11:44:36.092371+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Klaviyo::8208755003": {
     "id": "Klaviyo::8208755003",
@@ -97622,7 +97622,7 @@
     "category": "Luxury Fashion",
     "role_type": "Other",
     "first_seen": "2026-12-15T12:55:46.228499+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Kering::saintlaurentwestcoastvisualmerchandisingspringintern": {
     "id": "Kering::saintlaurentwestcoastvisualmerchandisingspringintern",
@@ -97633,7 +97633,7 @@
     "category": "Luxury Fashion",
     "role_type": "Other",
     "first_seen": "2026-12-15T12:55:46.228671+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Theory::associateplanner": {
     "id": "Theory::associateplanner",
@@ -97886,6 +97886,369 @@
     "category": "Fashion Tech / Ecomm",
     "role_type": "IT & Technical Operations",
     "first_seen": "2026-12-15T13:00:06.300387+00:00",
+    "status": "open"
+  },
+  "Kering::keringeyewearinternationalkeyaccountssalesspecialist": {
+    "id": "Kering::keringeyewearinternationalkeyaccountssalesspecialist",
+    "brand": "Kering",
+    "title": "KERING EYEWEAR International Key Accounts Sales Specialist",
+    "location": "See posting",
+    "url": "https://www.kering.com/en/talent/job-offers/en/talent/job-offers/europe/kering-eyewear-international-key-accounts-sales-specialist/",
+    "category": "Luxury Fashion",
+    "role_type": "Other",
+    "first_seen": "2026-12-16T06:22:36.874408+00:00",
+    "status": "open"
+  },
+  "Kering::boucherontalentdevelopmentinternmarch2027fhx": {
+    "id": "Kering::boucherontalentdevelopmentinternmarch2027fhx",
+    "brand": "Kering",
+    "title": "BOUCHERON - Talent Development Intern - march 2027 F/H/X",
+    "location": "See posting",
+    "url": "https://www.kering.com/en/talent/job-offers/en/talent/job-offers/europe/boucheron-talent-development-intern-march-2027-fhx/",
+    "category": "Luxury Fashion",
+    "role_type": "Other",
+    "first_seen": "2026-12-16T06:22:36.874568+00:00",
+    "status": "open"
+  },
+  "Shark Beauty::summer2027aisharksappliedaianalyticsinternmaytoaugustneedham": {
+    "id": "Shark Beauty::summer2027aisharksappliedaianalyticsinternmaytoaugustneedham",
+    "brand": "Shark Beauty",
+    "title": "Summer 2027: AI Sharks Applied AI & Analytics Intern (May to August)Needham, MA12/01/2026",
+    "location": "See posting",
+    "url": "https://careers.sharkninja.com/search-jobs/intern/47204/1/job/needham/summer-2027-ai-sharks-applied-ai-and-analytics-intern-may-to-august/47204/104044721568",
+    "category": "Beauty",
+    "role_type": "Data Analytics",
+    "first_seen": "2026-12-16T06:24:11.803628+00:00",
+    "status": "open"
+  },
+  "Figma::6286031004": {
+    "id": "Figma::6286031004",
+    "brand": "Figma",
+    "title": "Events Manager, Partnerships",
+    "location": "San Francisco, CA \u2022 New York, NY \u2022 United States",
+    "url": "https://boards.greenhouse.io/figma/jobs/6286031004?gh_jid=6286031004",
+    "category": "Creative Tech",
+    "role_type": "Other",
+    "first_seen": "2026-12-16T06:24:28.486974+00:00",
+    "status": "open"
+  },
+  "Figma::6290543004": {
+    "id": "Figma::6290543004",
+    "brand": "Figma",
+    "title": "HRIS Program Manager, Integrations",
+    "location": "San Francisco, CA \u2022 New York, NY \u2022 United States",
+    "url": "https://boards.greenhouse.io/figma/jobs/6290543004?gh_jid=6290543004",
+    "category": "Creative Tech",
+    "role_type": "Project Management",
+    "first_seen": "2026-12-16T06:24:28.487899+00:00",
+    "status": "open"
+  },
+  "Asana::8304617": {
+    "id": "Asana::8304617",
+    "brand": "Asana",
+    "title": "Designated Support Engineer NAMER",
+    "location": "San Francisco",
+    "url": "https://www.asana.com/jobs/apply/8304617?gh_jid=8304617",
+    "category": "Productivity",
+    "role_type": "Other",
+    "first_seen": "2026-12-16T06:24:45.827214+00:00",
+    "status": "open"
+  },
+  "Asana::8418172": {
+    "id": "Asana::8418172",
+    "brand": "Asana",
+    "title": "Part Time Workplace Coordinator - Vancouver",
+    "location": "Vancouver, BC",
+    "url": "https://www.asana.com/jobs/apply/8418172?gh_jid=8418172",
+    "category": "Productivity",
+    "role_type": "Other",
+    "first_seen": "2026-12-16T06:24:45.832192+00:00",
+    "status": "open"
+  },
+  "Hasbro::4547316009": {
+    "id": "Hasbro::4547316009",
+    "brand": "Hasbro",
+    "title": "Publishing Product Development Manager",
+    "location": "Boston, Massachusetts, United States",
+    "url": "https://job-boards.greenhouse.io/hasbro/jobs/4547316009",
+    "category": "Entertainment",
+    "role_type": "Other",
+    "first_seen": "2026-12-16T06:25:23.890530+00:00",
+    "status": "open"
+  },
+  "Stripe::8486680": {
+    "id": "Stripe::8486680",
+    "brand": "Stripe",
+    "title": "Monetization and Contract Success (MACS) Specialist",
+    "location": "SEA",
+    "url": "https://stripe.com/jobs/search?gh_jid=8486680",
+    "category": "Consumer Apps",
+    "role_type": "Other",
+    "first_seen": "2026-12-16T06:25:36.866165+00:00",
+    "status": "open"
+  },
+  "Stripe::8486948": {
+    "id": "Stripe::8486948",
+    "brand": "Stripe",
+    "title": "Payments Fraud Investigator",
+    "location": "Dublin, Ireland",
+    "url": "https://stripe.com/jobs/search?gh_jid=8486948",
+    "category": "Consumer Apps",
+    "role_type": "Other",
+    "first_seen": "2026-12-16T06:25:36.870477+00:00",
+    "status": "open"
+  },
+  "Stripe::8467496": {
+    "id": "Stripe::8467496",
+    "brand": "Stripe",
+    "title": "Specialist Solutions Architect, Money Management ",
+    "location": "NYC, SF, Chi, Remote",
+    "url": "https://stripe.com/jobs/search?gh_jid=8467496",
+    "category": "Consumer Apps",
+    "role_type": "Other",
+    "first_seen": "2026-12-16T06:25:36.894903+00:00",
+    "status": "open"
+  },
+  "Stripe::8384777": {
+    "id": "Stripe::8384777",
+    "brand": "Stripe",
+    "title": "Technical Account Manager",
+    "location": "Sydney",
+    "url": "https://stripe.com/jobs/search?gh_jid=8384777",
+    "category": "Consumer Apps",
+    "role_type": "Other",
+    "first_seen": "2026-12-16T06:25:36.901476+00:00",
+    "status": "open"
+  },
+  "Robinhood::8348044": {
+    "id": "Robinhood::8348044",
+    "brand": "Robinhood",
+    "title": "Applications Engineer, Corporate Systems",
+    "location": "Menlo Park, CA",
+    "url": "https://boards.greenhouse.io/robinhood/jobs/8348044?t=gh_src=&gh_jid=8348044",
+    "category": "Consumer Apps",
+    "role_type": "Other",
+    "first_seen": "2026-12-16T06:25:49.054686+00:00",
+    "status": "open"
+  },
+  "Lucid Motors::5290760007": {
+    "id": "Lucid Motors::5290760007",
+    "brand": "Lucid Motors",
+    "title": "Intern, IT Applications Engineering, Summer 2027",
+    "location": "Newark, CA",
+    "url": "https://lucidmotors.com/careers/search/5290760007?gh_jid=5290760007",
+    "category": "Automotive",
+    "role_type": "IT & Technical Operations",
+    "first_seen": "2026-12-16T06:26:06.348378+00:00",
+    "status": "open"
+  },
+  "Lucid Motors::5327347007": {
+    "id": "Lucid Motors::5327347007",
+    "brand": "Lucid Motors",
+    "title": "Mobile Service Technician, Costa Mesa",
+    "location": "Costa Mesa, CA",
+    "url": "https://lucidmotors.com/careers/search/5327347007?gh_jid=5327347007",
+    "category": "Automotive",
+    "role_type": "Other",
+    "first_seen": "2026-12-16T06:26:06.373668+00:00",
+    "status": "open"
+  },
+  "Lucid Motors::5327328007": {
+    "id": "Lucid Motors::5327328007",
+    "brand": "Lucid Motors",
+    "title": " Service Advisor, Mission Viejo",
+    "location": "Mission Viejo, CA",
+    "url": "https://lucidmotors.com/careers/search/5327328007?gh_jid=5327328007",
+    "category": "Automotive",
+    "role_type": "Other",
+    "first_seen": "2026-12-16T06:26:06.413425+00:00",
+    "status": "open"
+  },
+  "Lucid Motors::5293503007": {
+    "id": "Lucid Motors::5293503007",
+    "brand": "Lucid Motors",
+    "title": "Service Assistant, Mission Viejo",
+    "location": "Mission Viejo, CA",
+    "url": "https://lucidmotors.com/careers/search/5293503007?gh_jid=5293503007",
+    "category": "Automotive",
+    "role_type": "Other",
+    "first_seen": "2026-12-16T06:26:06.417817+00:00",
+    "status": "open"
+  },
+  "Lucid Motors::5327358007": {
+    "id": "Lucid Motors::5327358007",
+    "brand": "Lucid Motors",
+    "title": "Service Parts Advisor, Costa Mesa",
+    "location": "Costa Mesa, CA",
+    "url": "https://lucidmotors.com/careers/search/5327358007?gh_jid=5327358007",
+    "category": "Automotive",
+    "role_type": "Other",
+    "first_seen": "2026-12-16T06:26:06.424690+00:00",
+    "status": "open"
+  },
+  "Lucid Motors::5327323007": {
+    "id": "Lucid Motors::5327323007",
+    "brand": "Lucid Motors",
+    "title": "Service Supervisor, Mission Viejo (2nd shift)",
+    "location": "Mission Viejo, CA",
+    "url": "https://lucidmotors.com/careers/search/5327323007?gh_jid=5327323007",
+    "category": "Automotive",
+    "role_type": "Other",
+    "first_seen": "2026-12-16T06:26:06.426318+00:00",
+    "status": "open"
+  },
+  "Lucid Motors::5327392007": {
+    "id": "Lucid Motors::5327392007",
+    "brand": "Lucid Motors",
+    "title": "Service Technician, Costa Mesa",
+    "location": "Costa Mesa, CA",
+    "url": "https://lucidmotors.com/careers/search/5327392007?gh_jid=5327392007",
+    "category": "Automotive",
+    "role_type": "Other",
+    "first_seen": "2026-12-16T06:26:06.430646+00:00",
+    "status": "open"
+  },
+  "Lucid Motors::5327303007": {
+    "id": "Lucid Motors::5327303007",
+    "brand": "Lucid Motors",
+    "title": "Service Technician, Mission Viejo",
+    "location": "Mission Viejo, CA",
+    "url": "https://lucidmotors.com/careers/search/5327303007?gh_jid=5327303007",
+    "category": "Automotive",
+    "role_type": "Other",
+    "first_seen": "2026-12-16T06:26:06.432988+00:00",
+    "status": "open"
+  },
+  "Lucid Motors::5327313007": {
+    "id": "Lucid Motors::5327313007",
+    "brand": "Lucid Motors",
+    "title": "Service Technician, Mission Viejo (2nd Shift)",
+    "location": "Mission Viejo, CA",
+    "url": "https://lucidmotors.com/careers/search/5327313007?gh_jid=5327313007",
+    "category": "Automotive",
+    "role_type": "Other",
+    "first_seen": "2026-12-16T06:26:06.433329+00:00",
+    "status": "open"
+  },
+  "Lucid Motors::5231342007": {
+    "id": "Lucid Motors::5231342007",
+    "brand": "Lucid Motors",
+    "title": "Sr. Body Repair Paint Technician",
+    "location": "Coolidge, AZ",
+    "url": "https://lucidmotors.com/careers/search/5231342007?gh_jid=5231342007",
+    "category": "Automotive",
+    "role_type": "Other",
+    "first_seen": "2026-12-16T06:26:06.441826+00:00",
+    "status": "open"
+  },
+  "Anthropic::5511626008": {
+    "id": "Anthropic::5511626008",
+    "brand": "Anthropic",
+    "title": "Customer Program Manager, Campaigns",
+    "location": "San Francisco, CA | New York City, NY",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5511626008",
+    "category": "Cool Startups / AI",
+    "role_type": "Project Management",
+    "first_seen": "2026-12-16T06:26:46.275504+00:00",
+    "status": "open"
+  },
+  "Anthropic::5511571008": {
+    "id": "Anthropic::5511571008",
+    "brand": "Anthropic",
+    "title": "Director, State & Local Tax",
+    "location": "New York City, NY; San Francisco, CA; Seattle, WA",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5511571008",
+    "category": "Cool Startups / AI",
+    "role_type": "Other",
+    "first_seen": "2026-12-16T06:26:46.285332+00:00",
+    "status": "open"
+  },
+  "Anthropic::5504358008": {
+    "id": "Anthropic::5504358008",
+    "brand": "Anthropic",
+    "title": "Enterprise Account Executive, Tech",
+    "location": "San Francisco, CA | New York City, NY",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5504358008",
+    "category": "Cool Startups / AI",
+    "role_type": "Other",
+    "first_seen": "2026-12-16T06:26:46.293938+00:00",
+    "status": "open"
+  },
+  "Anthropic::5510279008": {
+    "id": "Anthropic::5510279008",
+    "brand": "Anthropic",
+    "title": "Legal Operations Engineer",
+    "location": "San Francisco, CA",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5510279008",
+    "category": "Cool Startups / AI",
+    "role_type": "Other",
+    "first_seen": "2026-12-16T06:26:46.310417+00:00",
+    "status": "open"
+  },
+  "Anthropic::5511630008": {
+    "id": "Anthropic::5511630008",
+    "brand": "Anthropic",
+    "title": "Policy Development, Safety Practices & Standards",
+    "location": "New York City, NY; San Francisco, CA; Washington, DC",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5511630008",
+    "category": "Cool Startups / AI",
+    "role_type": "Other",
+    "first_seen": "2026-12-16T06:26:46.326221+00:00",
+    "status": "open"
+  },
+  "Anthropic::5510792008": {
+    "id": "Anthropic::5510792008",
+    "brand": "Anthropic",
+    "title": "Scaled Adoption Manager",
+    "location": "San Francisco, CA | New York City, NY",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5510792008",
+    "category": "Cool Startups / AI",
+    "role_type": "Other",
+    "first_seen": "2026-12-16T06:26:46.352528+00:00",
+    "status": "open"
+  },
+  "Anthropic::5511483008": {
+    "id": "Anthropic::5511483008",
+    "brand": "Anthropic",
+    "title": "Scaled Enablement Program Manager",
+    "location": "San Francisco, CA",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5511483008",
+    "category": "Cool Startups / AI",
+    "role_type": "Project Management",
+    "first_seen": "2026-12-16T06:26:46.352775+00:00",
+    "status": "open"
+  },
+  "Anthropic::5510789008": {
+    "id": "Anthropic::5510789008",
+    "brand": "Anthropic",
+    "title": "Transaction Specialist",
+    "location": "San Francisco, CA | New York City, NY",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5510789008",
+    "category": "Cool Startups / AI",
+    "role_type": "Other",
+    "first_seen": "2026-12-16T06:26:46.389443+00:00",
+    "status": "open"
+  },
+  "Mercury::6291979004": {
+    "id": "Mercury::6291979004",
+    "brand": "Mercury",
+    "title": "Staff Product Designer - Personal Banking",
+    "location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",
+    "url": "https://job-boards.greenhouse.io/mercury/jobs/6291979004",
+    "category": "Cool Startups",
+    "role_type": "Design",
+    "first_seen": "2026-12-16T06:27:19.778002+00:00",
+    "status": "open"
+  },
+  "The Trade Desk::5327857007": {
+    "id": "The Trade Desk::5327857007",
+    "brand": "The Trade Desk",
+    "title": "IT Systems Engineer - Endpoint & Automation",
+    "location": "Ventura",
+    "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5327857007",
+    "category": "Ad Tech",
+    "role_type": "IT & Technical Operations",
+    "first_seen": "2026-12-16T06:27:23.820691+00:00",
     "status": "open"
   }
 }
