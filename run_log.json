@@ -1,5 +1,88 @@
 [
   {
+    "timestamp": "2026-12-16T17:28:53.025734+00:00",
+    "brands_checked": 246,
+    "new_jobs_found": 14,
+    "errors": [
+      {
+        "brand": "Later",
+        "error": "'NoneType' object has no attribute 'lower'"
+      }
+    ],
+    "new_jobs": [
+      {
+        "brand": "Glossier",
+        "title": "Process & Manufacturing Engineer",
+        "url": "https://boards.greenhouse.io/glossier/jobs/8488499?gh_jid=8488499"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Account Executive, Enterprise Platforms, Grower",
+        "url": "https://stripe.com/jobs/search?gh_jid=8336057"
+      },
+      {
+        "brand": "Stripe",
+        "title": "GTM Business Operations, Manager",
+        "url": "https://stripe.com/jobs/search?gh_jid=8486956"
+      },
+      {
+        "brand": "Stripe",
+        "title": "International People Risk & Compliance Lead",
+        "url": "https://stripe.com/jobs/search?gh_jid=8485426"
+      },
+      {
+        "brand": "Stripe",
+        "title": "People Operations Specialist, Offboarding",
+        "url": "https://stripe.com/jobs/search?gh_jid=8438352"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Sales Manager, Tax",
+        "url": "https://stripe.com/jobs/search?gh_jid=8476316"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Crane Operator",
+        "url": "https://lucidmotors.com/careers/search/5299649007?gh_jid=5299649007"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Indirect Procurement Intern",
+        "url": "https://lucidmotors.com/careers/search/5327138007?gh_jid=5327138007"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Machinist",
+        "url": "https://lucidmotors.com/careers/search/5299641007?gh_jid=5299641007"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Maintenance Technician",
+        "url": "https://lucidmotors.com/careers/search/5299755007?gh_jid=5299755007"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Business Development Representative",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5496910008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Corporate Finance & Strategy, Equity FP&A",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5512232008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "SOX and Internal Audit, Order-to-Cash",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5512234008"
+      },
+      {
+        "brand": "Vercel",
+        "title": "Software Engineer, Full-Stack",
+        "url": "https://job-boards.greenhouse.io/vercel/jobs/6288853004"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-16T06:22:34.663935+00:00",
     "brands_checked": 246,
     "new_jobs_found": 33,
@@ -10048,19 +10131,6 @@
         "brand": "Anthropic",
         "title": "Principal Engineer Capacity/Compute",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5456405008"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-18T23:31:53.741646+00:00",
-    "brands_checked": 247,
-    "new_jobs_found": 1,
-    "errors": [],
-    "new_jobs": [
-      {
-        "brand": "Anthropic",
-        "title": "Community Engagement Manager, Data Centers (Indiana & Kentucky)",
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5454535008"
       }
     ]
   }

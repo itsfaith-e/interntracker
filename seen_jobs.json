@@ -22261,7 +22261,7 @@
     "category": "Consumer Apps",
     "role_type": "Other",
     "first_seen": "2026-07-01T09:24:18.058245+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Stripe::8023529": {
     "id": "Stripe::8023529",
@@ -25143,7 +25143,7 @@
     "category": "Consumer Apps",
     "role_type": "Other",
     "first_seen": "2026-07-01T09:24:18.075771+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Stripe::7390485": {
     "id": "Stripe::7390485",
@@ -38794,7 +38794,7 @@
     "category": "Fashion Tech",
     "role_type": "Other",
     "first_seen": "2026-07-01T09:52:45.089373+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "StockX::8603905002": {
     "id": "StockX::8603905002",
@@ -47605,7 +47605,7 @@
     "category": "Luxury Fashion",
     "role_type": "Other",
     "first_seen": "2026-07-16T09:34:54.336740+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Airbnb::8066835": {
     "id": "Airbnb::8066835",
@@ -50828,7 +50828,7 @@
     "category": "Beauty",
     "role_type": "Other",
     "first_seen": "2026-07-24T15:02:52.367440+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Lucid Motors::5190452007": {
     "id": "Lucid Motors::5190452007",
@@ -57274,7 +57274,7 @@
     "category": "Beauty",
     "role_type": "Other",
     "first_seen": "2026-08-17T10:34:14.095618+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Anthropic::5390742008": {
     "id": "Anthropic::5390742008",
@@ -58220,7 +58220,7 @@
     "category": "Cool Startups / AI",
     "role_type": "Other",
     "first_seen": "2026-08-19T10:32:29.249220+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Anthropic::5390750008": {
     "id": "Anthropic::5390750008",
@@ -67482,7 +67482,7 @@
     "category": "Consumer Apps",
     "role_type": "Project Management",
     "first_seen": "2026-09-15T12:52:49.111896+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Lucid Motors::5238516007": {
     "id": "Lucid Motors::5238516007",
@@ -72784,7 +72784,7 @@
     "category": "Consumer Apps",
     "role_type": "Other",
     "first_seen": "2026-09-29T15:29:35.057268+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Stripe::8237505": {
     "id": "Stripe::8237505",
@@ -77591,7 +77591,7 @@
     "category": "Fashion Tech",
     "role_type": "Project Management",
     "first_seen": "2026-10-12T15:59:27.379426+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Kering::gucciwomensshoesretailmerchandisingintern": {
     "id": "Kering::gucciwomensshoesretailmerchandisingintern",
@@ -78350,7 +78350,7 @@
     "category": "Luxury Fashion",
     "role_type": "Other",
     "first_seen": "2026-10-14T17:56:07.617828+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Pinterest::universitygradmachinelearningengineer2027zurich": {
     "id": "Pinterest::universitygradmachinelearningengineer2027zurich",
@@ -84400,7 +84400,7 @@
     "category": "Productivity",
     "role_type": "Other",
     "first_seen": "2026-11-02T22:27:43.550007+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Airbnb::8334372": {
     "id": "Airbnb::8334372",
@@ -85775,7 +85775,7 @@
     "category": "Cool Startups / AI",
     "role_type": "Other",
     "first_seen": "2026-11-04T21:30:32.618222+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Anthropic::5471100008": {
     "id": "Anthropic::5471100008",
@@ -85786,7 +85786,7 @@
     "category": "Cool Startups / AI",
     "role_type": "Other",
     "first_seen": "2026-11-04T21:30:32.618711+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Anthropic::5449880008": {
     "id": "Anthropic::5449880008",
@@ -89636,7 +89636,7 @@
     "category": "Automotive",
     "role_type": "Other",
     "first_seen": "2026-11-17T01:02:25.193237+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Lucid Motors::5296546007": {
     "id": "Lucid Motors::5296546007",
@@ -90065,7 +90065,7 @@
     "category": "Consumer Apps",
     "role_type": "Other",
     "first_seen": "2026-11-18T01:13:25.510783+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Lucid Motors::5298973007": {
     "id": "Lucid Motors::5298973007",
@@ -90593,7 +90593,7 @@
     "category": "Fashion Tech",
     "role_type": "Marketing",
     "first_seen": "2026-11-19T07:11:49.766064+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Kering::balenciagaeretailinterndecember2026fm": {
     "id": "Kering::balenciagaeretailinterndecember2026fm",
@@ -91231,7 +91231,7 @@
     "category": "Luxury Fashion",
     "role_type": "Other",
     "first_seen": "2026-11-20T21:27:02.235688+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Coty::accountingandtaxintern": {
     "id": "Coty::accountingandtaxintern",
@@ -91979,7 +91979,7 @@
     "category": "Cool Startups / AI",
     "role_type": "Other",
     "first_seen": "2026-11-24T04:15:17.337673+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Vercel::6236991004": {
     "id": "Vercel::6236991004",
@@ -93552,7 +93552,7 @@
     "category": "Luxury Fashion",
     "role_type": "Other",
     "first_seen": "2026-12-02T12:55:55.393989+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Coty::prestigemarketingeducationintern": {
     "id": "Coty::prestigemarketingeducationintern",
@@ -93684,7 +93684,7 @@
     "category": "Consumer Apps",
     "role_type": "Other",
     "first_seen": "2026-12-02T12:58:27.379983+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Stripe::8422270": {
     "id": "Stripe::8422270",
@@ -95829,7 +95829,7 @@
     "category": "Consumer Apps",
     "role_type": "Software Engineering",
     "first_seen": "2026-12-09T02:03:52.660989+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Lucid Motors::5184024007": {
     "id": "Lucid Motors::5184024007",
@@ -97897,7 +97897,7 @@
     "category": "Luxury Fashion",
     "role_type": "Other",
     "first_seen": "2026-12-16T06:22:36.874408+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Kering::boucherontalentdevelopmentinternmarch2027fhx": {
     "id": "Kering::boucherontalentdevelopmentinternmarch2027fhx",
@@ -97908,7 +97908,7 @@
     "category": "Luxury Fashion",
     "role_type": "Other",
     "first_seen": "2026-12-16T06:22:36.874568+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Shark Beauty::summer2027aisharksappliedaianalyticsinternmaytoaugustneedham": {
     "id": "Shark Beauty::summer2027aisharksappliedaianalyticsinternmaytoaugustneedham",
@@ -97974,7 +97974,7 @@
     "category": "Entertainment",
     "role_type": "Other",
     "first_seen": "2026-12-16T06:25:23.890530+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Stripe::8486680": {
     "id": "Stripe::8486680",
@@ -98249,6 +98249,160 @@
     "category": "Ad Tech",
     "role_type": "IT & Technical Operations",
     "first_seen": "2026-12-16T06:27:23.820691+00:00",
+    "status": "open"
+  },
+  "Glossier::8488499": {
+    "id": "Glossier::8488499",
+    "brand": "Glossier",
+    "title": "Process & Manufacturing Engineer",
+    "location": "New York, NY",
+    "url": "https://boards.greenhouse.io/glossier/jobs/8488499?gh_jid=8488499",
+    "category": "Beauty",
+    "role_type": "Other",
+    "first_seen": "2026-12-16T17:29:59.681254+00:00",
+    "status": "open"
+  },
+  "Stripe::8336057": {
+    "id": "Stripe::8336057",
+    "brand": "Stripe",
+    "title": "Account Executive, Enterprise Platforms, Grower",
+    "location": "New York, NY; Chicago, IL",
+    "url": "https://stripe.com/jobs/search?gh_jid=8336057",
+    "category": "Consumer Apps",
+    "role_type": "Other",
+    "first_seen": "2026-12-16T17:31:16.363789+00:00",
+    "status": "open"
+  },
+  "Stripe::8486956": {
+    "id": "Stripe::8486956",
+    "brand": "Stripe",
+    "title": "GTM Business Operations, Manager",
+    "location": "Chicago, Remote",
+    "url": "https://stripe.com/jobs/search?gh_jid=8486956",
+    "category": "Consumer Apps",
+    "role_type": "Other",
+    "first_seen": "2026-12-16T17:31:16.387948+00:00",
+    "status": "open"
+  },
+  "Stripe::8485426": {
+    "id": "Stripe::8485426",
+    "brand": "Stripe",
+    "title": "International People Risk & Compliance Lead",
+    "location": "London",
+    "url": "https://stripe.com/jobs/search?gh_jid=8485426",
+    "category": "Consumer Apps",
+    "role_type": "Other",
+    "first_seen": "2026-12-16T17:31:16.392665+00:00",
+    "status": "open"
+  },
+  "Stripe::8438352": {
+    "id": "Stripe::8438352",
+    "brand": "Stripe",
+    "title": "People Operations Specialist, Offboarding",
+    "location": "Remote California, USA",
+    "url": "https://stripe.com/jobs/search?gh_jid=8438352",
+    "category": "Consumer Apps",
+    "role_type": "Other",
+    "first_seen": "2026-12-16T17:31:16.400623+00:00",
+    "status": "open"
+  },
+  "Stripe::8476316": {
+    "id": "Stripe::8476316",
+    "brand": "Stripe",
+    "title": "Sales Manager, Tax",
+    "location": "London",
+    "url": "https://stripe.com/jobs/search?gh_jid=8476316",
+    "category": "Consumer Apps",
+    "role_type": "Other",
+    "first_seen": "2026-12-16T17:31:16.412263+00:00",
+    "status": "open"
+  },
+  "Lucid Motors::5299649007": {
+    "id": "Lucid Motors::5299649007",
+    "brand": "Lucid Motors",
+    "title": "Crane Operator",
+    "location": "King Abdullah Economic City, 02",
+    "url": "https://lucidmotors.com/careers/search/5299649007?gh_jid=5299649007",
+    "category": "Automotive",
+    "role_type": "Other",
+    "first_seen": "2026-12-16T17:31:44.583771+00:00",
+    "status": "open"
+  },
+  "Lucid Motors::5327138007": {
+    "id": "Lucid Motors::5327138007",
+    "brand": "Lucid Motors",
+    "title": "Indirect Procurement Intern",
+    "location": "Amsterdam, NH",
+    "url": "https://lucidmotors.com/careers/search/5327138007?gh_jid=5327138007",
+    "category": "Automotive",
+    "role_type": "Other",
+    "first_seen": "2026-12-16T17:31:44.592460+00:00",
+    "status": "open"
+  },
+  "Lucid Motors::5299641007": {
+    "id": "Lucid Motors::5299641007",
+    "brand": "Lucid Motors",
+    "title": "Machinist",
+    "location": "King Abdullah Economic City, 02",
+    "url": "https://lucidmotors.com/careers/search/5299641007?gh_jid=5299641007",
+    "category": "Automotive",
+    "role_type": "Other",
+    "first_seen": "2026-12-16T17:31:44.606438+00:00",
+    "status": "open"
+  },
+  "Lucid Motors::5299755007": {
+    "id": "Lucid Motors::5299755007",
+    "brand": "Lucid Motors",
+    "title": "Maintenance Technician",
+    "location": "King Abdullah Economic City, 02",
+    "url": "https://lucidmotors.com/careers/search/5299755007?gh_jid=5299755007",
+    "category": "Automotive",
+    "role_type": "Other",
+    "first_seen": "2026-12-16T17:31:44.608342+00:00",
+    "status": "open"
+  },
+  "Anthropic::5496910008": {
+    "id": "Anthropic::5496910008",
+    "brand": "Anthropic",
+    "title": "Business Development Representative",
+    "location": "Dublin, IE",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5496910008",
+    "category": "Cool Startups / AI",
+    "role_type": "Other",
+    "first_seen": "2026-12-16T17:32:04.330989+00:00",
+    "status": "open"
+  },
+  "Anthropic::5512232008": {
+    "id": "Anthropic::5512232008",
+    "brand": "Anthropic",
+    "title": "Corporate Finance & Strategy, Equity FP&A",
+    "location": "New York City, NY; San Francisco, CA; Seattle, WA",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5512232008",
+    "category": "Cool Startups / AI",
+    "role_type": "Other",
+    "first_seen": "2026-12-16T17:32:04.340166+00:00",
+    "status": "open"
+  },
+  "Anthropic::5512234008": {
+    "id": "Anthropic::5512234008",
+    "brand": "Anthropic",
+    "title": "SOX and Internal Audit, Order-to-Cash",
+    "location": "San Francisco, CA",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5512234008",
+    "category": "Cool Startups / AI",
+    "role_type": "Other",
+    "first_seen": "2026-12-16T17:32:04.405007+00:00",
+    "status": "open"
+  },
+  "Vercel::6288853004": {
+    "id": "Vercel::6288853004",
+    "brand": "Vercel",
+    "title": "Software Engineer, Full-Stack",
+    "location": "Hybrid - San Francisco, New York City",
+    "url": "https://job-boards.greenhouse.io/vercel/jobs/6288853004",
+    "category": "Cool Startups",
+    "role_type": "Software Engineering",
+    "first_seen": "2026-12-16T17:32:20.064574+00:00",
     "status": "open"
   }
 }
