@@ -404,7 +404,7 @@
     "category": "Entertainment",
     "role_type": "Other",
     "first_seen": "2026-06-27T13:09:32.357603+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Disney::disneyinternships": {
     "id": "Disney::disneyinternships",
@@ -15001,7 +15001,7 @@
     "category": "Productivity",
     "role_type": "Other",
     "first_seen": "2026-07-01T09:13:04.251884+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Proton::4847663101": {
     "id": "Proton::4847663101",
@@ -15738,7 +15738,7 @@
     "category": "Entertainment",
     "role_type": "Other",
     "first_seen": "2026-07-01T09:14:18.261253+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Disney::unitedstatesstudentsandrecentgraduatesexploreaworldofopportu": {
     "id": "Disney::unitedstatesstudentsandrecentgraduatesexploreaworldofopportu",
@@ -15749,7 +15749,7 @@
     "category": "Entertainment",
     "role_type": "Other",
     "first_seen": "2026-07-01T09:14:18.261409+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Disney::adreamtoperformcomestrueforadisneyinternathongkongdisneyland": {
     "id": "Disney::adreamtoperformcomestrueforadisneyinternathongkongdisneyland",
@@ -15760,7 +15760,7 @@
     "category": "Entertainment",
     "role_type": "Other",
     "first_seen": "2026-07-01T09:14:18.261556+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Disney::fromdisneyinternshipstobeyondmeetthreehongkongdisneylandreso": {
     "id": "Disney::fromdisneyinternshipstobeyondmeetthreehongkongdisneylandreso",
@@ -15771,7 +15771,7 @@
     "category": "Entertainment",
     "role_type": "Other",
     "first_seen": "2026-07-01T09:14:18.261636+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Disney::disneyinternshipsleadtomagicalfriendshipsandcareersathongkon": {
     "id": "Disney::disneyinternshipsleadtomagicalfriendshipsandcareersathongkon",
@@ -15782,7 +15782,7 @@
     "category": "Entertainment",
     "role_type": "Other",
     "first_seen": "2026-07-01T09:14:18.261723+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Disney::lifeatdisneypodcastbuildingyourcareeratdisneylessonsfromform": {
     "id": "Disney::lifeatdisneypodcastbuildingyourcareeratdisneylessonsfromform",
@@ -15793,7 +15793,7 @@
     "category": "Entertainment",
     "role_type": "Other",
     "first_seen": "2026-07-01T09:14:18.261819+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Disney::mexicointernshipsapprenticeshipshereswhatyouneedtoknow": {
     "id": "Disney::mexicointernshipsapprenticeshipshereswhatyouneedtoknow",
@@ -15804,7 +15804,7 @@
     "category": "Entertainment",
     "role_type": "Other",
     "first_seen": "2026-07-01T09:14:18.261913+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Disney::pixarinternshipsandresidences": {
     "id": "Disney::pixarinternshipsandresidences",
@@ -15815,7 +15815,7 @@
     "category": "Entertainment",
     "role_type": "Other",
     "first_seen": "2026-07-01T09:14:18.261971+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Disney::marvelinternships": {
     "id": "Disney::marvelinternships",
@@ -15826,7 +15826,7 @@
     "category": "Entertainment",
     "role_type": "Other",
     "first_seen": "2026-07-01T09:14:18.262022+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Disney::irelandinternspotlightmeetellenandkarla": {
     "id": "Disney::irelandinternspotlightmeetellenandkarla",
@@ -15837,7 +15837,7 @@
     "category": "Entertainment",
     "role_type": "Other",
     "first_seen": "2026-07-01T09:14:18.262131+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Disney::meetartemisemeatalentacquisitionintern": {
     "id": "Disney::meetartemisemeatalentacquisitionintern",
@@ -15848,7 +15848,7 @@
     "category": "Entertainment",
     "role_type": "Other",
     "first_seen": "2026-07-01T09:14:18.262190+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Disney::whatmydisneyinternshiptaughtmeastoldbydisneysongs": {
     "id": "Disney::whatmydisneyinternshiptaughtmeastoldbydisneysongs",
@@ -15859,7 +15859,7 @@
     "category": "Entertainment",
     "role_type": "Other",
     "first_seen": "2026-07-01T09:14:18.262331+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Riot Games::7982863": {
     "id": "Riot Games::7982863",
@@ -44976,7 +44976,7 @@
     "category": "Luxury Fashion",
     "role_type": "Other",
     "first_seen": "2026-07-11T13:30:56.145136+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Marc Jacobs::studentdiscount": {
     "id": "Marc Jacobs::studentdiscount",
@@ -44987,7 +44987,7 @@
     "category": "Luxury Fashion",
     "role_type": "Other",
     "first_seen": "2026-07-11T13:30:56.145255+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "PVH::internshipsatpvh": {
     "id": "PVH::internshipsatpvh",
@@ -45911,7 +45911,7 @@
     "category": "Travel",
     "role_type": "Other",
     "first_seen": "2026-07-11T16:00:50.088389+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Stripe::8050878": {
     "id": "Stripe::8050878",
@@ -75545,7 +75545,7 @@
     "category": "Consumer Apps",
     "role_type": "Other",
     "first_seen": "2026-10-06T21:10:19.862440+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Stripe::8241292": {
     "id": "Stripe::8241292",
@@ -80396,7 +80396,7 @@
     "category": "Luxury Fashion",
     "role_type": "Other",
     "first_seen": "2026-10-20T15:44:55.556571+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Disney::disneyliveentertainmentindustrialdesigninternspring2027waltd": {
     "id": "Disney::disneyliveentertainmentindustrialdesigninternspring2027waltd",
@@ -81903,7 +81903,7 @@
     "category": "Consumer Apps",
     "role_type": "Other",
     "first_seen": "2026-10-23T21:08:39.474313+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Stripe::8201702": {
     "id": "Stripe::8201702",
@@ -93200,7 +93200,7 @@
     "category": "Consumer Apps",
     "role_type": "Other",
     "first_seen": "2026-11-30T23:36:03.465366+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Stripe::8429801": {
     "id": "Stripe::8429801",
@@ -93816,7 +93816,7 @@
     "category": "Consumer Tech",
     "role_type": "Other",
     "first_seen": "2026-12-02T12:59:18.011973+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Anthropic::5494132008": {
     "id": "Anthropic::5494132008",
@@ -98744,6 +98744,39 @@
     "category": "Cool Startups / AI",
     "role_type": "Other",
     "first_seen": "2026-12-17T04:59:50.336052+00:00",
+    "status": "open"
+  },
+  "Prada Group::retailtalentacquisitionintern": {
+    "id": "Prada Group::retailtalentacquisitionintern",
+    "brand": "Prada Group",
+    "title": "Retail Talent Acquisition Intern",
+    "location": "See posting",
+    "url": "https://jobs.pradagroup.com/search/?createNewAlert=false&optionsFacetsDD_department=&optionsFacetsDD_country=&optionsFacetsDD_facility=&optionsFacetsDD_customfield1=&optionsFacetsDD_customfield2=&q=intern/job/Milano-Retail-Talent-Acquisition-Intern/1467203233/",
+    "category": "Luxury Fashion",
+    "role_type": "Other",
+    "first_seen": "2026-12-17T11:31:04.382063+00:00",
+    "status": "open"
+  },
+  "Stripe::8419947": {
+    "id": "Stripe::8419947",
+    "brand": "Stripe",
+    "title": "Account Executive Product (Billing), StartUps - APAC",
+    "location": "Singapore",
+    "url": "https://stripe.com/jobs/search?gh_jid=8419947",
+    "category": "Consumer Apps",
+    "role_type": "Other",
+    "first_seen": "2026-12-17T11:33:27.538732+00:00",
+    "status": "open"
+  },
+  "Apple::aideveloperinternllm": {
+    "id": "Apple::aideveloperinternllm",
+    "brand": "Apple",
+    "title": "AI Developer Intern - LLM",
+    "location": "See posting",
+    "url": "https://jobs.apple.com/en-us/search?team=Internships-STDNT-INTRN/en-us/details/200698698-3715/ai-developer-intern-llm?team=STDNT",
+    "category": "Consumer Tech",
+    "role_type": "AI / Machine Learning",
+    "first_seen": "2026-12-17T11:33:48.096695+00:00",
     "status": "open"
   }
 }
