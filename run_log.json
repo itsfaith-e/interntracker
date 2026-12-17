@@ -1,5 +1,88 @@
 [
   {
+    "timestamp": "2026-12-17T21:51:22.620180+00:00",
+    "brands_checked": 246,
+    "new_jobs_found": 14,
+    "errors": [
+      {
+        "brand": "Later",
+        "error": "'NoneType' object has no attribute 'lower'"
+      }
+    ],
+    "new_jobs": [
+      {
+        "brand": "Shark Beauty",
+        "title": "Spring 2027: Social Media & Content Intern (January to June)Needham, MA12/17/2026",
+        "url": "https://careers.sharkninja.com/search-jobs/intern/47204/1/job/needham/spring-2027-social-media-and-content-intern-january-to-june/47204/104730642752"
+      },
+      {
+        "brand": "Shark Beauty",
+        "title": "Spring 2027: Social Content Studio Co-op (January to June)Irvine, CA12/17/2026",
+        "url": "https://careers.sharkninja.com/search-jobs/intern/47204/1/job/irvine/spring-2027-social-content-studio-co-op-january-to-june/47204/104730642704"
+      },
+      {
+        "brand": "Airbnb",
+        "title": "Gestionnaire des r\u00e9clamations complexes",
+        "url": "https://careers.airbnb.com/positions/8495472?gh_jid=8495472"
+      },
+      {
+        "brand": "Airbnb",
+        "title": "Principal, LATAM Tax",
+        "url": "https://careers.airbnb.com/positions/8477985?gh_jid=8477985"
+      },
+      {
+        "brand": "Duolingo",
+        "title": "Creator & Social Marketing Manager",
+        "url": "https://careers.duolingo.com/jobs/8990927002?gh_jid=8990927002"
+      },
+      {
+        "brand": "Stripe",
+        "title": "AI Transformation Lead, Marketing",
+        "url": "https://stripe.com/jobs/search?gh_jid=8499408"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Product Designer, Revenue",
+        "url": "https://stripe.com/jobs/search?gh_jid=8485545"
+      },
+      {
+        "brand": "Robinhood",
+        "title": "Manager of Quality & Supervision",
+        "url": "https://boards.greenhouse.io/robinhood/jobs/8457759?t=gh_src=&gh_jid=8457759"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Delivery Associate",
+        "url": "https://lucidmotors.com/careers/search/5329314007?gh_jid=5329314007"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Service Advisor, Roswell (2nd Shift)",
+        "url": "https://lucidmotors.com/careers/search/5330426007?gh_jid=5330426007"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Staff NPI Program Manager",
+        "url": "https://lucidmotors.com/careers/search/5279401007?gh_jid=5279401007"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Chip Packaging Engineer",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513899008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Security Engineer - Threat Intel",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513924008"
+      },
+      {
+        "brand": "Stitch Fix",
+        "title": "Assistant Buyer, Women's Dresses + Skirts",
+        "url": "https://www.stitchfix.com/careers/jobs?gh_jid=8485564&gh_jid=8485564"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-17T17:43:51.650842+00:00",
     "brands_checked": 246,
     "new_jobs_found": 9,
@@ -10058,49 +10141,6 @@
         "brand": "Scale AI",
         "title": "Strategic Contracts Lead, Public Sector",
         "url": "https://job-boards.greenhouse.io/scaleai/jobs/4745295005"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-20T00:31:33.361317+00:00",
-    "brands_checked": 247,
-    "new_jobs_found": 7,
-    "errors": [],
-    "new_jobs": [
-      {
-        "brand": "Khaite",
-        "title": "Design Intern, Non-Apparel, Spring 2027",
-        "url": "https://job-boards.greenhouse.io/khaite/jobs/5457663008"
-      },
-      {
-        "brand": "Khaite",
-        "title": "Technical Design, Product Development, RTW Internship, Spring 2027",
-        "url": "https://job-boards.greenhouse.io/khaite/jobs/5457636008"
-      },
-      {
-        "brand": "Reformation",
-        "title": "Operations Associate, Part Time - South Coast Plaza",
-        "url": "https://job-boards.greenhouse.io/reformation/jobs/8275531"
-      },
-      {
-        "brand": "ALO Yoga",
-        "title": "Legal Intern",
-        "url": "https://boards.greenhouse.io/aloyoga/jobs/6228886004?gh_jid=6228886004"
-      },
-      {
-        "brand": "Disney",
-        "title": "ESPN Post Edit Intern, Bristol, Spring 2027ESPNBristol,  ConnecticutOct. 19, 2026",
-        "url": "https://www.disneycareers.com/en/search-jobs/?orgIds=391&alcpm=6252001&ascf=%5b%7b%22Key%22%3a%22custom_fields.ProgramType%22%2c%22Value%22%3a%22Internship%22%7d%5d/en/job/bristol/espn-post-edit-intern-bristol-spring-2027/391/102174805392"
-      },
-      {
-        "brand": "Anthropic",
-        "title": "Applied AI Demo Engineer",
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5455961008"
-      },
-      {
-        "brand": "Vercel",
-        "title": "Strategic Product Partnerships Lead",
-        "url": "https://job-boards.greenhouse.io/vercel/jobs/6188898004"
       }
     ]
   }
