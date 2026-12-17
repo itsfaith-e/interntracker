@@ -96,7 +96,7 @@
     "category": "Beauty",
     "role_type": "Other",
     "first_seen": "2026-06-27T13:07:12.959865+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Ulta Beauty::currentassociates": {
     "id": "Ulta Beauty::currentassociates",
@@ -107,7 +107,7 @@
     "category": "Beauty",
     "role_type": "Other",
     "first_seen": "2026-06-27T13:07:12.959951+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Ulta Beauty::associatecareandsupportultacom": {
     "id": "Ulta Beauty::associatecareandsupportultacom",
@@ -118,7 +118,7 @@
     "category": "Beauty",
     "role_type": "Other",
     "first_seen": "2026-06-27T13:07:12.960189+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Coty::internshipsapprenticeships": {
     "id": "Coty::internshipsapprenticeships",
@@ -29125,7 +29125,7 @@
     "category": "Consumer Tech",
     "role_type": "Other",
     "first_seen": "2026-07-01T09:37:08.291450+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Amazon::awsinternships": {
     "id": "Amazon::awsinternships",
@@ -29136,7 +29136,7 @@
     "category": "Consumer Tech",
     "role_type": "Other",
     "first_seen": "2026-07-01T09:37:08.291523+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Amazon::operationsinternshipsforstudentsineurope": {
     "id": "Amazon::operationsinternshipsforstudentsineurope",
@@ -29147,7 +29147,7 @@
     "category": "Consumer Tech",
     "role_type": "Other",
     "first_seen": "2026-07-01T09:37:08.291590+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Amazon::operationsinternshipsforstudentsinnorthamerica": {
     "id": "Amazon::operationsinternshipsforstudentsinnorthamerica",
@@ -29158,7 +29158,7 @@
     "category": "Consumer Tech",
     "role_type": "Other",
     "first_seen": "2026-07-01T09:37:08.291663+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Anthropic::4461450008": {
     "id": "Anthropic::4461450008",
@@ -43953,7 +43953,7 @@
     "category": "Productivity",
     "role_type": "Product Management",
     "first_seen": "2026-07-09T18:03:49.392047+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Stripe::8048904": {
     "id": "Stripe::8048904",
@@ -44976,7 +44976,7 @@
     "category": "Luxury Fashion",
     "role_type": "Other",
     "first_seen": "2026-07-11T13:30:56.145136+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Marc Jacobs::studentdiscount": {
     "id": "Marc Jacobs::studentdiscount",
@@ -44987,7 +44987,7 @@
     "category": "Luxury Fashion",
     "role_type": "Other",
     "first_seen": "2026-07-11T13:30:56.145255+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "PVH::internshipsatpvh": {
     "id": "PVH::internshipsatpvh",
@@ -45911,7 +45911,7 @@
     "category": "Travel",
     "role_type": "Other",
     "first_seen": "2026-07-11T16:00:50.088389+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Stripe::8050878": {
     "id": "Stripe::8050878",
@@ -45933,7 +45933,7 @@
     "category": "Beauty",
     "role_type": "Other",
     "first_seen": "2026-07-12T03:22:57.893440+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Lucid Motors::5184019007": {
     "id": "Lucid Motors::5184019007",
@@ -47022,7 +47022,7 @@
     "category": "Cool Startups / AI",
     "role_type": "Other",
     "first_seen": "2026-07-14T23:02:00.486656+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "The Trade Desk::5183949007": {
     "id": "The Trade Desk::5183949007",
@@ -63731,7 +63731,7 @@
     "category": "Cool Startups / AI",
     "role_type": "Other",
     "first_seen": "2026-09-03T21:17:00.636351+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Scale AI::4730528005": {
     "id": "Scale AI::4730528005",
@@ -67482,7 +67482,7 @@
     "category": "Consumer Apps",
     "role_type": "Project Management",
     "first_seen": "2026-09-15T12:52:49.111896+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Lucid Motors::5238516007": {
     "id": "Lucid Motors::5238516007",
@@ -73400,7 +73400,7 @@
     "category": "Consumer Apps",
     "role_type": "Other",
     "first_seen": "2026-09-30T21:19:22.481223+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Duolingo::8858331002": {
     "id": "Duolingo::8858331002",
@@ -75952,7 +75952,7 @@
     "category": "Consumer Apps",
     "role_type": "Other",
     "first_seen": "2026-10-07T14:18:55.769414+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Stripe::8261213": {
     "id": "Stripe::8261213",
@@ -77558,7 +77558,7 @@
     "category": "Automotive",
     "role_type": "Other",
     "first_seen": "2026-10-12T15:58:42.081748+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Lucid Motors::5261544007": {
     "id": "Lucid Motors::5261544007",
@@ -78999,7 +78999,7 @@
     "category": "Productivity",
     "role_type": "Other",
     "first_seen": "2026-10-15T22:00:45.737186+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Duolingo::8888721002": {
     "id": "Duolingo::8888721002",
@@ -79252,7 +79252,7 @@
     "category": "Consumer Apps",
     "role_type": "Other",
     "first_seen": "2026-10-16T14:39:52.274551+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Stripe::8288538": {
     "id": "Stripe::8288538",
@@ -82981,7 +82981,7 @@
     "category": "Consumer Apps",
     "role_type": "Other",
     "first_seen": "2026-10-28T17:18:25.032529+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Stripe::8331124": {
     "id": "Stripe::8331124",
@@ -92540,7 +92540,7 @@
     "category": "Entertainment",
     "role_type": "Other",
     "first_seen": "2026-11-25T19:09:02.875787+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Stripe::8397987": {
     "id": "Stripe::8397987",
@@ -92771,7 +92771,7 @@
     "category": "Beauty",
     "role_type": "Marketing",
     "first_seen": "2026-11-26T11:20:48.384213+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Lucid Motors::5309919007": {
     "id": "Lucid Motors::5309919007",
@@ -95026,7 +95026,7 @@
     "category": "Cool Startups / AI",
     "role_type": "Other",
     "first_seen": "2026-12-07T16:02:54.685631+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Anthropic::5502037008": {
     "id": "Anthropic::5502037008",
@@ -98777,6 +98777,105 @@
     "category": "Consumer Tech",
     "role_type": "AI / Machine Learning",
     "first_seen": "2026-12-17T11:33:48.096695+00:00",
+    "status": "open"
+  },
+  "Kering::keringriskinternalcontrolspecialistcdd": {
+    "id": "Kering::keringriskinternalcontrolspecialistcdd",
+    "brand": "Kering",
+    "title": "KERING Risk & Internal Control Specialist (CDD)",
+    "location": "See posting",
+    "url": "https://www.kering.com/en/talent/job-offers/en/talent/job-offers/europe/kering-risk-internal-control-specialist-cdd/",
+    "category": "Luxury Fashion",
+    "role_type": "Other",
+    "first_seen": "2026-12-17T17:43:53.955520+00:00",
+    "status": "open"
+  },
+  "Coty::supplychainplanninginternnpd": {
+    "id": "Coty::supplychainplanninginternnpd",
+    "brand": "Coty",
+    "title": "Supply chain planning intern - NPD",
+    "location": "See posting",
+    "url": "https://careers.coty.com/go/Internships-&-Apprenticeships/8766001/job/Barcelona-Supply-chain-planning-intern-NPD-B-08018/1467428133/",
+    "category": "Beauty",
+    "role_type": "Other",
+    "first_seen": "2026-12-17T17:46:48.639586+00:00",
+    "status": "open"
+  },
+  "Figma::6281440004": {
+    "id": "Figma::6281440004",
+    "brand": "Figma",
+    "title": "Growth Marketing Manager",
+    "location": "San Francisco, CA \u2022 New York, NY \u2022 United States",
+    "url": "https://boards.greenhouse.io/figma/jobs/6281440004?gh_jid=6281440004",
+    "category": "Creative Tech",
+    "role_type": "Ecommerce",
+    "first_seen": "2026-12-17T17:47:18.374263+00:00",
+    "status": "open"
+  },
+  "Figma::6293029004": {
+    "id": "Figma::6293029004",
+    "brand": "Figma",
+    "title": "International Communications Manager (London, United Kingdom)",
+    "location": "London, England",
+    "url": "https://boards.greenhouse.io/figma/jobs/6293029004?gh_jid=6293029004",
+    "category": "Creative Tech",
+    "role_type": "Marketing",
+    "first_seen": "2026-12-17T17:47:18.374714+00:00",
+    "status": "open"
+  },
+  "Stripe::8477960": {
+    "id": "Stripe::8477960",
+    "brand": "Stripe",
+    "title": "Implementation Specialist, GTM Accelerate (French Speaking)",
+    "location": "Dublin",
+    "url": "https://stripe.com/jobs/search?gh_jid=8477960",
+    "category": "Consumer Apps",
+    "role_type": "Other",
+    "first_seen": "2026-12-17T17:48:21.125614+00:00",
+    "status": "open"
+  },
+  "Lucid Motors::5325755007": {
+    "id": "Lucid Motors::5325755007",
+    "brand": "Lucid Motors",
+    "title": "Sr. Automotive Technical Instructor",
+    "location": "King of Prussia, PA",
+    "url": "https://lucidmotors.com/careers/search/5325755007?gh_jid=5325755007",
+    "category": "Automotive",
+    "role_type": "Other",
+    "first_seen": "2026-12-17T17:49:24.329887+00:00",
+    "status": "open"
+  },
+  "Lucid Motors::5325753007": {
+    "id": "Lucid Motors::5325753007",
+    "brand": "Lucid Motors",
+    "title": "Sr. Automotive Technical Instructor",
+    "location": "Fremont, CA",
+    "url": "https://lucidmotors.com/careers/search/5325753007?gh_jid=5325753007",
+    "category": "Automotive",
+    "role_type": "Other",
+    "first_seen": "2026-12-17T17:49:24.330139+00:00",
+    "status": "open"
+  },
+  "Anthropic::5513387008": {
+    "id": "Anthropic::5513387008",
+    "brand": "Anthropic",
+    "title": "Manager, Applied AI Architects Startups EMEA (New Business)",
+    "location": "Dublin, IE",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513387008",
+    "category": "Cool Startups / AI",
+    "role_type": "AI / Machine Learning",
+    "first_seen": "2026-12-17T17:49:39.549964+00:00",
+    "status": "open"
+  },
+  "The Trade Desk::5307869007": {
+    "id": "The Trade Desk::5307869007",
+    "brand": "The Trade Desk",
+    "title": "Staff Applied Scientist, AI Lab ",
+    "location": "London",
+    "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5307869007",
+    "category": "Ad Tech",
+    "role_type": "AI / Machine Learning",
+    "first_seen": "2026-12-17T17:49:55.281139+00:00",
     "status": "open"
   }
 }
