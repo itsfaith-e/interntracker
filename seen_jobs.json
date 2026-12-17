@@ -404,7 +404,7 @@
     "category": "Entertainment",
     "role_type": "Other",
     "first_seen": "2026-06-27T13:09:32.357603+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Disney::disneyinternships": {
     "id": "Disney::disneyinternships",
@@ -15738,7 +15738,7 @@
     "category": "Entertainment",
     "role_type": "Other",
     "first_seen": "2026-07-01T09:14:18.261253+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Disney::unitedstatesstudentsandrecentgraduatesexploreaworldofopportu": {
     "id": "Disney::unitedstatesstudentsandrecentgraduatesexploreaworldofopportu",
@@ -15749,7 +15749,7 @@
     "category": "Entertainment",
     "role_type": "Other",
     "first_seen": "2026-07-01T09:14:18.261409+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Disney::adreamtoperformcomestrueforadisneyinternathongkongdisneyland": {
     "id": "Disney::adreamtoperformcomestrueforadisneyinternathongkongdisneyland",
@@ -15760,7 +15760,7 @@
     "category": "Entertainment",
     "role_type": "Other",
     "first_seen": "2026-07-01T09:14:18.261556+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Disney::fromdisneyinternshipstobeyondmeetthreehongkongdisneylandreso": {
     "id": "Disney::fromdisneyinternshipstobeyondmeetthreehongkongdisneylandreso",
@@ -15771,7 +15771,7 @@
     "category": "Entertainment",
     "role_type": "Other",
     "first_seen": "2026-07-01T09:14:18.261636+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Disney::disneyinternshipsleadtomagicalfriendshipsandcareersathongkon": {
     "id": "Disney::disneyinternshipsleadtomagicalfriendshipsandcareersathongkon",
@@ -15782,7 +15782,7 @@
     "category": "Entertainment",
     "role_type": "Other",
     "first_seen": "2026-07-01T09:14:18.261723+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Disney::lifeatdisneypodcastbuildingyourcareeratdisneylessonsfromform": {
     "id": "Disney::lifeatdisneypodcastbuildingyourcareeratdisneylessonsfromform",
@@ -15793,7 +15793,7 @@
     "category": "Entertainment",
     "role_type": "Other",
     "first_seen": "2026-07-01T09:14:18.261819+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Disney::mexicointernshipsapprenticeshipshereswhatyouneedtoknow": {
     "id": "Disney::mexicointernshipsapprenticeshipshereswhatyouneedtoknow",
@@ -15804,7 +15804,7 @@
     "category": "Entertainment",
     "role_type": "Other",
     "first_seen": "2026-07-01T09:14:18.261913+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Disney::pixarinternshipsandresidences": {
     "id": "Disney::pixarinternshipsandresidences",
@@ -15815,7 +15815,7 @@
     "category": "Entertainment",
     "role_type": "Other",
     "first_seen": "2026-07-01T09:14:18.261971+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Disney::marvelinternships": {
     "id": "Disney::marvelinternships",
@@ -15826,7 +15826,7 @@
     "category": "Entertainment",
     "role_type": "Other",
     "first_seen": "2026-07-01T09:14:18.262022+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Disney::irelandinternspotlightmeetellenandkarla": {
     "id": "Disney::irelandinternspotlightmeetellenandkarla",
@@ -15837,7 +15837,7 @@
     "category": "Entertainment",
     "role_type": "Other",
     "first_seen": "2026-07-01T09:14:18.262131+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Disney::meetartemisemeatalentacquisitionintern": {
     "id": "Disney::meetartemisemeatalentacquisitionintern",
@@ -15848,7 +15848,7 @@
     "category": "Entertainment",
     "role_type": "Other",
     "first_seen": "2026-07-01T09:14:18.262190+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Disney::whatmydisneyinternshiptaughtmeastoldbydisneysongs": {
     "id": "Disney::whatmydisneyinternshiptaughtmeastoldbydisneysongs",
@@ -15859,7 +15859,7 @@
     "category": "Entertainment",
     "role_type": "Other",
     "first_seen": "2026-07-01T09:14:18.262331+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Riot Games::7982863": {
     "id": "Riot Games::7982863",
@@ -45240,7 +45240,7 @@
     "category": "Beauty",
     "role_type": "Marketing",
     "first_seen": "2026-07-11T13:32:20.518535+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Coty::merchandisingintern": {
     "id": "Coty::merchandisingintern",
@@ -78350,7 +78350,7 @@
     "category": "Luxury Fashion",
     "role_type": "Other",
     "first_seen": "2026-10-14T17:56:07.617828+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Pinterest::universitygradmachinelearningengineer2027zurich": {
     "id": "Pinterest::universitygradmachinelearningengineer2027zurich",
@@ -80297,7 +80297,7 @@
     "category": "Beauty",
     "role_type": "Other",
     "first_seen": "2026-10-20T11:03:54.249805+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Coty::mediadigitalintern": {
     "id": "Coty::mediadigitalintern",
@@ -82211,7 +82211,7 @@
     "category": "Beauty",
     "role_type": "Other",
     "first_seen": "2026-10-26T19:51:32.069125+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Figma::6232410004": {
     "id": "Figma::6232410004",
@@ -87436,7 +87436,7 @@
     "category": "Premium Fashion",
     "role_type": "Other",
     "first_seen": "2026-11-10T03:43:57.033861+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Pinterest::productdesigninternusa": {
     "id": "Pinterest::productdesigninternusa",
@@ -90241,7 +90241,7 @@
     "category": "Beauty",
     "role_type": "Data Analytics",
     "first_seen": "2026-11-18T17:52:51.826293+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Stripe::8392755": {
     "id": "Stripe::8392755",
@@ -92122,7 +92122,7 @@
     "category": "Fashion Tech",
     "role_type": "Other",
     "first_seen": "2026-11-24T15:11:55.025511+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Kering::bottegavenetamerchandisingwholesaleintern": {
     "id": "Kering::bottegavenetamerchandisingwholesaleintern",
@@ -98579,7 +98579,7 @@
     "category": "Automotive",
     "role_type": "Other",
     "first_seen": "2026-12-16T23:34:35.572034+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Apple::machinelearningengineerinternspeechsynthesisandaudioundersta": {
     "id": "Apple::machinelearningengineerinternspeechsynthesisandaudioundersta",
@@ -98689,6 +98689,61 @@
     "category": "Fashion Tech / Ecomm",
     "role_type": "Other",
     "first_seen": "2026-12-16T23:35:28.810297+00:00",
+    "status": "open"
+  },
+  "Reformation::8497176": {
+    "id": "Reformation::8497176",
+    "brand": "Reformation",
+    "title": "Operations Associate, Temporary Part-Time - Santa Monica",
+    "location": "Santa Monica, California, United States",
+    "url": "https://job-boards.greenhouse.io/reformation/jobs/8497176",
+    "category": "Premium Fashion",
+    "role_type": "Other",
+    "first_seen": "2026-12-17T04:57:12.524799+00:00",
+    "status": "open"
+  },
+  "Lucid Motors::5290762007": {
+    "id": "Lucid Motors::5290762007",
+    "brand": "Lucid Motors",
+    "title": "Intern, Associate HR Systems Functional Analyst, Summer 2027",
+    "location": "Newark, CA",
+    "url": "https://lucidmotors.com/careers/search/5290762007?gh_jid=5290762007",
+    "category": "Automotive",
+    "role_type": "Other",
+    "first_seen": "2026-12-17T04:59:28.623197+00:00",
+    "status": "open"
+  },
+  "Lucid Motors::5290756007": {
+    "id": "Lucid Motors::5290756007",
+    "brand": "Lucid Motors",
+    "title": "Intern, IT Strategy Analyst, Summer 2027",
+    "location": "Newark, CA",
+    "url": "https://lucidmotors.com/careers/search/5290756007?gh_jid=5290756007",
+    "category": "Automotive",
+    "role_type": "IT & Technical Operations",
+    "first_seen": "2026-12-17T04:59:28.625974+00:00",
+    "status": "open"
+  },
+  "Anthropic::5511966008": {
+    "id": "Anthropic::5511966008",
+    "brand": "Anthropic",
+    "title": "Corporate Counsel, Global Entity Management",
+    "location": "San Francisco, CA | New York City, NY",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5511966008",
+    "category": "Cool Startups / AI",
+    "role_type": "Other",
+    "first_seen": "2026-12-17T04:59:50.286060+00:00",
+    "status": "open"
+  },
+  "Anthropic::5513054008": {
+    "id": "Anthropic::5513054008",
+    "brand": "Anthropic",
+    "title": "SOX and Internal Audit, Corporate Accounting",
+    "location": "San Francisco, CA",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513054008",
+    "category": "Cool Startups / AI",
+    "role_type": "Other",
+    "first_seen": "2026-12-17T04:59:50.336052+00:00",
     "status": "open"
   }
 }

@@ -1,5 +1,43 @@
 [
   {
+    "timestamp": "2026-12-17T04:56:40.417287+00:00",
+    "brands_checked": 246,
+    "new_jobs_found": 5,
+    "errors": [
+      {
+        "brand": "Later",
+        "error": "'NoneType' object has no attribute 'lower'"
+      }
+    ],
+    "new_jobs": [
+      {
+        "brand": "Reformation",
+        "title": "Operations Associate, Temporary Part-Time - Santa Monica",
+        "url": "https://job-boards.greenhouse.io/reformation/jobs/8497176"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Intern, Associate HR Systems Functional Analyst, Summer 2027",
+        "url": "https://lucidmotors.com/careers/search/5290762007?gh_jid=5290762007"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Intern, IT Strategy Analyst, Summer 2027",
+        "url": "https://lucidmotors.com/careers/search/5290756007?gh_jid=5290756007"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Corporate Counsel, Global Entity Management",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5511966008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "SOX and Internal Audit, Corporate Accounting",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513054008"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-16T23:31:00.390630+00:00",
     "brands_checked": 246,
     "new_jobs_found": 26,
@@ -10228,34 +10266,6 @@
         "brand": "Klaviyo",
         "title": "Global Mobility and Immigration Program Lead",
         "url": "https://www.klaviyo.com/careers/jobs/8037149003?gh_jid=8037149003"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-19T09:40:01.211294+00:00",
-    "brands_checked": 247,
-    "new_jobs_found": 4,
-    "errors": [],
-    "new_jobs": [
-      {
-        "brand": "Stripe",
-        "title": "Solutions Architect Manager, Platforms (APAC) ",
-        "url": "https://stripe.com/jobs/search?gh_jid=8064171"
-      },
-      {
-        "brand": "Lucid Motors",
-        "title": "Payroll Specialist Europe",
-        "url": "https://lucidmotors.com/careers/search/5268199007?gh_jid=5268199007"
-      },
-      {
-        "brand": "Anthropic",
-        "title": "Customer Success Manager",
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5456491008"
-      },
-      {
-        "brand": "Anthropic",
-        "title": "Software Engineer, Memory & Search",
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5456453008"
       }
     ]
   }
