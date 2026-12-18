@@ -1,5 +1,68 @@
 [
   {
+    "timestamp": "2026-12-18T22:39:06.129862+00:00",
+    "brands_checked": 246,
+    "new_jobs_found": 10,
+    "errors": [
+      {
+        "brand": "Later",
+        "error": "'NoneType' object has no attribute 'lower'"
+      }
+    ],
+    "new_jobs": [
+      {
+        "brand": "Twitch",
+        "title": "Software Engineer I, Product Engineering - Discovery & Recommendations",
+        "url": "https://job-boards.greenhouse.io/twitch/jobs/8993679002"
+      },
+      {
+        "brand": "Airbnb",
+        "title": "Market Manager",
+        "url": "https://careers.airbnb.com/positions/8501993?gh_jid=8501993"
+      },
+      {
+        "brand": "Airbnb",
+        "title": "Market Manager",
+        "url": "https://careers.airbnb.com/positions/8502065?gh_jid=8502065"
+      },
+      {
+        "brand": "Airbnb",
+        "title": "Market Manager, Hotels",
+        "url": "https://careers.airbnb.com/positions/8502033?gh_jid=8502033"
+      },
+      {
+        "brand": "Robinhood",
+        "title": "Support Engineer",
+        "url": "https://boards.greenhouse.io/robinhood/jobs/8498950?t=gh_src=&gh_jid=8498950"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Studio Associate",
+        "url": "https://lucidmotors.com/careers/search/5331265007?gh_jid=5331265007"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Research Operations, Security Labs",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514565008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Site Lead, Data Center Security Operations",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514023008"
+      },
+      {
+        "brand": "Mercury",
+        "title": "Staff Product Manager - Benefits",
+        "url": "https://job-boards.greenhouse.io/mercury/jobs/6301339004"
+      },
+      {
+        "brand": "The Trade Desk",
+        "title": "Lead Associate Trading Director",
+        "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5330856007"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-18T18:40:01.067912+00:00",
     "brands_checked": 246,
     "new_jobs_found": 16,
@@ -10083,54 +10146,6 @@
         "brand": "Anthropic",
         "title": "Security Engineer / Research Engineer, RL Security",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5458420008"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-20T22:58:24.032357+00:00",
-    "brands_checked": 247,
-    "new_jobs_found": 8,
-    "errors": [],
-    "new_jobs": [
-      {
-        "brand": "Hasbro",
-        "title": "2026 Hasbro London Internship Networking Event",
-        "url": "https://job-boards.greenhouse.io/hasbro/jobs/4459348009"
-      },
-      {
-        "brand": "Stripe",
-        "title": "\tBackend / API Engineer, Radar",
-        "url": "https://stripe.com/jobs/search?gh_jid=8301379"
-      },
-      {
-        "brand": "Stripe",
-        "title": "Staff Machine Learning Engineer, Radar",
-        "url": "https://stripe.com/jobs/search?gh_jid=8243615"
-      },
-      {
-        "brand": "Robinhood",
-        "title": "Campus Operations Manager",
-        "url": "https://boards.greenhouse.io/robinhood/jobs/8302496?t=gh_src=&gh_jid=8302496"
-      },
-      {
-        "brand": "Robinhood",
-        "title": "Customer Experience Associate",
-        "url": "https://boards.greenhouse.io/robinhood/jobs/8304315?t=gh_src=&gh_jid=8304315"
-      },
-      {
-        "brand": "Anthropic",
-        "title": "Corporate Development, Deal Lead",
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5459016008"
-      },
-      {
-        "brand": "Anthropic",
-        "title": "Finance & Strategy, Compute Network",
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5443875008"
-      },
-      {
-        "brand": "The Trade Desk",
-        "title": "Talent Acquisition Operations Manager",
-        "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5270327007"
       }
     ]
   }

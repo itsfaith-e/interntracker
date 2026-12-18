@@ -27024,7 +27024,7 @@
     "category": "Consumer Apps",
     "role_type": "Other",
     "first_seen": "2026-07-01T09:33:07.596783+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Robinhood::7914059": {
     "id": "Robinhood::7914059",
@@ -53545,7 +53545,7 @@
     "category": "Consumer Apps",
     "role_type": "Other",
     "first_seen": "2026-08-03T20:47:37.780586+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Lucid Motors::5172881007": {
     "id": "Lucid Motors::5172881007",
@@ -73719,7 +73719,7 @@
     "category": "Luxury Fashion",
     "role_type": "Other",
     "first_seen": "2026-10-01T19:42:30.063433+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Kering::keringrealestateinternstage": {
     "id": "Kering::keringrealestateinternstage",
@@ -77525,7 +77525,7 @@
     "category": "Productivity",
     "role_type": "Other",
     "first_seen": "2026-10-12T15:57:11.841931+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Disney::wdifacilityoperationsinternspring2027waltdisneyimagineeringl": {
     "id": "Disney::wdifacilityoperationsinternspring2027waltdisneyimagineeringl",
@@ -81727,7 +81727,7 @@
     "category": "Luxury Fashion",
     "role_type": "Other",
     "first_seen": "2026-10-23T17:45:05.585294+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Reformation::8299625": {
     "id": "Reformation::8299625",
@@ -84983,7 +84983,7 @@
     "category": "Automotive",
     "role_type": "Other",
     "first_seen": "2026-11-03T19:16:02.741488+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Lucid Motors::5279139007": {
     "id": "Lucid Motors::5279139007",
@@ -85555,7 +85555,7 @@
     "category": "Premium Fashion",
     "role_type": "Other",
     "first_seen": "2026-11-04T21:26:38.150045+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "ALO Yoga::6242754004": {
     "id": "ALO Yoga::6242754004",
@@ -85830,7 +85830,7 @@
     "category": "Cool Startups / AI",
     "role_type": "Other",
     "first_seen": "2026-11-04T21:30:32.703197+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Scale AI::4750929005": {
     "id": "Scale AI::4750929005",
@@ -89933,7 +89933,7 @@
     "category": "Cool Startups / AI",
     "role_type": "Other",
     "first_seen": "2026-11-17T18:29:19.057583+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "ALO Yoga::6264503004": {
     "id": "ALO Yoga::6264503004",
@@ -94443,7 +94443,7 @@
     "category": "Automotive",
     "role_type": "Other",
     "first_seen": "2026-12-04T08:56:55.115241+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Lucid Motors::5213756007": {
     "id": "Lucid Motors::5213756007",
@@ -95686,7 +95686,7 @@
     "category": "Luxury Fashion",
     "role_type": "Other",
     "first_seen": "2026-12-09T02:01:15.642351+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Reformation::8463995": {
     "id": "Reformation::8463995",
@@ -95906,7 +95906,7 @@
     "category": "Automotive",
     "role_type": "Other",
     "first_seen": "2026-12-09T02:04:34.084846+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Anthropic::5504935008": {
     "id": "Anthropic::5504935008",
@@ -99316,6 +99316,116 @@
     "category": "Cool Startups / AI",
     "role_type": "IT & Technical Operations",
     "first_seen": "2026-12-18T18:44:50.252567+00:00",
+    "status": "open"
+  },
+  "Twitch::8993679002": {
+    "id": "Twitch::8993679002",
+    "brand": "Twitch",
+    "title": "Software Engineer I, Product Engineering - Discovery & Recommendations",
+    "location": "San Francisco, CA",
+    "url": "https://job-boards.greenhouse.io/twitch/jobs/8993679002",
+    "category": "Entertainment",
+    "role_type": "Software Engineering",
+    "first_seen": "2026-12-18T22:42:55.105874+00:00",
+    "status": "open"
+  },
+  "Airbnb::8501993": {
+    "id": "Airbnb::8501993",
+    "brand": "Airbnb",
+    "title": "Market Manager",
+    "location": "Sao Paulo, Brazil",
+    "url": "https://careers.airbnb.com/positions/8501993?gh_jid=8501993",
+    "category": "Consumer Apps / Travel",
+    "role_type": "Other",
+    "first_seen": "2026-12-18T22:43:04.183449+00:00",
+    "status": "open"
+  },
+  "Airbnb::8502065": {
+    "id": "Airbnb::8502065",
+    "brand": "Airbnb",
+    "title": "Market Manager",
+    "location": "Mexico",
+    "url": "https://careers.airbnb.com/positions/8502065?gh_jid=8502065",
+    "category": "Consumer Apps / Travel",
+    "role_type": "Other",
+    "first_seen": "2026-12-18T22:43:04.183727+00:00",
+    "status": "open"
+  },
+  "Airbnb::8502033": {
+    "id": "Airbnb::8502033",
+    "brand": "Airbnb",
+    "title": "Market Manager, Hotels",
+    "location": "Mexico City, Mexico",
+    "url": "https://careers.airbnb.com/positions/8502033?gh_jid=8502033",
+    "category": "Consumer Apps / Travel",
+    "role_type": "Other",
+    "first_seen": "2026-12-18T22:43:04.184912+00:00",
+    "status": "open"
+  },
+  "Robinhood::8498950": {
+    "id": "Robinhood::8498950",
+    "brand": "Robinhood",
+    "title": "Support Engineer",
+    "location": "Denver, CO",
+    "url": "https://boards.greenhouse.io/robinhood/jobs/8498950?t=gh_src=&gh_jid=8498950",
+    "category": "Consumer Apps",
+    "role_type": "Other",
+    "first_seen": "2026-12-18T22:43:20.937851+00:00",
+    "status": "open"
+  },
+  "Lucid Motors::5331265007": {
+    "id": "Lucid Motors::5331265007",
+    "brand": "Lucid Motors",
+    "title": "Studio Associate",
+    "location": "Plano, TX",
+    "url": "https://lucidmotors.com/careers/search/5331265007?gh_jid=5331265007",
+    "category": "Automotive",
+    "role_type": "Other",
+    "first_seen": "2026-12-18T22:43:37.451915+00:00",
+    "status": "open"
+  },
+  "Anthropic::5514565008": {
+    "id": "Anthropic::5514565008",
+    "brand": "Anthropic",
+    "title": "Research Operations, Security Labs",
+    "location": "San Francisco, CA",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514565008",
+    "category": "Cool Startups / AI",
+    "role_type": "Other",
+    "first_seen": "2026-12-18T22:43:49.817809+00:00",
+    "status": "open"
+  },
+  "Anthropic::5514023008": {
+    "id": "Anthropic::5514023008",
+    "brand": "Anthropic",
+    "title": "Site Lead, Data Center Security Operations",
+    "location": "Lubbock, Texas",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514023008",
+    "category": "Cool Startups / AI",
+    "role_type": "Other",
+    "first_seen": "2026-12-18T22:43:49.828945+00:00",
+    "status": "open"
+  },
+  "Mercury::6301339004": {
+    "id": "Mercury::6301339004",
+    "brand": "Mercury",
+    "title": "Staff Product Manager - Benefits",
+    "location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",
+    "url": "https://job-boards.greenhouse.io/mercury/jobs/6301339004",
+    "category": "Cool Startups",
+    "role_type": "Product Management",
+    "first_seen": "2026-12-18T22:44:07.111539+00:00",
+    "status": "open"
+  },
+  "The Trade Desk::5330856007": {
+    "id": "The Trade Desk::5330856007",
+    "brand": "The Trade Desk",
+    "title": "Lead Associate Trading Director",
+    "location": "Los Angeles",
+    "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5330856007",
+    "category": "Ad Tech",
+    "role_type": "Other",
+    "first_seen": "2026-12-18T22:44:11.937737+00:00",
     "status": "open"
   }
 }
