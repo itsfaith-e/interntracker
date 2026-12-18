@@ -45911,7 +45911,7 @@
     "category": "Travel",
     "role_type": "Other",
     "first_seen": "2026-07-11T16:00:50.088389+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Stripe::8050878": {
     "id": "Stripe::8050878",
@@ -92771,7 +92771,7 @@
     "category": "Beauty",
     "role_type": "Marketing",
     "first_seen": "2026-11-26T11:20:48.384213+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Lucid Motors::5309919007": {
     "id": "Lucid Motors::5309919007",
@@ -97424,7 +97424,7 @@
     "category": "Cool Startups / AI",
     "role_type": "Other",
     "first_seen": "2026-12-12T05:22:40.704847+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Anthropic::5506867008": {
     "id": "Anthropic::5506867008",
@@ -98788,7 +98788,7 @@
     "category": "Luxury Fashion",
     "role_type": "Other",
     "first_seen": "2026-12-17T17:43:53.955520+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Coty::supplychainplanninginternnpd": {
     "id": "Coty::supplychainplanninginternnpd",
@@ -99085,6 +99085,39 @@
     "category": "Cool Startups / AI",
     "role_type": "Project Management",
     "first_seen": "2026-12-18T01:20:53.832893+00:00",
+    "status": "open"
+  },
+  "Airbnb::8498326": {
+    "id": "Airbnb::8498326",
+    "brand": "Airbnb",
+    "title": "Business Operations and Growth Lead",
+    "location": "Tokyo, Japan",
+    "url": "https://careers.airbnb.com/positions/8498326?gh_jid=8498326",
+    "category": "Consumer Apps / Travel",
+    "role_type": "Ecommerce",
+    "first_seen": "2026-12-18T07:02:57.270849+00:00",
+    "status": "open"
+  },
+  "Anthropic::5491596008": {
+    "id": "Anthropic::5491596008",
+    "brand": "Anthropic",
+    "title": "Incentive Operations Manager",
+    "location": "San Francisco, CA | New York City, NY",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5491596008",
+    "category": "Cool Startups / AI",
+    "role_type": "Other",
+    "first_seen": "2026-12-18T07:04:12.315889+00:00",
+    "status": "open"
+  },
+  "CASETiFY::6299798004": {
+    "id": "CASETiFY::6299798004",
+    "brand": "CASETiFY",
+    "title": "Retail Operations Associate - SEA",
+    "location": "Kwun Tong, Hong Kong",
+    "url": "https://job-boards.greenhouse.io/casetify/jobs/6299798004",
+    "category": "Fashion Tech",
+    "role_type": "Other",
+    "first_seen": "2026-12-18T07:04:37.764545+00:00",
     "status": "open"
   }
 }
