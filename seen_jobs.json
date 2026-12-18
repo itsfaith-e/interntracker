@@ -8379,7 +8379,7 @@
     "category": "Fashion Tech",
     "role_type": "Marketing",
     "first_seen": "2026-07-01T00:24:05.130496+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "CASETiFY::5978666004": {
     "id": "CASETiFY::5978666004",
@@ -15144,7 +15144,7 @@
     "category": "Productivity",
     "role_type": "Other",
     "first_seen": "2026-07-01T09:13:04.253367+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Proton::4908231101": {
     "id": "Proton::4908231101",
@@ -43073,7 +43073,7 @@
     "category": "Fashion Tech",
     "role_type": "Marketing",
     "first_seen": "2026-07-07T07:43:33.465522+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Stripe::8045554": {
     "id": "Stripe::8045554",
@@ -45911,7 +45911,7 @@
     "category": "Travel",
     "role_type": "Other",
     "first_seen": "2026-07-11T16:00:50.088389+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Stripe::8050878": {
     "id": "Stripe::8050878",
@@ -56691,7 +56691,7 @@
     "category": "Entertainment",
     "role_type": "Other",
     "first_seen": "2026-08-13T22:44:50.026988+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Letterboxd::associateinvestigatortrustandsafety": {
     "id": "Letterboxd::associateinvestigatortrustandsafety",
@@ -56713,7 +56713,7 @@
     "category": "Entertainment",
     "role_type": "Other",
     "first_seen": "2026-08-13T22:44:50.028187+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Airbnb::8128736": {
     "id": "Airbnb::8128736",
@@ -59661,7 +59661,7 @@
     "category": "Consumer Apps",
     "role_type": "Other",
     "first_seen": "2026-08-24T10:13:32.492415+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Disney::environmentalsustainabilitydataanalyticsinternspring2027walt": {
     "id": "Disney::environmentalsustainabilitydataanalyticsinternspring2027walt",
@@ -75600,7 +75600,7 @@
     "category": "Cool Startups / AI",
     "role_type": "AI / Machine Learning",
     "first_seen": "2026-10-06T21:10:59.421865+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Anthropic::5445316008": {
     "id": "Anthropic::5445316008",
@@ -84807,7 +84807,7 @@
     "category": "Consumer Apps",
     "role_type": "Other",
     "first_seen": "2026-11-03T19:15:25.536344+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Stripe::8261010": {
     "id": "Stripe::8261010",
@@ -86479,7 +86479,7 @@
     "category": "Ad Tech",
     "role_type": "Other",
     "first_seen": "2026-11-05T23:26:41.534446+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Reformation::8357202": {
     "id": "Reformation::8357202",
@@ -88151,7 +88151,7 @@
     "category": "Cool Startups / AI",
     "role_type": "IT & Technical Operations",
     "first_seen": "2026-11-11T15:06:15.020672+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Kering::saintlaurenthumanresourcesinternship2027": {
     "id": "Kering::saintlaurenthumanresourcesinternship2027",
@@ -92441,7 +92441,7 @@
     "category": "Entertainment",
     "role_type": "Other",
     "first_seen": "2026-11-25T09:01:13.971542+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Stripe::8411217": {
     "id": "Stripe::8411217",
@@ -99118,6 +99118,28 @@
     "category": "Fashion Tech",
     "role_type": "Other",
     "first_seen": "2026-12-18T07:04:37.764545+00:00",
+    "status": "open"
+  },
+  "Kering::balenciagartwdevelopmentinternmarch2027": {
+    "id": "Kering::balenciagartwdevelopmentinternmarch2027",
+    "brand": "Kering",
+    "title": "BALENCIAGA - RTW Development intern - March 2027",
+    "location": "See posting",
+    "url": "https://www.kering.com/en/talent/job-offers/en/talent/job-offers/europe/balenciaga-rtw-development-intern-march-2027/",
+    "category": "Luxury Fashion",
+    "role_type": "Other",
+    "first_seen": "2026-12-18T13:44:40.035279+00:00",
+    "status": "open"
+  },
+  "Kering::keringeyewearsalessupportintern": {
+    "id": "Kering::keringeyewearsalessupportintern",
+    "brand": "Kering",
+    "title": "KERING EYEWEAR Sales Support Intern",
+    "location": "See posting",
+    "url": "https://www.kering.com/en/talent/job-offers/en/talent/job-offers/europe/kering-eyewear-sales-support-intern/",
+    "category": "Luxury Fashion",
+    "role_type": "Other",
+    "first_seen": "2026-12-18T13:44:40.035412+00:00",
     "status": "open"
   }
 }
