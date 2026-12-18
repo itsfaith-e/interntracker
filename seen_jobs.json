@@ -35560,7 +35560,7 @@
     "category": "Cool Startups",
     "role_type": "Software Engineering",
     "first_seen": "2026-07-01T09:47:35.831611+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Vercel::5656954004": {
     "id": "Vercel::5656954004",
@@ -45911,7 +45911,7 @@
     "category": "Travel",
     "role_type": "Other",
     "first_seen": "2026-07-11T16:00:50.088389+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Stripe::8050878": {
     "id": "Stripe::8050878",
@@ -56691,7 +56691,7 @@
     "category": "Entertainment",
     "role_type": "Other",
     "first_seen": "2026-08-13T22:44:50.026988+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Letterboxd::associateinvestigatortrustandsafety": {
     "id": "Letterboxd::associateinvestigatortrustandsafety",
@@ -56713,7 +56713,7 @@
     "category": "Entertainment",
     "role_type": "Other",
     "first_seen": "2026-08-13T22:44:50.028187+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Airbnb::8128736": {
     "id": "Airbnb::8128736",
@@ -64061,7 +64061,7 @@
     "category": "Cool Startups / AI",
     "role_type": "Software Engineering",
     "first_seen": "2026-09-04T18:56:04.281178+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Scale AI::4730836005": {
     "id": "Scale AI::4730836005",
@@ -70804,7 +70804,7 @@
     "category": "Consumer Apps",
     "role_type": "Design",
     "first_seen": "2026-09-23T07:31:36.258762+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Stripe::8223723": {
     "id": "Stripe::8223723",
@@ -71255,7 +71255,7 @@
     "category": "Cool Startups / AI",
     "role_type": "Software Engineering",
     "first_seen": "2026-09-23T21:17:54.167054+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Gymshark::4983795101": {
     "id": "Gymshark::4983795101",
@@ -75842,7 +75842,7 @@
     "category": "Consumer Apps / Travel",
     "role_type": "Other",
     "first_seen": "2026-10-07T06:57:31.877170+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Airbnb::8260061": {
     "id": "Airbnb::8260061",
@@ -87909,7 +87909,7 @@
     "category": "Productivity",
     "role_type": "Software Engineering",
     "first_seen": "2026-11-11T00:29:02.244824+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Airtable::8936208002": {
     "id": "Airtable::8936208002",
@@ -92441,7 +92441,7 @@
     "category": "Entertainment",
     "role_type": "Other",
     "first_seen": "2026-11-25T09:01:13.971542+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Stripe::8411217": {
     "id": "Stripe::8411217",
@@ -92771,7 +92771,7 @@
     "category": "Beauty",
     "role_type": "Marketing",
     "first_seen": "2026-11-26T11:20:48.384213+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Lucid Motors::5309919007": {
     "id": "Lucid Motors::5309919007",
@@ -93024,7 +93024,7 @@
     "category": "Beauty",
     "role_type": "Ecommerce",
     "first_seen": "2026-11-27T21:54:39.531933+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Stripe::8421413": {
     "id": "Stripe::8421413",
@@ -99030,6 +99030,61 @@
     "category": "Fashion Tech",
     "role_type": "Other",
     "first_seen": "2026-12-17T21:57:47.370013+00:00",
+    "status": "open"
+  },
+  "Notion::softwareengineeringinternfullstacksummer2027sanfranciscocali": {
+    "id": "Notion::softwareengineeringinternfullstacksummer2027sanfranciscocali",
+    "brand": "Notion",
+    "title": "Software Engineering Intern, Full Stack (Summer 2027)San Francisco, California",
+    "location": "San Francisco",
+    "url": "https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413",
+    "category": "Productivity",
+    "role_type": "Software Engineering",
+    "first_seen": "2026-12-18T01:18:44.936602+00:00",
+    "status": "open"
+  },
+  "Roblox::2027analyticsdataproductinternsanmateocaunitedstatesearlycar": {
+    "id": "Roblox::2027analyticsdataproductinternsanmateocaunitedstatesearlycar",
+    "brand": "Roblox",
+    "title": "[2027] Analytics Data Product InternSan Mateo, CA, United StatesEarly Career",
+    "location": "See posting",
+    "url": "https://careers.roblox.com/jobs?search=intern/jobs/8347779",
+    "category": "Gaming",
+    "role_type": "Data Analytics",
+    "first_seen": "2026-12-18T01:19:21.876118+00:00",
+    "status": "open"
+  },
+  "Lucid Motors::5330247007": {
+    "id": "Lucid Motors::5330247007",
+    "brand": "Lucid Motors",
+    "title": "Sales Controls and Compliance Analyst",
+    "location": "Phoenix, AZ",
+    "url": "https://lucidmotors.com/careers/search/5330247007?gh_jid=5330247007",
+    "category": "Automotive",
+    "role_type": "Other",
+    "first_seen": "2026-12-18T01:20:42.249928+00:00",
+    "status": "open"
+  },
+  "Anthropic::5513121008": {
+    "id": "Anthropic::5513121008",
+    "brand": "Anthropic",
+    "title": "OT Security Engineer, Physical Security and Building Systems",
+    "location": "Remote-Friendly (Travel Required), United States",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513121008",
+    "category": "Cool Startups / AI",
+    "role_type": "Other",
+    "first_seen": "2026-12-18T01:20:53.818801+00:00",
+    "status": "open"
+  },
+  "Anthropic::5513317008": {
+    "id": "Anthropic::5513317008",
+    "brand": "Anthropic",
+    "title": "Program Manager, Security GRC",
+    "location": "San Francisco, CA | New York City, NY",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513317008",
+    "category": "Cool Startups / AI",
+    "role_type": "Project Management",
+    "first_seen": "2026-12-18T01:20:53.832893+00:00",
     "status": "open"
   }
 }

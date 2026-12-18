@@ -1,5 +1,43 @@
 [
   {
+    "timestamp": "2026-12-18T01:15:45.992167+00:00",
+    "brands_checked": 246,
+    "new_jobs_found": 5,
+    "errors": [
+      {
+        "brand": "Later",
+        "error": "'NoneType' object has no attribute 'lower'"
+      }
+    ],
+    "new_jobs": [
+      {
+        "brand": "Notion",
+        "title": "Software Engineering Intern, Full Stack (Summer 2027)San Francisco, California",
+        "url": "https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413"
+      },
+      {
+        "brand": "Roblox",
+        "title": "[2027] Analytics Data Product InternSan Mateo, CA, United StatesEarly Career",
+        "url": "https://careers.roblox.com/jobs?search=intern/jobs/8347779"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Sales Controls and Compliance Analyst",
+        "url": "https://lucidmotors.com/careers/search/5330247007?gh_jid=5330247007"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "OT Security Engineer, Physical Security and Building Systems",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513121008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Program Manager, Security GRC",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513317008"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-17T21:51:22.620180+00:00",
     "brands_checked": 246,
     "new_jobs_found": 14,
@@ -10128,19 +10166,6 @@
         "brand": "Scale AI",
         "title": "Infrastructure Software Engineer, Apps Platform",
         "url": "https://job-boards.greenhouse.io/scaleai/jobs/4745021005"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-20T05:43:14.180483+00:00",
-    "brands_checked": 247,
-    "new_jobs_found": 1,
-    "errors": [],
-    "new_jobs": [
-      {
-        "brand": "Scale AI",
-        "title": "Strategic Contracts Lead, Public Sector",
-        "url": "https://job-boards.greenhouse.io/scaleai/jobs/4745295005"
       }
     ]
   }
