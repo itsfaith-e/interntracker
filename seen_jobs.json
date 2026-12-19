@@ -23207,7 +23207,7 @@
     "category": "Consumer Apps",
     "role_type": "AI / Machine Learning",
     "first_seen": "2026-07-01T09:24:18.064323+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Stripe::7230452": {
     "id": "Stripe::7230452",
@@ -45911,7 +45911,7 @@
     "category": "Travel",
     "role_type": "Other",
     "first_seen": "2026-07-11T16:00:50.088389+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Stripe::8050878": {
     "id": "Stripe::8050878",
@@ -48738,7 +48738,7 @@
     "category": "Beauty",
     "role_type": "Other",
     "first_seen": "2026-07-21T04:23:03.662395+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Hasbro::4322307009": {
     "id": "Hasbro::4322307009",
@@ -55635,7 +55635,7 @@
     "category": "Productivity",
     "role_type": "Other",
     "first_seen": "2026-08-11T15:00:25.813822+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Robinhood::8119781": {
     "id": "Robinhood::8119781",
@@ -60618,7 +60618,7 @@
     "category": "Luxury Fashion",
     "role_type": "Other",
     "first_seen": "2026-08-25T20:58:12.627883+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Anthropic::5400362008": {
     "id": "Anthropic::5400362008",
@@ -76777,7 +76777,7 @@
     "category": "Creative Tech",
     "role_type": "Other",
     "first_seen": "2026-10-09T00:12:11.033079+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Disney::associatemarketingdatascientistthewaltdisneycompanycorporate": {
     "id": "Disney::associatemarketingdatascientistthewaltdisneycompanycorporate",
@@ -77547,7 +77547,7 @@
     "category": "Consumer Apps / Travel",
     "role_type": "Other",
     "first_seen": "2026-10-12T15:58:20.815632+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Lucid Motors::5250504007": {
     "id": "Lucid Motors::5250504007",
@@ -91231,7 +91231,7 @@
     "category": "Luxury Fashion",
     "role_type": "Other",
     "first_seen": "2026-11-20T21:27:02.235688+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Coty::accountingandtaxintern": {
     "id": "Coty::accountingandtaxintern",
@@ -93024,7 +93024,7 @@
     "category": "Beauty",
     "role_type": "Ecommerce",
     "first_seen": "2026-11-27T21:54:39.531933+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Stripe::8421413": {
     "id": "Stripe::8421413",
@@ -99426,6 +99426,28 @@
     "category": "Ad Tech",
     "role_type": "Other",
     "first_seen": "2026-12-18T22:44:11.937737+00:00",
+    "status": "open"
+  },
+  "Anthropic::5514362008": {
+    "id": "Anthropic::5514362008",
+    "brand": "Anthropic",
+    "title": "Order Management Lead",
+    "location": "San Francisco, CA; Seattle, WA",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514362008",
+    "category": "Cool Startups / AI",
+    "role_type": "Other",
+    "first_seen": "2026-12-19T01:59:58.859868+00:00",
+    "status": "open"
+  },
+  "Anthropic::5515668008": {
+    "id": "Anthropic::5515668008",
+    "brand": "Anthropic",
+    "title": "Staff+ Hypervisor Engineer, Security Labs",
+    "location": "San Francisco, CA",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515668008",
+    "category": "Cool Startups / AI",
+    "role_type": "Other",
+    "first_seen": "2026-12-19T01:59:58.882234+00:00",
     "status": "open"
   }
 }
