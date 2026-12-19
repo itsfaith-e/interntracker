@@ -1,5 +1,23 @@
 [
   {
+    "timestamp": "2026-12-19T07:32:34.382618+00:00",
+    "brands_checked": 246,
+    "new_jobs_found": 1,
+    "errors": [
+      {
+        "brand": "Later",
+        "error": "'NoneType' object has no attribute 'lower'"
+      }
+    ],
+    "new_jobs": [
+      {
+        "brand": "Anthropic",
+        "title": "Research Operations, Security Labs",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514560008"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-19T01:55:22.268688+00:00",
     "brands_checked": 246,
     "new_jobs_found": 2,
@@ -10123,24 +10141,6 @@
         "brand": "Anthropic",
         "title": "Product Support Specialist ",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5409551008"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-21T06:26:42.617978+00:00",
-    "brands_checked": 247,
-    "new_jobs_found": 2,
-    "errors": [],
-    "new_jobs": [
-      {
-        "brand": "Hasbro",
-        "title": "QA Engineer",
-        "url": "https://job-boards.greenhouse.io/hasbro/jobs/4453081009"
-      },
-      {
-        "brand": "Stripe",
-        "title": "Recruiting Coordinator (Fixed Term Contract)",
-        "url": "https://stripe.com/jobs/search?gh_jid=8301264"
       }
     ]
   }
