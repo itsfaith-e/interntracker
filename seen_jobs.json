@@ -23372,7 +23372,7 @@
     "category": "Consumer Apps",
     "role_type": "Software Engineering",
     "first_seen": "2026-07-01T09:24:18.065139+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Stripe::7325118": {
     "id": "Stripe::7325118",
@@ -83344,7 +83344,7 @@
     "category": "Beauty",
     "role_type": "Marketing",
     "first_seen": "2026-10-29T15:27:27.818971+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Disney::environmentalassociateprojectmgrwaltdisneyworldresortlakebue": {
     "id": "Disney::environmentalassociateprojectmgrwaltdisneyworldresortlakebue",
@@ -96170,7 +96170,7 @@
     "category": "Beauty",
     "role_type": "Other",
     "first_seen": "2026-12-09T15:18:09.547436+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Figma::6280488004": {
     "id": "Figma::6280488004",
