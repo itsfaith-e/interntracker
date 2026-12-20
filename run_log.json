@@ -1,5 +1,17 @@
 [
   {
+    "timestamp": "2026-12-20T11:49:10.483107+00:00",
+    "brands_checked": 246,
+    "new_jobs_found": 0,
+    "errors": [
+      {
+        "brand": "Later",
+        "error": "'NoneType' object has no attribute 'lower'"
+      }
+    ],
+    "new_jobs": []
+  },
+  {
     "timestamp": "2026-12-20T05:56:05.321123+00:00",
     "brands_checked": 246,
     "new_jobs_found": 0,
@@ -9938,24 +9950,6 @@
         "brand": "Klaviyo",
         "title": "Order to Cash Track Lead, Finance Engineering",
         "url": "https://www.klaviyo.com/careers/jobs/8041534003?gh_jid=8041534003"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-22T10:27:07.046389+00:00",
-    "brands_checked": 247,
-    "new_jobs_found": 2,
-    "errors": [],
-    "new_jobs": [
-      {
-        "brand": "Kering",
-        "title": "BOTTEGA VENETA Architecture Intern",
-        "url": "https://www.kering.com/en/talent/job-offers/en/talent/job-offers/asia/bottega-veneta-architecture-intern/"
-      },
-      {
-        "brand": "Stripe",
-        "title": "Engineering Manager, Payments",
-        "url": "https://stripe.com/jobs/search?gh_jid=8256027"
       }
     ]
   }
