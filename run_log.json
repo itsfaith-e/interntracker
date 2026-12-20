@@ -1,5 +1,17 @@
 [
   {
+    "timestamp": "2026-12-20T05:56:05.321123+00:00",
+    "brands_checked": 246,
+    "new_jobs_found": 0,
+    "errors": [
+      {
+        "brand": "Later",
+        "error": "'NoneType' object has no attribute 'lower'"
+      }
+    ],
+    "new_jobs": []
+  },
+  {
     "timestamp": "2026-12-20T00:32:18.172021+00:00",
     "brands_checked": 246,
     "new_jobs_found": 0,
@@ -9944,24 +9956,6 @@
         "brand": "Stripe",
         "title": "Engineering Manager, Payments",
         "url": "https://stripe.com/jobs/search?gh_jid=8256027"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-22T05:12:32.782345+00:00",
-    "brands_checked": 247,
-    "new_jobs_found": 2,
-    "errors": [],
-    "new_jobs": [
-      {
-        "brand": "Anthropic",
-        "title": "Engineering Manager, Finance Engineering",
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5457708008"
-      },
-      {
-        "brand": "Anthropic",
-        "title": "Staff Software Engineer, Finance Engineering",
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5457716008"
       }
     ]
   }
