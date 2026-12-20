@@ -1,5 +1,17 @@
 [
   {
+    "timestamp": "2026-12-20T20:30:03.146015+00:00",
+    "brands_checked": 246,
+    "new_jobs_found": 0,
+    "errors": [
+      {
+        "brand": "Later",
+        "error": "'NoneType' object has no attribute 'lower'"
+      }
+    ],
+    "new_jobs": []
+  },
+  {
     "timestamp": "2026-12-20T16:57:05.660519+00:00",
     "brands_checked": 246,
     "new_jobs_found": 0,
@@ -9811,74 +9823,6 @@
         "brand": "Anthropic",
         "title": "Technical Editor ",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5443997008"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-22T19:47:13.805590+00:00",
-    "brands_checked": 247,
-    "new_jobs_found": 12,
-    "errors": [],
-    "new_jobs": [
-      {
-        "brand": "Coty",
-        "title": "PR and Communications Intern",
-        "url": "https://careers.coty.com/go/Internships-&-Apprenticeships/8766001/job/London-PR-and-Communications-Intern-LND-SW19-4DR/1450482233/"
-      },
-      {
-        "brand": "Twitch",
-        "title": "Undergrad Software Engineering Intern (Grad Year: Spring 2028)",
-        "url": "https://job-boards.greenhouse.io/twitch/jobs/8886748002"
-      },
-      {
-        "brand": "Twitch",
-        "title": "Undergrad Software Engineering Intern (Grad Year: Winter 2027)",
-        "url": "https://job-boards.greenhouse.io/twitch/jobs/8886605002"
-      },
-      {
-        "brand": "Stripe",
-        "title": "Account Executive, Platforms (Grower) - German Speaking",
-        "url": "https://stripe.com/jobs/search?gh_jid=8284968"
-      },
-      {
-        "brand": "Stripe",
-        "title": "Software Engineer",
-        "url": "https://stripe.com/jobs/search?gh_jid=8314283"
-      },
-      {
-        "brand": "Stripe",
-        "title": "Software Engineer, Resource Automation",
-        "url": "https://stripe.com/jobs/search?gh_jid=8314235"
-      },
-      {
-        "brand": "Robinhood",
-        "title": "Staff Product Manager, Canada Expansion",
-        "url": "https://boards.greenhouse.io/robinhood/jobs/8262947?t=gh_src=&gh_jid=8262947"
-      },
-      {
-        "brand": "Lucid Motors",
-        "title": "Homologation Engineer II - General Safety",
-        "url": "https://lucidmotors.com/careers/search/5254774007?gh_jid=5254774007"
-      },
-      {
-        "brand": "Anthropic",
-        "title": "Regional Research Economist, Economic Research",
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5460521008"
-      },
-      {
-        "brand": "Anthropic",
-        "title": "Regional Research Economist, Economic Research",
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5460519008"
-      },
-      {
-        "brand": "Anthropic",
-        "title": "Regional Research Economist, Economic Research",
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5460515008"
-      },
-      {
-        "brand": "Vercel",
-        "title": "Community Manager, Experiential Marketing",
-        "url": "https://job-boards.greenhouse.io/vercel/jobs/6231540004"
       }
     ]
   }
