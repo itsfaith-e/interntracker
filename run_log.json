@@ -1,5 +1,93 @@
 [
   {
+    "timestamp": "2026-12-21T21:13:55.919674+00:00",
+    "brands_checked": 246,
+    "new_jobs_found": 15,
+    "errors": [
+      {
+        "brand": "Later",
+        "error": "'NoneType' object has no attribute 'lower'"
+      }
+    ],
+    "new_jobs": [
+      {
+        "brand": "Shark Beauty",
+        "title": "Summer 2027: Product Development Intern, Ninja (May to August)Needham, MA12/21/2026",
+        "url": "https://careers.sharkninja.com/search-jobs/intern/47204/1/job/needham/summer-2027-product-development-intern-ninja-may-to-august/47204/104886539104"
+      },
+      {
+        "brand": "Shark Beauty",
+        "title": "Spring 2027: Social Shark Social Media & Content Co-op, Canada (January to June)Mississauga, Ontario12/17/2026",
+        "url": "https://careers.sharkninja.com/search-jobs/intern/47204/1/job/mississauga/spring-2027-social-shark-social-media-and-content-co-op-canada-january-to-june/47204/104730642752"
+      },
+      {
+        "brand": "Airbnb",
+        "title": "Data Science Intern, Guest & Host (PhD)",
+        "url": "https://careers.airbnb.com/positions/8506861?gh_jid=8506861"
+      },
+      {
+        "brand": "Airbnb",
+        "title": "Staff Software Engineer, Services and Experiences",
+        "url": "https://careers.airbnb.com/positions/8506464?gh_jid=8506464"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Backend Engineer, Datalake",
+        "url": "https://stripe.com/jobs/search?gh_jid=8318745"
+      },
+      {
+        "brand": "Stripe",
+        "title": "HR Operations Specialist (Centralized Operations)",
+        "url": "https://stripe.com/jobs/search?gh_jid=8474043"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Operations Program Manager (Collections) ",
+        "url": "https://stripe.com/jobs/search?gh_jid=8499999"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Solutions Architect, Platforms (Spanish Fluency)",
+        "url": "https://stripe.com/jobs/search?gh_jid=8488438"
+      },
+      {
+        "brand": "Robinhood",
+        "title": "Analytics Engineer, Finance & Strategy",
+        "url": "https://boards.greenhouse.io/robinhood/jobs/8464636?t=gh_src=&gh_jid=8464636"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Service Assistant, Toronto",
+        "url": "https://lucidmotors.com/careers/search/5331204007?gh_jid=5331204007"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Service Concierge, San Jose",
+        "url": "https://lucidmotors.com/careers/search/5333355007?gh_jid=5333355007"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Sr. Service Technician, Toronto",
+        "url": "https://lucidmotors.com/careers/search/5331206007?gh_jid=5331206007"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Applied AI Architect, Healthcare & Life Sciences",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5345085008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Applied AI Architect, Public Sector (National Laboratories)",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515594008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Sanctions Operations Analyst",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515221008"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-21T12:13:25.491755+00:00",
     "brands_checked": 246,
     "new_jobs_found": 6,
@@ -9794,19 +9882,6 @@
         "brand": "Mercury",
         "title": "Workplace Experience Specialist - NYC",
         "url": "https://job-boards.greenhouse.io/mercury/jobs/6232781004"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-23T12:44:58.360026+00:00",
-    "brands_checked": 247,
-    "new_jobs_found": 1,
-    "errors": [],
-    "new_jobs": [
-      {
-        "brand": "Anthropic",
-        "title": "International Finance Program Management",
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5460837008"
       }
     ]
   }
