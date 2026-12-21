@@ -8841,7 +8841,7 @@
     "category": "Luxury Fashion",
     "role_type": "Other",
     "first_seen": "2026-07-01T08:58:55.222448+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Kering::balenciagasalesassociatecabazonca": {
     "id": "Kering::balenciagasalesassociatecabazonca",
@@ -45911,7 +45911,7 @@
     "category": "Travel",
     "role_type": "Other",
     "first_seen": "2026-07-11T16:00:50.088389+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Stripe::8050878": {
     "id": "Stripe::8050878",
@@ -64556,7 +64556,7 @@
     "category": "Beauty",
     "role_type": "Other",
     "first_seen": "2026-09-08T16:11:43.724187+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Lucid Software::5159168004": {
     "id": "Lucid Software::5159168004",
@@ -66921,7 +66921,7 @@
     "category": "Consumer Apps",
     "role_type": "Software Engineering",
     "first_seen": "2026-09-14T16:16:35.716722+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Robinhood::8123225": {
     "id": "Robinhood::8123225",
@@ -73950,7 +73950,7 @@
     "category": "Consumer Apps",
     "role_type": "Data Analytics",
     "first_seen": "2026-10-01T19:47:22.693783+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Stripe::8194291": {
     "id": "Stripe::8194291",
@@ -73961,7 +73961,7 @@
     "category": "Consumer Apps",
     "role_type": "Data Analytics",
     "first_seen": "2026-10-01T19:47:22.693901+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Stripe::8194283": {
     "id": "Stripe::8194283",
@@ -73972,7 +73972,7 @@
     "category": "Consumer Apps",
     "role_type": "Other",
     "first_seen": "2026-10-01T19:47:22.716685+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Stripe::8194285": {
     "id": "Stripe::8194285",
@@ -73983,7 +73983,7 @@
     "category": "Consumer Apps",
     "role_type": "Other",
     "first_seen": "2026-10-01T19:47:22.716841+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Stripe::8245638": {
     "id": "Stripe::8245638",
@@ -82849,7 +82849,7 @@
     "category": "Consumer Apps",
     "role_type": "Software Engineering",
     "first_seen": "2026-10-28T11:05:33.476278+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Lucid Motors::5277952007": {
     "id": "Lucid Motors::5277952007",
@@ -85764,7 +85764,7 @@
     "category": "Cool Startups / AI",
     "role_type": "Data Analytics",
     "first_seen": "2026-11-04T21:30:32.601182+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Anthropic::5471118008": {
     "id": "Anthropic::5471118008",
@@ -88008,7 +88008,7 @@
     "category": "Cool Startups / AI",
     "role_type": "Product Management",
     "first_seen": "2026-11-11T00:30:57.739847+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Riot Games::communitymanagerinternsummer2027internshipsinternshipslosang": {
     "id": "Riot Games::communitymanagerinternsummer2027internshipsinternshipslosang",
@@ -93222,7 +93222,7 @@
     "category": "Consumer Apps",
     "role_type": "Other",
     "first_seen": "2026-11-30T23:36:03.496059+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Robinhood::8417407": {
     "id": "Robinhood::8417407",
@@ -99481,6 +99481,72 @@
     "category": "Consumer Apps",
     "role_type": "Other",
     "first_seen": "2026-12-21T04:31:01.839913+00:00",
+    "status": "open"
+  },
+  "Kering::balenciagaclientengagementintern": {
+    "id": "Kering::balenciagaclientengagementintern",
+    "brand": "Kering",
+    "title": "BALENCIAGA Client Engagement Intern",
+    "location": "See posting",
+    "url": "https://www.kering.com/en/talent/job-offers/en/talent/job-offers/asia/balenciaga-client-engagement-intern/",
+    "category": "Luxury Fashion",
+    "role_type": "Other",
+    "first_seen": "2026-12-21T12:13:27.558044+00:00",
+    "status": "open"
+  },
+  "Gymshark::5085631101": {
+    "id": "Gymshark::5085631101",
+    "brand": "Gymshark",
+    "title": "Head of Materials Development",
+    "location": "Solihull, England, United Kingdom; Solihull, England, United Kingdom",
+    "url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5085631101",
+    "category": "Premium Fashion",
+    "role_type": "Other",
+    "first_seen": "2026-12-21T12:15:03.644677+00:00",
+    "status": "open"
+  },
+  "Coty::transportmaterialmasterdataintern": {
+    "id": "Coty::transportmaterialmasterdataintern",
+    "brand": "Coty",
+    "title": "Transport & Material Masterdata Intern",
+    "location": "See posting",
+    "url": "https://careers.coty.com/go/Internships-&-Apprenticeships/8766001/job/Barcelona-Transport-&-Material-Masterdata-Intern-B-08018/1468107733/",
+    "category": "Beauty",
+    "role_type": "Other",
+    "first_seen": "2026-12-21T12:16:10.217817+00:00",
+    "status": "open"
+  },
+  "Airbnb::8504743": {
+    "id": "Airbnb::8504743",
+    "brand": "Airbnb",
+    "title": "Hotels Country Lead",
+    "location": "London, United Kingdom",
+    "url": "https://careers.airbnb.com/positions/8504743?gh_jid=8504743",
+    "category": "Consumer Apps / Travel",
+    "role_type": "Other",
+    "first_seen": "2026-12-21T12:17:32.799885+00:00",
+    "status": "open"
+  },
+  "Anthropic::5511175008": {
+    "id": "Anthropic::5511175008",
+    "brand": "Anthropic",
+    "title": "International Revenue Accounting",
+    "location": "Dublin, IE",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5511175008",
+    "category": "Cool Startups / AI",
+    "role_type": "Other",
+    "first_seen": "2026-12-21T12:18:02.463198+00:00",
+    "status": "open"
+  },
+  "Mercury::6292903004": {
+    "id": "Mercury::6292903004",
+    "brand": "Mercury",
+    "title": "Marketing Compliance Specialist",
+    "location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",
+    "url": "https://job-boards.greenhouse.io/mercury/jobs/6292903004",
+    "category": "Cool Startups",
+    "role_type": "Marketing",
+    "first_seen": "2026-12-21T12:18:15.366439+00:00",
     "status": "open"
   }
 }

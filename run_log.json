@@ -1,5 +1,48 @@
 [
   {
+    "timestamp": "2026-12-21T12:13:25.491755+00:00",
+    "brands_checked": 246,
+    "new_jobs_found": 6,
+    "errors": [
+      {
+        "brand": "Later",
+        "error": "'NoneType' object has no attribute 'lower'"
+      }
+    ],
+    "new_jobs": [
+      {
+        "brand": "Kering",
+        "title": "BALENCIAGA Client Engagement Intern",
+        "url": "https://www.kering.com/en/talent/job-offers/en/talent/job-offers/asia/balenciaga-client-engagement-intern/"
+      },
+      {
+        "brand": "Gymshark",
+        "title": "Head of Materials Development",
+        "url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5085631101"
+      },
+      {
+        "brand": "Coty",
+        "title": "Transport & Material Masterdata Intern",
+        "url": "https://careers.coty.com/go/Internships-&-Apprenticeships/8766001/job/Barcelona-Transport-&-Material-Masterdata-Intern-B-08018/1468107733/"
+      },
+      {
+        "brand": "Airbnb",
+        "title": "Hotels Country Lead",
+        "url": "https://careers.airbnb.com/positions/8504743?gh_jid=8504743"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "International Revenue Accounting",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5511175008"
+      },
+      {
+        "brand": "Mercury",
+        "title": "Marketing Compliance Specialist",
+        "url": "https://job-boards.greenhouse.io/mercury/jobs/6292903004"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-21T04:26:52.135576+00:00",
     "brands_checked": 246,
     "new_jobs_found": 2,
@@ -9764,39 +9807,6 @@
         "brand": "Anthropic",
         "title": "International Finance Program Management",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5460837008"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-23T07:04:53.962204+00:00",
-    "brands_checked": 247,
-    "new_jobs_found": 5,
-    "errors": [],
-    "new_jobs": [
-      {
-        "brand": "Figma",
-        "title": "Enterprise Support Specialist (Bengaluru, India)",
-        "url": "https://boards.greenhouse.io/figma/jobs/6229275004?gh_jid=6229275004"
-      },
-      {
-        "brand": "Figma",
-        "title": "Technical Support Engineer (Bengaluru, India)",
-        "url": "https://boards.greenhouse.io/figma/jobs/6230562004?gh_jid=6230562004"
-      },
-      {
-        "brand": "Stripe",
-        "title": "Software Engineer, New Grad",
-        "url": "https://stripe.com/jobs/search?gh_jid=8202299"
-      },
-      {
-        "brand": "Anthropic",
-        "title": "Applied AI Architect, Public Sector (Federal Civilan)",
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5455627008"
-      },
-      {
-        "brand": "Anthropic",
-        "title": "Applied AI Architect, Public Sector (GovTech)",
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5460211008"
       }
     ]
   }
