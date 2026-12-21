@@ -1,5 +1,28 @@
 [
   {
+    "timestamp": "2026-12-21T04:26:52.135576+00:00",
+    "brands_checked": 246,
+    "new_jobs_found": 2,
+    "errors": [
+      {
+        "brand": "Later",
+        "error": "'NoneType' object has no attribute 'lower'"
+      }
+    ],
+    "new_jobs": [
+      {
+        "brand": "Reformation",
+        "title": "Operations Associate, Part-Time - Broadway Plaza",
+        "url": "https://job-boards.greenhouse.io/reformation/jobs/8505660"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Account Executive, Strategic Accounts, Platforms",
+        "url": "https://stripe.com/jobs/search?gh_jid=8429423"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-20T23:47:44.715424+00:00",
     "brands_checked": 246,
     "new_jobs_found": 0,
@@ -9774,29 +9797,6 @@
         "brand": "Anthropic",
         "title": "Applied AI Architect, Public Sector (GovTech)",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5460211008"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-23T01:45:03.146298+00:00",
-    "brands_checked": 247,
-    "new_jobs_found": 3,
-    "errors": [],
-    "new_jobs": [
-      {
-        "brand": "Disney",
-        "title": "Production AssociateABC NewsNew York,  New YorkOct. 20, 2026",
-        "url": "https://www.disneycareers.com/en/search-jobs/?orgIds=391&alcpm=6252001&ascf=%5b%7b%22Key%22%3a%22custom_fields.ProgramType%22%2c%22Value%22%3a%22Internship%22%7d%5d/en/job/new-york/production-associate/391/102214930096"
-      },
-      {
-        "brand": "Stripe",
-        "title": "Sales Development Representative, India",
-        "url": "https://stripe.com/jobs/search?gh_jid=8303082"
-      },
-      {
-        "brand": "Anthropic",
-        "title": "Manager, Compute Accounting",
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5441893008"
       }
     ]
   }

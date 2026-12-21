@@ -8841,7 +8841,7 @@
     "category": "Luxury Fashion",
     "role_type": "Other",
     "first_seen": "2026-07-01T08:58:55.222448+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Kering::balenciagasalesassociatecabazonca": {
     "id": "Kering::balenciagasalesassociatecabazonca",
@@ -65821,7 +65821,7 @@
     "category": "Consumer Apps",
     "role_type": "Project Management",
     "first_seen": "2026-09-10T19:08:34.772474+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Scale AI::4631848005": {
     "id": "Scale AI::4631848005",
@@ -99459,6 +99459,28 @@
     "category": "Cool Startups / AI",
     "role_type": "Other",
     "first_seen": "2026-12-19T07:37:03.159495+00:00",
+    "status": "open"
+  },
+  "Reformation::8505660": {
+    "id": "Reformation::8505660",
+    "brand": "Reformation",
+    "title": "Operations Associate, Part-Time - Broadway Plaza",
+    "location": "Walnut Creek, CA",
+    "url": "https://job-boards.greenhouse.io/reformation/jobs/8505660",
+    "category": "Premium Fashion",
+    "role_type": "Other",
+    "first_seen": "2026-12-21T04:28:10.903455+00:00",
+    "status": "open"
+  },
+  "Stripe::8429423": {
+    "id": "Stripe::8429423",
+    "brand": "Stripe",
+    "title": "Account Executive, Strategic Accounts, Platforms",
+    "location": "Sydney Or Melbourne",
+    "url": "https://stripe.com/jobs/search?gh_jid=8429423",
+    "category": "Consumer Apps",
+    "role_type": "Other",
+    "first_seen": "2026-12-21T04:31:01.839913+00:00",
     "status": "open"
   }
 }
