@@ -1,5 +1,53 @@
 [
   {
+    "timestamp": "2026-12-22T22:18:16.785098+00:00",
+    "brands_checked": 246,
+    "new_jobs_found": 7,
+    "errors": [
+      {
+        "brand": "Later",
+        "error": "'NoneType' object has no attribute 'lower'"
+      }
+    ],
+    "new_jobs": [
+      {
+        "brand": "Reformation",
+        "title": "Operations Associate, Temporary Part-Time - Hamptons",
+        "url": "https://job-boards.greenhouse.io/reformation/jobs/8509530"
+      },
+      {
+        "brand": "ALO Yoga",
+        "title": "International Planner ",
+        "url": "https://boards.greenhouse.io/aloyoga/jobs/6222712004?gh_jid=6222712004"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Contracts Manager, Commercial Legal ",
+        "url": "https://stripe.com/jobs/search?gh_jid=8498676"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Applied AI Architect, Financial Institutions (FSI)",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5472099008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "US Public Sector Compliance, Security GRC",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5517542008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Worker Operations Manager, Human Data",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5508454008"
+      },
+      {
+        "brand": "The Trade Desk",
+        "title": "Sr Staff Applied Scientist, VenturaOS - Search and Recommender Systems",
+        "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5334743007"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-22T17:25:38.147377+00:00",
     "brands_checked": 246,
     "new_jobs_found": 8,
@@ -9867,12 +9915,5 @@
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5462761008"
       }
     ]
-  },
-  {
-    "timestamp": "2026-10-24T03:39:13.558171+00:00",
-    "brands_checked": 247,
-    "new_jobs_found": 0,
-    "errors": [],
-    "new_jobs": []
   }
 ]

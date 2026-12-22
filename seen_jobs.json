@@ -22184,7 +22184,7 @@
     "category": "Consumer Apps",
     "role_type": "Software Engineering",
     "first_seen": "2026-07-01T09:24:18.057682+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Stripe::7769564": {
     "id": "Stripe::7769564",
@@ -25880,7 +25880,7 @@
     "category": "Consumer Apps",
     "role_type": "Software Engineering",
     "first_seen": "2026-07-01T09:24:18.079929+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Stripe::7277110": {
     "id": "Stripe::7277110",
@@ -49662,7 +49662,7 @@
     "category": "Cool Startups / AI",
     "role_type": "Data Analytics",
     "first_seen": "2026-07-21T22:07:51.284693+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Mercury::6122010004": {
     "id": "Mercury::6122010004",
@@ -56691,7 +56691,7 @@
     "category": "Entertainment",
     "role_type": "Other",
     "first_seen": "2026-08-13T22:44:50.026988+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Letterboxd::associateinvestigatortrustandsafety": {
     "id": "Letterboxd::associateinvestigatortrustandsafety",
@@ -56713,7 +56713,7 @@
     "category": "Entertainment",
     "role_type": "Other",
     "first_seen": "2026-08-13T22:44:50.028187+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Airbnb::8128736": {
     "id": "Airbnb::8128736",
@@ -57879,7 +57879,7 @@
     "category": "Consumer Apps",
     "role_type": "Other",
     "first_seen": "2026-08-18T13:45:16.655596+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Stitch Fix::8132411": {
     "id": "Stitch Fix::8132411",
@@ -59001,7 +59001,7 @@
     "category": "Automotive",
     "role_type": "Other",
     "first_seen": "2026-08-21T16:38:23.717673+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Anthropic::5398227008": {
     "id": "Anthropic::5398227008",
@@ -61289,7 +61289,7 @@
     "category": "Premium Fashion",
     "role_type": "Other",
     "first_seen": "2026-08-27T20:57:46.848860+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Shark Beauty::fall2026brandmarketingcoopsharkjulytodecemberneedhamma082720": {
     "id": "Shark Beauty::fall2026brandmarketingcoopsharkjulytodecemberneedhamma082720",
@@ -66679,7 +66679,7 @@
     "category": "Luxury Fashion",
     "role_type": "Other",
     "first_seen": "2026-09-14T16:12:05.871352+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Balmain::internship7": {
     "id": "Balmain::internship7",
@@ -75204,7 +75204,7 @@
     "category": "Fashion Tech / Ecomm",
     "role_type": "AI / Machine Learning",
     "first_seen": "2026-10-05T22:12:54.868823+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Faire::8868316002": {
     "id": "Faire::8868316002",
@@ -79076,7 +79076,7 @@
     "category": "Cool Startups / AI",
     "role_type": "AI / Machine Learning",
     "first_seen": "2026-10-16T00:18:52.214328+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Apple::wirelesssoftwareaimlengineerinternbeijing": {
     "id": "Apple::wirelesssoftwareaimlengineerinternbeijing",
@@ -81859,7 +81859,7 @@
     "category": "Cool Startups",
     "role_type": "Software Engineering",
     "first_seen": "2026-10-23T17:48:58.739860+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Mercury::6232781004": {
     "id": "Mercury::6232781004",
@@ -83905,7 +83905,7 @@
     "category": "Consumer Apps",
     "role_type": "Other",
     "first_seen": "2026-10-30T18:47:43.989193+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Stripe::8330131": {
     "id": "Stripe::8330131",
@@ -85159,7 +85159,7 @@
     "category": "Consumer Apps",
     "role_type": "Other",
     "first_seen": "2026-11-04T00:09:50.757973+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Lucid Motors::5279891007": {
     "id": "Lucid Motors::5279891007",
@@ -92441,7 +92441,7 @@
     "category": "Entertainment",
     "role_type": "Other",
     "first_seen": "2026-11-25T09:01:13.971542+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Stripe::8411217": {
     "id": "Stripe::8411217",
@@ -93563,7 +93563,7 @@
     "category": "Beauty",
     "role_type": "Marketing",
     "first_seen": "2026-12-02T12:56:53.915718+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Coty::informationsecurityanditcomplianceintern": {
     "id": "Coty::informationsecurityanditcomplianceintern",
@@ -99888,7 +99888,7 @@
     "category": "Luxury Fashion",
     "role_type": "Other",
     "first_seen": "2026-12-22T17:25:40.904722+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "ALO Yoga::6304066004": {
     "id": "ALO Yoga::6304066004",
@@ -99965,6 +99965,83 @@
     "category": "Ad Tech",
     "role_type": "Software Engineering",
     "first_seen": "2026-12-22T17:30:14.544229+00:00",
+    "status": "open"
+  },
+  "Reformation::8509530": {
+    "id": "Reformation::8509530",
+    "brand": "Reformation",
+    "title": "Operations Associate, Temporary Part-Time - Hamptons",
+    "location": "Hamptons, New York",
+    "url": "https://job-boards.greenhouse.io/reformation/jobs/8509530",
+    "category": "Premium Fashion",
+    "role_type": "Other",
+    "first_seen": "2026-12-22T22:19:28.910861+00:00",
+    "status": "open"
+  },
+  "ALO Yoga::6222712004": {
+    "id": "ALO Yoga::6222712004",
+    "brand": "ALO Yoga",
+    "title": "International Planner ",
+    "location": "Beverly Hills LAND, Beverly Hills, CA (HQ-L)",
+    "url": "https://boards.greenhouse.io/aloyoga/jobs/6222712004?gh_jid=6222712004",
+    "category": "Premium Fashion",
+    "role_type": "Other",
+    "first_seen": "2026-12-22T22:19:44.741150+00:00",
+    "status": "open"
+  },
+  "Stripe::8498676": {
+    "id": "Stripe::8498676",
+    "brand": "Stripe",
+    "title": "Contracts Manager, Commercial Legal ",
+    "location": "Chicago, IL ",
+    "url": "https://stripe.com/jobs/search?gh_jid=8498676",
+    "category": "Consumer Apps",
+    "role_type": "Other",
+    "first_seen": "2026-12-22T22:21:23.902270+00:00",
+    "status": "open"
+  },
+  "Anthropic::5472099008": {
+    "id": "Anthropic::5472099008",
+    "brand": "Anthropic",
+    "title": "Applied AI Architect, Financial Institutions (FSI)",
+    "location": "Boston, MA; New York City, NY; San Francisco, CA; Washington, DC",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5472099008",
+    "category": "Cool Startups / AI",
+    "role_type": "AI / Machine Learning",
+    "first_seen": "2026-12-22T22:21:48.597108+00:00",
+    "status": "open"
+  },
+  "Anthropic::5517542008": {
+    "id": "Anthropic::5517542008",
+    "brand": "Anthropic",
+    "title": "US Public Sector Compliance, Security GRC",
+    "location": "San Francisco, CA | New York City, NY",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5517542008",
+    "category": "Cool Startups / AI",
+    "role_type": "Other",
+    "first_seen": "2026-12-22T22:21:48.741924+00:00",
+    "status": "open"
+  },
+  "Anthropic::5508454008": {
+    "id": "Anthropic::5508454008",
+    "brand": "Anthropic",
+    "title": "Worker Operations Manager, Human Data",
+    "location": "San Francisco, CA | New York City, NY",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5508454008",
+    "category": "Cool Startups / AI",
+    "role_type": "Other",
+    "first_seen": "2026-12-22T22:21:48.743384+00:00",
+    "status": "open"
+  },
+  "The Trade Desk::5334743007": {
+    "id": "The Trade Desk::5334743007",
+    "brand": "The Trade Desk",
+    "title": "Sr Staff Applied Scientist, VenturaOS - Search and Recommender Systems",
+    "location": "Bellevue",
+    "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5334743007",
+    "category": "Ad Tech",
+    "role_type": "Other",
+    "first_seen": "2026-12-22T22:22:05.422855+00:00",
     "status": "open"
   }
 }
