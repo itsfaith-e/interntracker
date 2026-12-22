@@ -1,5 +1,73 @@
 [
   {
+    "timestamp": "2026-12-22T02:48:52.887369+00:00",
+    "brands_checked": 246,
+    "new_jobs_found": 11,
+    "errors": [
+      {
+        "brand": "Later",
+        "error": "'NoneType' object has no attribute 'lower'"
+      }
+    ],
+    "new_jobs": [
+      {
+        "brand": "Kering",
+        "title": "BOTTEGA VENETA Client Engagement Intern",
+        "url": "https://www.kering.com/en/talent/job-offers/en/talent/job-offers/northern-america/bottega-veneta-client-engagement-intern/"
+      },
+      {
+        "brand": "Airbnb",
+        "title": "Legal Intern, Policy",
+        "url": "https://careers.airbnb.com/positions/8501658?gh_jid=8501658"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Account Executive, Product - Buy Now Pay Later",
+        "url": "https://stripe.com/jobs/search?gh_jid=8498670"
+      },
+      {
+        "brand": "Robinhood",
+        "title": "Crypto Compliance Lead, Marketing Communications",
+        "url": "https://boards.greenhouse.io/robinhood/jobs/8508235?t=gh_src=&gh_jid=8508235"
+      },
+      {
+        "brand": "Robinhood",
+        "title": "Customer Experience Manager, Core Services",
+        "url": "https://boards.greenhouse.io/robinhood/jobs/8495265?t=gh_src=&gh_jid=8495265"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Project Manager, Sales Business Operations",
+        "url": "https://lucidmotors.com/careers/search/5333796007?gh_jid=5333796007"
+      },
+      {
+        "brand": "Apple",
+        "title": "ESCI Safer Design & Manufacturing Intern",
+        "url": "https://jobs.apple.com/en-us/search?team=Internships-STDNT-INTRN/en-us/details/200683925-0836/esci-safer-design-manufacturing-intern?team=STDNT"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Biosecurity Policy Lead",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5517744008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Community Platform & Analytics Architect",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5517700008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Product Operations Manager, Safeguards",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513336008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Product Support Specialist",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515416008"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-21T21:13:55.919674+00:00",
     "brands_checked": 246,
     "new_jobs_found": 15,
@@ -9799,89 +9867,6 @@
         "brand": "Mercury",
         "title": "Recruiter - Technical",
         "url": "https://job-boards.greenhouse.io/mercury/jobs/6233585004"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-23T17:44:43.291360+00:00",
-    "brands_checked": 247,
-    "new_jobs_found": 15,
-    "errors": [],
-    "new_jobs": [
-      {
-        "brand": "Kering",
-        "title": "GINORI 1735 - Marketing & Communications Intern",
-        "url": "https://www.kering.com/en/talent/job-offers/en/talent/job-offers/europe/ginori-1735-marketing-communications-intern/"
-      },
-      {
-        "brand": "Khaite",
-        "title": "Digital Intern, Spring 2027",
-        "url": "https://job-boards.greenhouse.io/khaite/jobs/5462138008"
-      },
-      {
-        "brand": "Reformation",
-        "title": "Temporary Operations Associate, Part Time - Design District ",
-        "url": "https://job-boards.greenhouse.io/reformation/jobs/8299625"
-      },
-      {
-        "brand": "Disney",
-        "title": "Social Media Marketing Strategy Intern, Spring 2027Disney ExperiencesGlendale,  CaliforniaOct. 22, 2026",
-        "url": "https://www.disneycareers.com/en/search-jobs/?orgIds=391&alcpm=6252001&ascf=%5b%7b%22Key%22%3a%22custom_fields.ProgramType%22%2c%22Value%22%3a%22Internship%22%7d%5d/en/job/glendale/social-media-marketing-strategy-intern-spring-2027/391/102309965168"
-      },
-      {
-        "brand": "Disney",
-        "title": "Tax Data Management & Innovation Graduate Intern, Spring 2027The Walt Disney Company (Corporate)Celebration,  FloridaOct. 22, 2026",
-        "url": "https://www.disneycareers.com/en/search-jobs/?orgIds=391&alcpm=6252001&ascf=%5b%7b%22Key%22%3a%22custom_fields.ProgramType%22%2c%22Value%22%3a%22Internship%22%7d%5d/en/job/celebration/tax-data-management-and-innovation-graduate-intern-spring-2027/391/102306800896"
-      },
-      {
-        "brand": "Hasbro",
-        "title": "Associate Manager, Franchise Business D&D",
-        "url": "https://job-boards.greenhouse.io/hasbro/jobs/4403859009"
-      },
-      {
-        "brand": "Airbnb",
-        "title": "Connectivity Partner Manager",
-        "url": "https://careers.airbnb.com/positions/8316843?gh_jid=8316843"
-      },
-      {
-        "brand": "Stripe",
-        "title": "Account Executive, SaaS Platforms Grower",
-        "url": "https://stripe.com/jobs/search?gh_jid=8241294"
-      },
-      {
-        "brand": "Lucid Motors",
-        "title": "Machine Learning Engineer",
-        "url": "https://lucidmotors.com/careers/search/5254390007?gh_jid=5254390007"
-      },
-      {
-        "brand": "Lucid Motors",
-        "title": "Mobile Service Technician - McLean, VA",
-        "url": "https://lucidmotors.com/careers/search/5273814007?gh_jid=5273814007"
-      },
-      {
-        "brand": "Lucid Motors",
-        "title": "Parts Advisor, Tysons Galleria",
-        "url": "https://lucidmotors.com/careers/search/5273853007?gh_jid=5273853007"
-      },
-      {
-        "brand": "Lucid Motors",
-        "title": "Service Technician - 2nd Shift - Tysons Galleria",
-        "url": "https://lucidmotors.com/careers/search/5273827007?gh_jid=5273827007"
-      },
-      {
-        "brand": "Anthropic",
-        "title": "Business Recruiter",
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5460956008"
-      },
-      {
-        "brand": "Mercury",
-        "title": "Software Engineer - Mercury Command",
-        "url": "https://job-boards.greenhouse.io/mercury/jobs/6233238004"
-      },
-      {
-        "brand": "Mercury",
-        "title": "Workplace Experience Specialist - NYC",
-        "url": "https://job-boards.greenhouse.io/mercury/jobs/6232781004"
       }
     ]
   }
