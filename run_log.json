@@ -1,5 +1,38 @@
 [
   {
+    "timestamp": "2026-12-22T09:53:39.765196+00:00",
+    "brands_checked": 246,
+    "new_jobs_found": 4,
+    "errors": [
+      {
+        "brand": "Later",
+        "error": "'NoneType' object has no attribute 'lower'"
+      }
+    ],
+    "new_jobs": [
+      {
+        "brand": "Kering",
+        "title": "KERING Intern - Internal Control",
+        "url": "https://www.kering.com/en/talent/job-offers/en/talent/job-offers/asia/kering-intern-internal-control/"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Account Executive, Startup (China Market)",
+        "url": "https://stripe.com/jobs/search?gh_jid=8462861"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Solutions Architect (Southeast Asia)",
+        "url": "https://stripe.com/jobs/search?gh_jid=8505825"
+      },
+      {
+        "brand": "The Trade Desk",
+        "title": "Director of Growth Solutions",
+        "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5334227007"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-22T02:48:52.887369+00:00",
     "brands_checked": 246,
     "new_jobs_found": 11,
@@ -9824,49 +9857,6 @@
         "brand": "Stitch Fix",
         "title": "Private Brands Design and Brand Lead",
         "url": "https://www.stitchfix.com/careers/jobs?gh_jid=8289597&gh_jid=8289597"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-23T21:05:38.356987+00:00",
-    "brands_checked": 247,
-    "new_jobs_found": 7,
-    "errors": [],
-    "new_jobs": [
-      {
-        "brand": "Khaite",
-        "title": "Director, Client Services",
-        "url": "https://job-boards.greenhouse.io/khaite/jobs/5462498008"
-      },
-      {
-        "brand": "ALO Yoga",
-        "title": "Graphic Designer, Paid Creative",
-        "url": "https://boards.greenhouse.io/aloyoga/jobs/6222710004?gh_jid=6222710004"
-      },
-      {
-        "brand": "Stripe",
-        "title": "Account Executive - Platforms (LFC) - Spanish Speaking ",
-        "url": "https://stripe.com/jobs/search?gh_jid=8284965"
-      },
-      {
-        "brand": "Stripe",
-        "title": "Staff Brand Designer, Creative Lab",
-        "url": "https://stripe.com/jobs/search?gh_jid=8201702"
-      },
-      {
-        "brand": "Anthropic",
-        "title": "Data Center Facility Operations Lead - Commissioning & Delivery",
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5462718008"
-      },
-      {
-        "brand": "Scale AI",
-        "title": "Creative Advisor - Human Frontier Collective (US)",
-        "url": "https://job-boards.greenhouse.io/scaleai/jobs/4747295005"
-      },
-      {
-        "brand": "Mercury",
-        "title": "Recruiter - Technical",
-        "url": "https://job-boards.greenhouse.io/mercury/jobs/6233585004"
       }
     ]
   }

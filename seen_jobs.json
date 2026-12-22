@@ -8709,7 +8709,7 @@
     "category": "Beauty",
     "role_type": "Other",
     "first_seen": "2026-07-01T00:25:12.829884+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Tarte Cosmetics::internationalshipping": {
     "id": "Tarte Cosmetics::internationalshipping",
@@ -41368,7 +41368,7 @@
     "category": "Luxury Fashion",
     "role_type": "Other",
     "first_seen": "2026-07-02T15:41:16.233144+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "ALO Yoga::6107654004": {
     "id": "ALO Yoga::6107654004",
@@ -45911,7 +45911,7 @@
     "category": "Travel",
     "role_type": "Other",
     "first_seen": "2026-07-11T16:00:50.088389+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Stripe::8050878": {
     "id": "Stripe::8050878",
@@ -85390,7 +85390,7 @@
     "category": "Consumer Apps",
     "role_type": "Other",
     "first_seen": "2026-11-04T15:14:49.384360+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Stripe::8349475": {
     "id": "Stripe::8349475",
@@ -85434,7 +85434,7 @@
     "category": "Consumer Apps",
     "role_type": "Other",
     "first_seen": "2026-11-04T15:14:49.420246+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Stripe::8351504": {
     "id": "Stripe::8351504",
@@ -92188,7 +92188,7 @@
     "category": "Productivity",
     "role_type": "Other",
     "first_seen": "2026-11-25T00:02:32.562902+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Hasbro::4489254009": {
     "id": "Hasbro::4489254009",
@@ -99833,6 +99833,50 @@
     "category": "Cool Startups / AI",
     "role_type": "Other",
     "first_seen": "2026-12-22T02:52:42.352891+00:00",
+    "status": "open"
+  },
+  "Kering::keringinterninternalcontrol": {
+    "id": "Kering::keringinterninternalcontrol",
+    "brand": "Kering",
+    "title": "KERING Intern - Internal Control",
+    "location": "See posting",
+    "url": "https://www.kering.com/en/talent/job-offers/en/talent/job-offers/asia/kering-intern-internal-control/",
+    "category": "Luxury Fashion",
+    "role_type": "Other",
+    "first_seen": "2026-12-22T09:53:42.111904+00:00",
+    "status": "open"
+  },
+  "Stripe::8462861": {
+    "id": "Stripe::8462861",
+    "brand": "Stripe",
+    "title": "Account Executive, Startup (China Market)",
+    "location": "Singapore",
+    "url": "https://stripe.com/jobs/search?gh_jid=8462861",
+    "category": "Consumer Apps",
+    "role_type": "Other",
+    "first_seen": "2026-12-22T09:57:10.381121+00:00",
+    "status": "open"
+  },
+  "Stripe::8505825": {
+    "id": "Stripe::8505825",
+    "brand": "Stripe",
+    "title": "Solutions Architect (Southeast Asia)",
+    "location": "Singapore",
+    "url": "https://stripe.com/jobs/search?gh_jid=8505825",
+    "category": "Consumer Apps",
+    "role_type": "Other",
+    "first_seen": "2026-12-22T09:57:10.429925+00:00",
+    "status": "open"
+  },
+  "The Trade Desk::5334227007": {
+    "id": "The Trade Desk::5334227007",
+    "brand": "The Trade Desk",
+    "title": "Director of Growth Solutions",
+    "location": "Los Angeles",
+    "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5334227007",
+    "category": "Ad Tech",
+    "role_type": "Ecommerce",
+    "first_seen": "2026-12-22T09:57:51.591292+00:00",
     "status": "open"
   }
 }
