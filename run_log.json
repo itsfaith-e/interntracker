@@ -1,5 +1,58 @@
 [
   {
+    "timestamp": "2026-12-22T17:25:38.147377+00:00",
+    "brands_checked": 246,
+    "new_jobs_found": 8,
+    "errors": [
+      {
+        "brand": "Later",
+        "error": "'NoneType' object has no attribute 'lower'"
+      }
+    ],
+    "new_jobs": [
+      {
+        "brand": "Kering",
+        "title": "KERING Tax Compliance Intern",
+        "url": "https://www.kering.com/en/talent/job-offers/en/talent/job-offers/europe/kering-tax-compliance-intern/"
+      },
+      {
+        "brand": "ALO Yoga",
+        "title": "General Manager (Global Flagship) - Regent Street, London",
+        "url": "https://boards.greenhouse.io/aloyoga/jobs/6304066004?gh_jid=6304066004"
+      },
+      {
+        "brand": "Gymshark",
+        "title": "Brand Activations Executive",
+        "url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/4821828101"
+      },
+      {
+        "brand": "Gymshark",
+        "title": "Facilities Manager",
+        "url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5087200101"
+      },
+      {
+        "brand": "Coty",
+        "title": "Indirect Procurement Intern",
+        "url": "https://careers.coty.com/go/Internships-&-Apprenticeships/8766001/job/Amsterdam-Indirect-Procurement-Intern-NH-1082-VA/1468653133/"
+      },
+      {
+        "brand": "Coty",
+        "title": "Marketing Merchandising Intern",
+        "url": "https://careers.coty.com/go/Internships-&-Apprenticeships/8766001/job/Amsterdam-Marketing-Merchandising-Intern-NH-1082VA/1468566033/"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Solutions Architect  (China Market)",
+        "url": "https://stripe.com/jobs/search?gh_jid=8486944"
+      },
+      {
+        "brand": "The Trade Desk",
+        "title": "Lead Staff Software Engineer, Policy Store",
+        "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5332994007"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-22T09:53:39.765196+00:00",
     "brands_checked": 246,
     "new_jobs_found": 4,
@@ -9821,43 +9874,5 @@
     "new_jobs_found": 0,
     "errors": [],
     "new_jobs": []
-  },
-  {
-    "timestamp": "2026-10-23T23:55:09.517277+00:00",
-    "brands_checked": 247,
-    "new_jobs_found": 6,
-    "errors": [],
-    "new_jobs": [
-      {
-        "brand": "Disney",
-        "title": "Creative Strategy & Partnership Marketing Intern, Glendale, Spring 2027Disney ExperiencesGlendale,  CaliforniaOct. 23, 2026",
-        "url": "https://www.disneycareers.com/en/search-jobs/?orgIds=391&alcpm=6252001&ascf=%5b%7b%22Key%22%3a%22custom_fields.ProgramType%22%2c%22Value%22%3a%22Internship%22%7d%5d/en/job/glendale/creative-strategy-and-partnership-marketing-intern-glendale-spring-2027/391/102327844976"
-      },
-      {
-        "brand": "Robinhood",
-        "title": "Account Servicing Associate",
-        "url": "https://boards.greenhouse.io/robinhood/jobs/8319304?t=gh_src=&gh_jid=8319304"
-      },
-      {
-        "brand": "Calm",
-        "title": "Software Development Engineer in Test ",
-        "url": "https://job-boards.greenhouse.io/calm/jobs/8912981002"
-      },
-      {
-        "brand": "Anthropic",
-        "title": "Communications Manager, Claude Platform",
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5462557008"
-      },
-      {
-        "brand": "Mercury",
-        "title": "Frontend Engineer - Design Systems",
-        "url": "https://job-boards.greenhouse.io/mercury/jobs/6233910004"
-      },
-      {
-        "brand": "Stitch Fix",
-        "title": "Private Brands Design and Brand Lead",
-        "url": "https://www.stitchfix.com/careers/jobs?gh_jid=8289597&gh_jid=8289597"
-      }
-    ]
   }
 ]
