@@ -1,5 +1,38 @@
 [
   {
+    "timestamp": "2026-12-23T09:38:47.862926+00:00",
+    "brands_checked": 246,
+    "new_jobs_found": 4,
+    "errors": [
+      {
+        "brand": "Later",
+        "error": "'NoneType' object has no attribute 'lower'"
+      }
+    ],
+    "new_jobs": [
+      {
+        "brand": "Airbnb",
+        "title": "Sp\u00e9cialiste du soutien, R\u00e9ponse r\u00e9glementaire",
+        "url": "https://careers.airbnb.com/positions/8510955?gh_jid=8510955"
+      },
+      {
+        "brand": "Airbnb",
+        "title": "Superviseur(e), R\u00e9ponse r\u00e9glementaire",
+        "url": "https://careers.airbnb.com/positions/8510573?gh_jid=8510573"
+      },
+      {
+        "brand": "Airbnb",
+        "title": "Supervisor, Regulatory Response",
+        "url": "https://careers.airbnb.com/positions/8510575?gh_jid=8510575"
+      },
+      {
+        "brand": "Apple",
+        "title": "Advanced Manufacturing Engineer Intern - iPhone",
+        "url": "https://jobs.apple.com/en-us/search?team=Internships-STDNT-INTRN/en-us/details/200698699-3715/advanced-manufacturing-engineer-intern-iphone?team=STDNT"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-23T02:45:00.345357+00:00",
     "brands_checked": 246,
     "new_jobs_found": 8,
@@ -9943,12 +9976,5 @@
         "url": "https://www.disneycareers.com/en/search-jobs/?orgIds=391&alcpm=6252001&ascf=%5b%7b%22Key%22%3a%22custom_fields.ProgramType%22%2c%22Value%22%3a%22Internship%22%7d%5d/en/job/anaheim/associate-construction-project-manager-facility-asset-management/391/102304309232"
       }
     ]
-  },
-  {
-    "timestamp": "2026-10-24T13:08:40.104591+00:00",
-    "brands_checked": 247,
-    "new_jobs_found": 0,
-    "errors": [],
-    "new_jobs": []
   }
 ]

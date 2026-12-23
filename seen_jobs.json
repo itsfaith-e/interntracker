@@ -45911,7 +45911,7 @@
     "category": "Travel",
     "role_type": "Other",
     "first_seen": "2026-07-11T16:00:50.088389+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Stripe::8050878": {
     "id": "Stripe::8050878",
@@ -78273,7 +78273,7 @@
     "category": "Luxury Fashion",
     "role_type": "Other",
     "first_seen": "2026-10-14T12:59:23.003801+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Jacquemus::permanentcontractparttimeoperationsassociatemiamidesigndistr": {
     "id": "Jacquemus::permanentcontractparttimeoperationsassociatemiamidesigndistr",
@@ -97281,7 +97281,7 @@
     "category": "Consumer Tech",
     "role_type": "Other",
     "first_seen": "2026-12-12T05:22:30.851588+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Anthropic::5507949008": {
     "id": "Anthropic::5507949008",
@@ -100130,6 +100130,50 @@
     "category": "Fashion Tech / Ecomm",
     "role_type": "Other",
     "first_seen": "2026-12-23T02:49:23.453532+00:00",
+    "status": "open"
+  },
+  "Airbnb::8510955": {
+    "id": "Airbnb::8510955",
+    "brand": "Airbnb",
+    "title": "Sp\u00e9cialiste du soutien, R\u00e9ponse r\u00e9glementaire",
+    "location": "Montreal, Quebec, Canada",
+    "url": "https://careers.airbnb.com/positions/8510955?gh_jid=8510955",
+    "category": "Consumer Apps / Travel",
+    "role_type": "Other",
+    "first_seen": "2026-12-23T09:42:03.544873+00:00",
+    "status": "open"
+  },
+  "Airbnb::8510573": {
+    "id": "Airbnb::8510573",
+    "brand": "Airbnb",
+    "title": "Superviseur(e), R\u00e9ponse r\u00e9glementaire",
+    "location": "Montreal, Quebec, Canada",
+    "url": "https://careers.airbnb.com/positions/8510573?gh_jid=8510573",
+    "category": "Consumer Apps / Travel",
+    "role_type": "Other",
+    "first_seen": "2026-12-23T09:42:03.547191+00:00",
+    "status": "open"
+  },
+  "Airbnb::8510575": {
+    "id": "Airbnb::8510575",
+    "brand": "Airbnb",
+    "title": "Supervisor, Regulatory Response",
+    "location": "Montreal, Quebec, Canada",
+    "url": "https://careers.airbnb.com/positions/8510575?gh_jid=8510575",
+    "category": "Consumer Apps / Travel",
+    "role_type": "Other",
+    "first_seen": "2026-12-23T09:42:03.547485+00:00",
+    "status": "open"
+  },
+  "Apple::advancedmanufacturingengineerinterniphone": {
+    "id": "Apple::advancedmanufacturingengineerinterniphone",
+    "brand": "Apple",
+    "title": "Advanced Manufacturing Engineer Intern - iPhone",
+    "location": "See posting",
+    "url": "https://jobs.apple.com/en-us/search?team=Internships-STDNT-INTRN/en-us/details/200698699-3715/advanced-manufacturing-engineer-intern-iphone?team=STDNT",
+    "category": "Consumer Tech",
+    "role_type": "Other",
+    "first_seen": "2026-12-23T09:42:32.941199+00:00",
     "status": "open"
   }
 }
