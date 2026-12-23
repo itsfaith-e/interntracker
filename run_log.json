@@ -1,5 +1,58 @@
 [
   {
+    "timestamp": "2026-12-23T22:02:34.304167+00:00",
+    "brands_checked": 246,
+    "new_jobs_found": 8,
+    "errors": [
+      {
+        "brand": "Later",
+        "error": "'NoneType' object has no attribute 'lower'"
+      }
+    ],
+    "new_jobs": [
+      {
+        "brand": "Kering",
+        "title": "DODO Direct Procurement Internship",
+        "url": "https://www.kering.com/en/talent/job-offers/en/talent/job-offers/europe/dodo-direct-procurement-internship/"
+      },
+      {
+        "brand": "Kering",
+        "title": "DODO Supply Chain Internship",
+        "url": "https://www.kering.com/en/talent/job-offers/en/talent/job-offers/europe/dodo-supply-chain-internship/"
+      },
+      {
+        "brand": "Asana",
+        "title": "Sales Engineer, L3",
+        "url": "https://www.asana.com/jobs/apply/8304422?gh_jid=8304422"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Account Executive, AI Startups - Grower",
+        "url": "https://stripe.com/jobs/search?gh_jid=8404665"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Legal AI & Technology Partner",
+        "url": "https://stripe.com/jobs/search?gh_jid=8509491"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Service Advisor",
+        "url": "https://lucidmotors.com/careers/search/5334619007?gh_jid=5334619007"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Procurement Operations Business Partner, Life Sciences ",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5519123008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Procurement Operations Business Partner, R&D Hardware ",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5519125008"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-23T17:03:20.540211+00:00",
     "brands_checked": 246,
     "new_jobs_found": 8,
@@ -10000,13 +10053,6 @@
   },
   {
     "timestamp": "2026-10-24T21:45:14.613424+00:00",
-    "brands_checked": 247,
-    "new_jobs_found": 0,
-    "errors": [],
-    "new_jobs": []
-  },
-  {
-    "timestamp": "2026-10-24T19:16:50.172844+00:00",
     "brands_checked": 247,
     "new_jobs_found": 0,
     "errors": [],

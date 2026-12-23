@@ -34031,7 +34031,7 @@
     "category": "Cool Startups / AI",
     "role_type": "IT & Technical Operations",
     "first_seen": "2026-07-01T09:44:13.987422+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Scale AI::4704553005": {
     "id": "Scale AI::4704553005",
@@ -59958,7 +59958,7 @@
     "category": "Cool Startups / AI",
     "role_type": "Other",
     "first_seen": "2026-08-24T20:34:18.231577+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Disney::wdicommunicationsinternorlandospring2027disneyexperienceslak": {
     "id": "Disney::wdicommunicationsinternorlandospring2027disneyexperienceslak",
@@ -64952,7 +64952,7 @@
     "category": "Cool Startups",
     "role_type": "Other",
     "first_seen": "2026-09-09T00:31:27.292451+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Anthropic::5418977008": {
     "id": "Anthropic::5418977008",
@@ -72201,7 +72201,7 @@
     "category": "Consumer Apps",
     "role_type": "Other",
     "first_seen": "2026-09-28T08:24:11.861434+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Anthropic::5432583008": {
     "id": "Anthropic::5432583008",
@@ -73719,7 +73719,7 @@
     "category": "Luxury Fashion",
     "role_type": "Other",
     "first_seen": "2026-10-01T19:42:30.063433+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Kering::keringrealestateinternstage": {
     "id": "Kering::keringrealestateinternstage",
@@ -74302,7 +74302,7 @@
     "category": "Automotive",
     "role_type": "Other",
     "first_seen": "2026-10-02T16:34:58.394247+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Anthropic::5440817008": {
     "id": "Anthropic::5440817008",
@@ -80385,7 +80385,7 @@
     "category": "Cool Startups / AI",
     "role_type": "Software Engineering",
     "first_seen": "2026-10-20T11:06:50.105667+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Kering::balenciagamrtwdevelopmentinternmars2027hf": {
     "id": "Kering::balenciagamrtwdevelopmentinternmars2027hf",
@@ -86930,7 +86930,7 @@
     "category": "Automotive",
     "role_type": "Other",
     "first_seen": "2026-11-06T23:45:20.283428+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Anthropic::5474544008": {
     "id": "Anthropic::5474544008",
@@ -89086,7 +89086,7 @@
     "category": "Cool Startups / AI",
     "role_type": "Other",
     "first_seen": "2026-11-13T21:56:10.375221+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Scale AI::4753822005": {
     "id": "Scale AI::4753822005",
@@ -91660,7 +91660,7 @@
     "category": "Cool Startups / AI",
     "role_type": "Other",
     "first_seen": "2026-11-22T23:46:57.212451+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Anthropic::5491573008": {
     "id": "Anthropic::5491573008",
@@ -100207,7 +100207,7 @@
     "category": "Luxury Fashion",
     "role_type": "Other",
     "first_seen": "2026-12-23T17:03:22.538268+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Valentino::interiorproductdesignintern": {
     "id": "Valentino::interiorproductdesignintern",
@@ -100262,6 +100262,94 @@
     "category": "Fashion Tech",
     "role_type": "Software Engineering",
     "first_seen": "2026-12-23T17:07:38.953805+00:00",
+    "status": "open"
+  },
+  "Kering::dododirectprocurementinternship": {
+    "id": "Kering::dododirectprocurementinternship",
+    "brand": "Kering",
+    "title": "DODO Direct Procurement Internship",
+    "location": "See posting",
+    "url": "https://www.kering.com/en/talent/job-offers/en/talent/job-offers/europe/dodo-direct-procurement-internship/",
+    "category": "Luxury Fashion",
+    "role_type": "Other",
+    "first_seen": "2026-12-23T22:02:36.070306+00:00",
+    "status": "open"
+  },
+  "Kering::dodosupplychaininternship": {
+    "id": "Kering::dodosupplychaininternship",
+    "brand": "Kering",
+    "title": "DODO Supply Chain Internship",
+    "location": "See posting",
+    "url": "https://www.kering.com/en/talent/job-offers/en/talent/job-offers/europe/dodo-supply-chain-internship/",
+    "category": "Luxury Fashion",
+    "role_type": "Other",
+    "first_seen": "2026-12-23T22:02:36.070364+00:00",
+    "status": "open"
+  },
+  "Asana::8304422": {
+    "id": "Asana::8304422",
+    "brand": "Asana",
+    "title": "Sales Engineer, L3",
+    "location": "Chicago",
+    "url": "https://www.asana.com/jobs/apply/8304422?gh_jid=8304422",
+    "category": "Productivity",
+    "role_type": "Other",
+    "first_seen": "2026-12-23T22:05:24.073930+00:00",
+    "status": "open"
+  },
+  "Stripe::8404665": {
+    "id": "Stripe::8404665",
+    "brand": "Stripe",
+    "title": "Account Executive, AI Startups - Grower",
+    "location": "San Francisco",
+    "url": "https://stripe.com/jobs/search?gh_jid=8404665",
+    "category": "Consumer Apps",
+    "role_type": "AI / Machine Learning",
+    "first_seen": "2026-12-23T22:06:11.688826+00:00",
+    "status": "open"
+  },
+  "Stripe::8509491": {
+    "id": "Stripe::8509491",
+    "brand": "Stripe",
+    "title": "Legal AI & Technology Partner",
+    "location": "Chicago, IL",
+    "url": "https://stripe.com/jobs/search?gh_jid=8509491",
+    "category": "Consumer Apps",
+    "role_type": "AI / Machine Learning",
+    "first_seen": "2026-12-23T22:06:11.717550+00:00",
+    "status": "open"
+  },
+  "Lucid Motors::5334619007": {
+    "id": "Lucid Motors::5334619007",
+    "brand": "Lucid Motors",
+    "title": "Service Advisor",
+    "location": "Concord, ON",
+    "url": "https://lucidmotors.com/careers/search/5334619007?gh_jid=5334619007",
+    "category": "Automotive",
+    "role_type": "Other",
+    "first_seen": "2026-12-23T22:06:32.663883+00:00",
+    "status": "open"
+  },
+  "Anthropic::5519123008": {
+    "id": "Anthropic::5519123008",
+    "brand": "Anthropic",
+    "title": "Procurement Operations Business Partner, Life Sciences ",
+    "location": "San Francisco, CA; Seattle, WA",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5519123008",
+    "category": "Cool Startups / AI",
+    "role_type": "Other",
+    "first_seen": "2026-12-23T22:06:46.375524+00:00",
+    "status": "open"
+  },
+  "Anthropic::5519125008": {
+    "id": "Anthropic::5519125008",
+    "brand": "Anthropic",
+    "title": "Procurement Operations Business Partner, R&D Hardware ",
+    "location": "San Francisco, CA; Seattle, WA",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5519125008",
+    "category": "Cool Startups / AI",
+    "role_type": "Other",
+    "first_seen": "2026-12-23T22:06:46.375703+00:00",
     "status": "open"
   }
 }
