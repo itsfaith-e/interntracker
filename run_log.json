@@ -1,5 +1,58 @@
 [
   {
+    "timestamp": "2026-12-23T17:03:20.540211+00:00",
+    "brands_checked": 246,
+    "new_jobs_found": 8,
+    "errors": [
+      {
+        "brand": "Later",
+        "error": "'NoneType' object has no attribute 'lower'"
+      }
+    ],
+    "new_jobs": [
+      {
+        "brand": "Kering",
+        "title": "DODO E-Commerce Internship",
+        "url": "https://www.kering.com/en/talent/job-offers/en/talent/job-offers/europe/dodo-e-commerce-internship/"
+      },
+      {
+        "brand": "Kering",
+        "title": "DODO Collection Merchandising Internship",
+        "url": "https://www.kering.com/en/talent/job-offers/en/talent/job-offers/europe/dodo-collection-merchandising-internship/"
+      },
+      {
+        "brand": "Kering",
+        "title": "DODO Digital Media Internship",
+        "url": "https://www.kering.com/en/talent/job-offers/en/talent/job-offers/europe/dodo-digital-media-internship/"
+      },
+      {
+        "brand": "Valentino",
+        "title": "Interior & Product Design Intern",
+        "url": "https://jobs.valentino.com/search/?createNewAlert=false&q=intern&locationsearch=&optionsFacetsDD_country=&optionsFacetsDD_facility=/job/Milano-Interior-&-Product-Design-Intern/1465587433/"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Marketing Operations, Events Program Manager",
+        "url": "https://stripe.com/jobs/search?gh_jid=8501492"
+      },
+      {
+        "brand": "The Trade Desk",
+        "title": "Accountant",
+        "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5334250007"
+      },
+      {
+        "brand": "The Trade Desk",
+        "title": "Software Engineer II, API / AI",
+        "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5332999007"
+      },
+      {
+        "brand": "Rent the Runway",
+        "title": "Software Engineer III - Back End",
+        "url": "https://job-boards.greenhouse.io/renttherunway/jobs/8511159"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-23T09:38:47.862926+00:00",
     "brands_checked": 246,
     "new_jobs_found": 4,
@@ -9958,23 +10011,5 @@
     "new_jobs_found": 0,
     "errors": [],
     "new_jobs": []
-  },
-  {
-    "timestamp": "2026-10-24T16:48:34.724968+00:00",
-    "brands_checked": 247,
-    "new_jobs_found": 2,
-    "errors": [],
-    "new_jobs": [
-      {
-        "brand": "Reformation",
-        "title": "Temporary Operations Associate, Part Time - SouthPark ",
-        "url": "https://job-boards.greenhouse.io/reformation/jobs/8302173"
-      },
-      {
-        "brand": "Disney",
-        "title": "Associate Construction Project Manager (Facility Asset Management)Disneyland ResortAnaheim,  CaliforniaOct. 22, 2026",
-        "url": "https://www.disneycareers.com/en/search-jobs/?orgIds=391&alcpm=6252001&ascf=%5b%7b%22Key%22%3a%22custom_fields.ProgramType%22%2c%22Value%22%3a%22Internship%22%7d%5d/en/job/anaheim/associate-construction-project-manager-facility-asset-management/391/102304309232"
-      }
-    ]
   }
 ]
