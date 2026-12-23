@@ -1,5 +1,58 @@
 [
   {
+    "timestamp": "2026-12-23T02:45:00.345357+00:00",
+    "brands_checked": 246,
+    "new_jobs_found": 8,
+    "errors": [
+      {
+        "brand": "Later",
+        "error": "'NoneType' object has no attribute 'lower'"
+      }
+    ],
+    "new_jobs": [
+      {
+        "brand": "Anthropic",
+        "title": "Safeguards Enforcement Analyst, Account Abuse",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5518026008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Safeguards Enforcement Analyst, Child Safety",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5518018008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Safeguards Enforcement Analyst, Cryptography",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5518008008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Safeguards Enforcement Analyst, Health",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5518016008"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Technical Incident Manager, Safeguards",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5518005008"
+      },
+      {
+        "brand": "Mercury",
+        "title": "VP of Engineering - Platform",
+        "url": "https://job-boards.greenhouse.io/mercury/jobs/6304825004"
+      },
+      {
+        "brand": "The Trade Desk",
+        "title": "Lead Associate Trading Director",
+        "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5335140007"
+      },
+      {
+        "brand": "Klaviyo",
+        "title": "PIPELINE - Large Enterprise Account Executive, Hospitality",
+        "url": "https://www.klaviyo.com/careers/jobs/8242018003?gh_jid=8242018003"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-22T22:18:16.785098+00:00",
     "brands_checked": 246,
     "new_jobs_found": 7,
@@ -9897,23 +9950,5 @@
     "new_jobs_found": 0,
     "errors": [],
     "new_jobs": []
-  },
-  {
-    "timestamp": "2026-10-24T08:42:14.398604+00:00",
-    "brands_checked": 247,
-    "new_jobs_found": 2,
-    "errors": [],
-    "new_jobs": [
-      {
-        "brand": "Anthropic",
-        "title": "Incident Manager, Safeguards",
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5462881008"
-      },
-      {
-        "brand": "Anthropic",
-        "title": "Product Counsel",
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5462761008"
-      }
-    ]
   }
 ]

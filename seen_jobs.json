@@ -35802,7 +35802,7 @@
     "category": "Cool Startups",
     "role_type": "Other",
     "first_seen": "2026-07-01T09:48:03.999320+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Mercury::5841970004": {
     "id": "Mercury::5841970004",
@@ -49585,7 +49585,7 @@
     "category": "Beauty",
     "role_type": "Other",
     "first_seen": "2026-07-21T19:25:42.520655+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Lucid Motors::5192398007": {
     "id": "Lucid Motors::5192398007",
@@ -51499,7 +51499,7 @@
     "category": "Consumer Apps",
     "role_type": "Project Management",
     "first_seen": "2026-07-27T17:02:12.094619+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Scale AI::4716445005": {
     "id": "Scale AI::4716445005",
@@ -82211,7 +82211,7 @@
     "category": "Beauty",
     "role_type": "Other",
     "first_seen": "2026-10-26T19:51:32.069125+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Figma::6232410004": {
     "id": "Figma::6232410004",
@@ -86314,7 +86314,7 @@
     "category": "Consumer Apps",
     "role_type": "Other",
     "first_seen": "2026-11-05T23:25:06.612830+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Stripe::8356917": {
     "id": "Stripe::8356917",
@@ -90142,7 +90142,7 @@
     "category": "Cool Startups / AI",
     "role_type": "Other",
     "first_seen": "2026-11-18T01:13:59.516158+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "The Trade Desk::5294149007": {
     "id": "The Trade Desk::5294149007",
@@ -93574,7 +93574,7 @@
     "category": "Beauty",
     "role_type": "IT & Technical Operations",
     "first_seen": "2026-12-02T12:56:53.915891+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Coty::internbusinessanalyst": {
     "id": "Coty::internbusinessanalyst",
@@ -93585,7 +93585,7 @@
     "category": "Beauty",
     "role_type": "Other",
     "first_seen": "2026-12-02T12:56:53.915987+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Shark Beauty::spring2027hroperationsaiinternneedhamma12012026": {
     "id": "Shark Beauty::spring2027hroperationsaiinternneedhamma12012026",
@@ -100042,6 +100042,94 @@
     "category": "Ad Tech",
     "role_type": "Other",
     "first_seen": "2026-12-22T22:22:05.422855+00:00",
+    "status": "open"
+  },
+  "Anthropic::5518026008": {
+    "id": "Anthropic::5518026008",
+    "brand": "Anthropic",
+    "title": "Safeguards Enforcement Analyst, Account Abuse",
+    "location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5518026008",
+    "category": "Cool Startups / AI",
+    "role_type": "Other",
+    "first_seen": "2026-12-23T02:48:46.657996+00:00",
+    "status": "open"
+  },
+  "Anthropic::5518018008": {
+    "id": "Anthropic::5518018008",
+    "brand": "Anthropic",
+    "title": "Safeguards Enforcement Analyst, Child Safety",
+    "location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5518018008",
+    "category": "Cool Startups / AI",
+    "role_type": "Other",
+    "first_seen": "2026-12-23T02:48:46.658456+00:00",
+    "status": "open"
+  },
+  "Anthropic::5518008008": {
+    "id": "Anthropic::5518008008",
+    "brand": "Anthropic",
+    "title": "Safeguards Enforcement Analyst, Cryptography",
+    "location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5518008008",
+    "category": "Cool Startups / AI",
+    "role_type": "Other",
+    "first_seen": "2026-12-23T02:48:46.659116+00:00",
+    "status": "open"
+  },
+  "Anthropic::5518016008": {
+    "id": "Anthropic::5518016008",
+    "brand": "Anthropic",
+    "title": "Safeguards Enforcement Analyst, Health",
+    "location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5518016008",
+    "category": "Cool Startups / AI",
+    "role_type": "Other",
+    "first_seen": "2026-12-23T02:48:46.659747+00:00",
+    "status": "open"
+  },
+  "Anthropic::5518005008": {
+    "id": "Anthropic::5518005008",
+    "brand": "Anthropic",
+    "title": "Technical Incident Manager, Safeguards",
+    "location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5518005008",
+    "category": "Cool Startups / AI",
+    "role_type": "Other",
+    "first_seen": "2026-12-23T02:48:46.686501+00:00",
+    "status": "open"
+  },
+  "Mercury::6304825004": {
+    "id": "Mercury::6304825004",
+    "brand": "Mercury",
+    "title": "VP of Engineering - Platform",
+    "location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",
+    "url": "https://job-boards.greenhouse.io/mercury/jobs/6304825004",
+    "category": "Cool Startups",
+    "role_type": "Other",
+    "first_seen": "2026-12-23T02:49:09.338942+00:00",
+    "status": "open"
+  },
+  "The Trade Desk::5335140007": {
+    "id": "The Trade Desk::5335140007",
+    "brand": "The Trade Desk",
+    "title": "Lead Associate Trading Director",
+    "location": "Denver",
+    "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5335140007",
+    "category": "Ad Tech",
+    "role_type": "Other",
+    "first_seen": "2026-12-23T02:49:13.169114+00:00",
+    "status": "open"
+  },
+  "Klaviyo::8242018003": {
+    "id": "Klaviyo::8242018003",
+    "brand": "Klaviyo",
+    "title": "PIPELINE - Large Enterprise Account Executive, Hospitality",
+    "location": "Chicago, IL; Los Angeles, CA; New York, NY",
+    "url": "https://www.klaviyo.com/careers/jobs/8242018003?gh_jid=8242018003",
+    "category": "Fashion Tech / Ecomm",
+    "role_type": "Other",
+    "first_seen": "2026-12-23T02:49:23.453532+00:00",
     "status": "open"
   }
 }
