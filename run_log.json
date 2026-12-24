@@ -1,5 +1,23 @@
 [
   {
+    "timestamp": "2026-12-24T22:07:08.737231+00:00",
+    "brands_checked": 246,
+    "new_jobs_found": 1,
+    "errors": [
+      {
+        "brand": "Later",
+        "error": "'NoneType' object has no attribute 'lower'"
+      }
+    ],
+    "new_jobs": [
+      {
+        "brand": "Glossier",
+        "title": "Quality Technician (Contract)",
+        "url": "https://boards.greenhouse.io/glossier/jobs/8512972?gh_jid=8512972"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-24T17:04:10.067772+00:00",
     "brands_checked": 246,
     "new_jobs_found": 0,
@@ -10073,13 +10091,6 @@
   },
   {
     "timestamp": "2026-10-25T14:28:55.914714+00:00",
-    "brands_checked": 247,
-    "new_jobs_found": 0,
-    "errors": [],
-    "new_jobs": []
-  },
-  {
-    "timestamp": "2026-10-25T10:00:37.907815+00:00",
     "brands_checked": 247,
     "new_jobs_found": 0,
     "errors": [],

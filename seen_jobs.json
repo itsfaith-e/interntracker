@@ -67889,7 +67889,7 @@
     "category": "Productivity",
     "role_type": "Other",
     "first_seen": "2026-09-15T23:07:25.587721+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Stripe::8205280": {
     "id": "Stripe::8205280",
@@ -77569,7 +77569,7 @@
     "category": "Automotive",
     "role_type": "Other",
     "first_seen": "2026-10-12T15:58:42.087879+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Apple::internshipmodemfunctionaltestwirelesstechnologiesecosystems": {
     "id": "Apple::internshipmodemfunctionaltestwirelesstechnologiesecosystems",
@@ -100372,6 +100372,17 @@
     "category": "Consumer Tech",
     "role_type": "Other",
     "first_seen": "2026-12-24T09:58:03.741026+00:00",
+    "status": "open"
+  },
+  "Glossier::8512972": {
+    "id": "Glossier::8512972",
+    "brand": "Glossier",
+    "title": "Quality Technician (Contract)",
+    "location": "New York, NY",
+    "url": "https://boards.greenhouse.io/glossier/jobs/8512972?gh_jid=8512972",
+    "category": "Beauty",
+    "role_type": "Other",
+    "first_seen": "2026-12-24T22:08:51.722267+00:00",
     "status": "open"
   }
 }
