@@ -45911,7 +45911,7 @@
     "category": "Travel",
     "role_type": "Other",
     "first_seen": "2026-07-11T16:00:50.088389+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Stripe::8050878": {
     "id": "Stripe::8050878",
@@ -75908,7 +75908,7 @@
     "category": "Beauty",
     "role_type": "Other",
     "first_seen": "2026-10-07T14:17:17.085944+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Coty::retailcoordinatorintern": {
     "id": "Coty::retailcoordinatorintern",
@@ -93013,7 +93013,7 @@
     "category": "Consumer Tech",
     "role_type": "Other",
     "first_seen": "2026-11-27T13:00:44.426512+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Coty::ecommercecommercialintern": {
     "id": "Coty::ecommercecommercialintern",
@@ -100185,7 +100185,7 @@
     "category": "Luxury Fashion",
     "role_type": "Ecommerce",
     "first_seen": "2026-12-23T17:03:22.537108+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Kering::dodocollectionmerchandisinginternship": {
     "id": "Kering::dodocollectionmerchandisinginternship",
@@ -100284,7 +100284,7 @@
     "category": "Luxury Fashion",
     "role_type": "Other",
     "first_seen": "2026-12-23T22:02:36.070364+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Asana::8304422": {
     "id": "Asana::8304422",
@@ -100361,6 +100361,17 @@
     "category": "Beauty",
     "role_type": "Other",
     "first_seen": "2026-12-24T02:54:15.512775+00:00",
+    "status": "open"
+  },
+  "Apple::enclosureglobalsupplymanagerintern": {
+    "id": "Apple::enclosureglobalsupplymanagerintern",
+    "brand": "Apple",
+    "title": "Enclosure Global Supply Manager Intern",
+    "location": "See posting",
+    "url": "https://jobs.apple.com/en-us/search?team=Internships-STDNT-INTRN/en-us/details/200700017-3435/enclosure-global-supply-manager-intern?team=STDNT",
+    "category": "Consumer Tech",
+    "role_type": "Other",
+    "first_seen": "2026-12-24T09:58:03.741026+00:00",
     "status": "open"
   }
 }
