@@ -1,5 +1,23 @@
 [
   {
+    "timestamp": "2026-12-24T02:52:17.282506+00:00",
+    "brands_checked": 246,
+    "new_jobs_found": 1,
+    "errors": [
+      {
+        "brand": "Later",
+        "error": "'NoneType' object has no attribute 'lower'"
+      }
+    ],
+    "new_jobs": [
+      {
+        "brand": "Shark Beauty",
+        "title": "Summer 2027 Electrical Engineering Intern (May to August)Needham, MA12/23/2026",
+        "url": "https://careers.sharkninja.com/search-jobs/intern/47204/1/job/needham/summer-2027-electrical-engineering-intern-may-to-august/47204/104985526000"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-23T22:02:34.304167+00:00",
     "brands_checked": 246,
     "new_jobs_found": 8,
@@ -10046,13 +10064,6 @@
   },
   {
     "timestamp": "2026-10-25T00:02:44.117797+00:00",
-    "brands_checked": 247,
-    "new_jobs_found": 0,
-    "errors": [],
-    "new_jobs": []
-  },
-  {
-    "timestamp": "2026-10-24T21:45:14.613424+00:00",
     "brands_checked": 247,
     "new_jobs_found": 0,
     "errors": [],

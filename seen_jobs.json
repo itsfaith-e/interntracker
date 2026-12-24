@@ -45933,7 +45933,7 @@
     "category": "Beauty",
     "role_type": "Other",
     "first_seen": "2026-07-12T03:22:57.893440+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Lucid Motors::5184019007": {
     "id": "Lucid Motors::5184019007",
@@ -65843,7 +65843,7 @@
     "category": "Cool Startups",
     "role_type": "Other",
     "first_seen": "2026-09-10T19:09:33.486777+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Disney::disneypixargamesbrandstrategyinternspring2027disneyexperienc": {
     "id": "Disney::disneypixargamesbrandstrategyinternspring2027disneyexperienc",
@@ -82035,7 +82035,7 @@
     "category": "Cool Startups / AI",
     "role_type": "Other",
     "first_seen": "2026-10-24T08:45:24.631048+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Reformation::8302173": {
     "id": "Reformation::8302173",
@@ -84730,7 +84730,7 @@
     "category": "Beauty",
     "role_type": "Other",
     "first_seen": "2026-11-03T19:13:30.088531+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Shark Beauty::spring2027technicalprojectmanagementcoopjanuarytojuneneedham": {
     "id": "Shark Beauty::spring2027technicalprojectmanagementcoopjanuarytojuneneedham",
@@ -90802,7 +90802,7 @@
     "category": "Beauty",
     "role_type": "Other",
     "first_seen": "2026-11-19T23:27:18.385864+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Stripe::8274927": {
     "id": "Stripe::8274927",
@@ -100196,7 +100196,7 @@
     "category": "Luxury Fashion",
     "role_type": "Other",
     "first_seen": "2026-12-23T17:03:22.538108+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Kering::dododigitalmediainternship": {
     "id": "Kering::dododigitalmediainternship",
@@ -100350,6 +100350,17 @@
     "category": "Cool Startups / AI",
     "role_type": "Other",
     "first_seen": "2026-12-23T22:06:46.375703+00:00",
+    "status": "open"
+  },
+  "Shark Beauty::summer2027electricalengineeringinternmaytoaugustneedhamma122": {
+    "id": "Shark Beauty::summer2027electricalengineeringinternmaytoaugustneedhamma122",
+    "brand": "Shark Beauty",
+    "title": "Summer 2027 Electrical Engineering Intern (May to August)Needham, MA12/23/2026",
+    "location": "See posting",
+    "url": "https://careers.sharkninja.com/search-jobs/intern/47204/1/job/needham/summer-2027-electrical-engineering-intern-may-to-august/47204/104985526000",
+    "category": "Beauty",
+    "role_type": "Other",
+    "first_seen": "2026-12-24T02:54:15.512775+00:00",
     "status": "open"
   }
 }
