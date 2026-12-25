@@ -1,5 +1,17 @@
 [
   {
+    "timestamp": "2026-12-25T17:09:59.724866+00:00",
+    "brands_checked": 246,
+    "new_jobs_found": 0,
+    "errors": [
+      {
+        "brand": "Later",
+        "error": "'NoneType' object has no attribute 'lower'"
+      }
+    ],
+    "new_jobs": []
+  },
+  {
     "timestamp": "2026-12-25T09:57:16.810268+00:00",
     "brands_checked": 246,
     "new_jobs_found": 0,
@@ -10090,19 +10102,6 @@
         "brand": "Figma",
         "title": "Technical Quality Specialist - Figma Weave (Singapore) ",
         "url": "https://boards.greenhouse.io/figma/jobs/6233207004?gh_jid=6233207004"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-25T20:29:19.213707+00:00",
-    "brands_checked": 247,
-    "new_jobs_found": 1,
-    "errors": [],
-    "new_jobs": [
-      {
-        "brand": "Lucid Motors",
-        "title": "Homologation Engineer II - Product Compliance Engineer",
-        "url": "https://lucidmotors.com/careers/search/5254760007?gh_jid=5254760007"
       }
     ]
   }
