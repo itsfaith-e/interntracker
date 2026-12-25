@@ -1,5 +1,17 @@
 [
   {
+    "timestamp": "2026-12-25T09:57:16.810268+00:00",
+    "brands_checked": 246,
+    "new_jobs_found": 0,
+    "errors": [
+      {
+        "brand": "Later",
+        "error": "'NoneType' object has no attribute 'lower'"
+      }
+    ],
+    "new_jobs": []
+  },
+  {
     "timestamp": "2026-12-25T02:43:01.567693+00:00",
     "brands_checked": 246,
     "new_jobs_found": 0,
@@ -10093,12 +10105,5 @@
         "url": "https://lucidmotors.com/careers/search/5254760007?gh_jid=5254760007"
       }
     ]
-  },
-  {
-    "timestamp": "2026-10-25T17:46:47.455664+00:00",
-    "brands_checked": 247,
-    "new_jobs_found": 0,
-    "errors": [],
-    "new_jobs": []
   }
 ]
