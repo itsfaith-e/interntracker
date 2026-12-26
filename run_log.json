@@ -1,5 +1,17 @@
 [
   {
+    "timestamp": "2026-12-26T15:50:43.789473+00:00",
+    "brands_checked": 246,
+    "new_jobs_found": 0,
+    "errors": [
+      {
+        "brand": "Later",
+        "error": "'NoneType' object has no attribute 'lower'"
+      }
+    ],
+    "new_jobs": []
+  },
+  {
     "timestamp": "2026-12-26T09:29:33.711734+00:00",
     "brands_checked": 246,
     "new_jobs_found": 0,
@@ -10066,29 +10078,6 @@
         "brand": "Anthropic",
         "title": "Account Executive, Nonprofit ",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/4976314008"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-26T13:57:36.843096+00:00",
-    "brands_checked": 247,
-    "new_jobs_found": 3,
-    "errors": [],
-    "new_jobs": [
-      {
-        "brand": "Airbnb",
-        "title": "Support Specialist, R1",
-        "url": "https://careers.airbnb.com/positions/8300382?gh_jid=8300382"
-      },
-      {
-        "brand": "Stripe",
-        "title": "Processing Cost Analyst",
-        "url": "https://stripe.com/jobs/search?gh_jid=8324207"
-      },
-      {
-        "brand": "Lucid Motors",
-        "title": "Order Operations Specialist",
-        "url": "https://lucidmotors.com/careers/search/5272079007?gh_jid=5272079007"
       }
     ]
   }
