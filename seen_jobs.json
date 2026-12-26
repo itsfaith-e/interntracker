@@ -75743,7 +75743,7 @@
     "category": "Cool Startups / AI",
     "role_type": "Marketing",
     "first_seen": "2026-10-07T00:58:27.883225+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Anthropic::5441896008": {
     "id": "Anthropic::5441896008",
@@ -100383,6 +100383,17 @@
     "category": "Beauty",
     "role_type": "Other",
     "first_seen": "2026-12-24T22:08:51.722267+00:00",
+    "status": "open"
+  },
+  "Anthropic::5516474008": {
+    "id": "Anthropic::5516474008",
+    "brand": "Anthropic",
+    "title": "Legal Program Manager, AI Model Development",
+    "location": "San Francisco, CA | New York City, NY",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5516474008",
+    "category": "Cool Startups / AI",
+    "role_type": "Project Management",
+    "first_seen": "2026-12-26T20:00:55.060996+00:00",
     "status": "open"
   }
 }
