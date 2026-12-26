@@ -1,5 +1,17 @@
 [
   {
+    "timestamp": "2026-12-26T09:29:33.711734+00:00",
+    "brands_checked": 246,
+    "new_jobs_found": 0,
+    "errors": [
+      {
+        "brand": "Later",
+        "error": "'NoneType' object has no attribute 'lower'"
+      }
+    ],
+    "new_jobs": []
+  },
+  {
     "timestamp": "2026-12-26T02:30:54.074735+00:00",
     "brands_checked": 246,
     "new_jobs_found": 0,
@@ -10077,29 +10089,6 @@
         "brand": "Lucid Motors",
         "title": "Order Operations Specialist",
         "url": "https://lucidmotors.com/careers/search/5272079007?gh_jid=5272079007"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-26T06:44:42.117781+00:00",
-    "brands_checked": 247,
-    "new_jobs_found": 3,
-    "errors": [],
-    "new_jobs": [
-      {
-        "brand": "Stripe",
-        "title": "Head of Marketing, Japan",
-        "url": "https://stripe.com/jobs/search?gh_jid=8273853"
-      },
-      {
-        "brand": "Stripe",
-        "title": "Software Engineer",
-        "url": "https://stripe.com/jobs/search?gh_jid=8318509"
-      },
-      {
-        "brand": "Apple",
-        "title": "Apple Media Products Intern",
-        "url": "https://jobs.apple.com/en-us/search?team=Internships-STDNT-INTRN/en-us/details/200691200-6482/apple-media-products-intern?team=STDNT"
       }
     ]
   }
