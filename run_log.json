@@ -1,5 +1,28 @@
 [
   {
+    "timestamp": "2026-12-26T23:29:46.755019+00:00",
+    "brands_checked": 246,
+    "new_jobs_found": 2,
+    "errors": [
+      {
+        "brand": "Later",
+        "error": "'NoneType' object has no attribute 'lower'"
+      }
+    ],
+    "new_jobs": [
+      {
+        "brand": "Letterboxd",
+        "title": "Enterprise Intelligence Associate \u2013 US/LATAM",
+        "url": "https://www.linkedin.com/jobs/view/enterprise-intelligence-associate-%E2%80%93-us-latam-at-clipbook-4408028589?position=28&pageNum=0&refId=TK9pzkSk8xLzYVOyx8JEAw%3D%3D&trackingId=Ah22YsD0KDVPUFxw8Cp52Q%3D%3D"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Compute & Infrastructure Counsel, Hardware",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5519901008"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-26T19:57:19.234719+00:00",
     "brands_checked": 246,
     "new_jobs_found": 1,
@@ -9975,44 +9998,6 @@
         "brand": "Apple",
         "title": "Engineering Intern (AI/ML & Automation) for Hardware - Shanghai",
         "url": "https://jobs.apple.com/en-us/search?team=Internships-STDNT-INTRN/en-us/details/200688974-3715/engineering-intern-ai-ml-automation-for-hardware-shanghai?team=STDNT"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-26T23:36:12.717249+00:00",
-    "brands_checked": 247,
-    "new_jobs_found": 6,
-    "errors": [],
-    "new_jobs": [
-      {
-        "brand": "Figma",
-        "title": "Manager, Customer Enablement - Figma Weave (New York, United States)",
-        "url": "https://boards.greenhouse.io/figma/jobs/6232422004?gh_jid=6232422004"
-      },
-      {
-        "brand": "Airbnb",
-        "title": "Staff Software Engineer, UI Tooling",
-        "url": "https://careers.airbnb.com/positions/8325753?gh_jid=8325753"
-      },
-      {
-        "brand": "Stripe",
-        "title": "Android Engineer, Identity Product",
-        "url": "https://stripe.com/jobs/search?gh_jid=8311069"
-      },
-      {
-        "brand": "Stripe",
-        "title": "iOS Engineer, Identity Product",
-        "url": "https://stripe.com/jobs/search?gh_jid=8311082"
-      },
-      {
-        "brand": "Robinhood",
-        "title": "Trading Specialist",
-        "url": "https://boards.greenhouse.io/robinhood/jobs/8289855?t=gh_src=&gh_jid=8289855"
-      },
-      {
-        "brand": "Lucid Motors",
-        "title": "Sr. Service Technician, Hayward",
-        "url": "https://lucidmotors.com/careers/search/5275657007?gh_jid=5275657007"
       }
     ]
   }

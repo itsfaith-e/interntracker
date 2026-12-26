@@ -45911,7 +45911,7 @@
     "category": "Travel",
     "role_type": "Other",
     "first_seen": "2026-07-11T16:00:50.088389+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Stripe::8050878": {
     "id": "Stripe::8050878",
@@ -56713,7 +56713,7 @@
     "category": "Entertainment",
     "role_type": "Other",
     "first_seen": "2026-08-13T22:44:50.028187+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Airbnb::8128736": {
     "id": "Airbnb::8128736",
@@ -97413,7 +97413,7 @@
     "category": "Cool Startups / AI",
     "role_type": "Project Management",
     "first_seen": "2026-12-12T05:22:40.702459+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Anthropic::5486491008": {
     "id": "Anthropic::5486491008",
@@ -100394,6 +100394,28 @@
     "category": "Cool Startups / AI",
     "role_type": "Project Management",
     "first_seen": "2026-12-26T20:00:55.060996+00:00",
+    "status": "open"
+  },
+  "Letterboxd::enterpriseintelligenceassociateuslatam": {
+    "id": "Letterboxd::enterpriseintelligenceassociateuslatam",
+    "brand": "Letterboxd",
+    "title": "Enterprise Intelligence Associate \u2013 US/LATAM",
+    "location": "See posting",
+    "url": "https://www.linkedin.com/jobs/view/enterprise-intelligence-associate-%E2%80%93-us-latam-at-clipbook-4408028589?position=28&pageNum=0&refId=TK9pzkSk8xLzYVOyx8JEAw%3D%3D&trackingId=Ah22YsD0KDVPUFxw8Cp52Q%3D%3D",
+    "category": "Entertainment",
+    "role_type": "Other",
+    "first_seen": "2026-12-26T23:32:43.450986+00:00",
+    "status": "open"
+  },
+  "Anthropic::5519901008": {
+    "id": "Anthropic::5519901008",
+    "brand": "Anthropic",
+    "title": "Compute & Infrastructure Counsel, Hardware",
+    "location": "San Francisco, CA | New York City, NY; Seattle, WA",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5519901008",
+    "category": "Cool Startups / AI",
+    "role_type": "IT & Technical Operations",
+    "first_seen": "2026-12-26T23:33:15.589711+00:00",
     "status": "open"
   }
 }
