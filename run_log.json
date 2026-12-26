@@ -1,5 +1,17 @@
 [
   {
+    "timestamp": "2026-12-26T02:30:54.074735+00:00",
+    "brands_checked": 246,
+    "new_jobs_found": 0,
+    "errors": [
+      {
+        "brand": "Later",
+        "error": "'NoneType' object has no attribute 'lower'"
+      }
+    ],
+    "new_jobs": []
+  },
+  {
     "timestamp": "2026-12-25T22:04:04.546823+00:00",
     "brands_checked": 246,
     "new_jobs_found": 0,
@@ -10088,19 +10100,6 @@
         "brand": "Apple",
         "title": "Apple Media Products Intern",
         "url": "https://jobs.apple.com/en-us/search?team=Internships-STDNT-INTRN/en-us/details/200691200-6482/apple-media-products-intern?team=STDNT"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-26T01:00:53.721554+00:00",
-    "brands_checked": 247,
-    "new_jobs_found": 1,
-    "errors": [],
-    "new_jobs": [
-      {
-        "brand": "Anthropic",
-        "title": "Research Scientist, Life Sciences (Computational Chemistry)",
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5461863008"
       }
     ]
   }
