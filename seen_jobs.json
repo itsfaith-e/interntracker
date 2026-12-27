@@ -45911,7 +45911,7 @@
     "category": "Travel",
     "role_type": "Other",
     "first_seen": "2026-07-11T16:00:50.088389+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Stripe::8050878": {
     "id": "Stripe::8050878",
@@ -100416,6 +100416,61 @@
     "category": "Cool Startups / AI",
     "role_type": "IT & Technical Operations",
     "first_seen": "2026-12-26T23:33:15.589711+00:00",
+    "status": "open"
+  },
+  "Scale AI::4767076005": {
+    "id": "Scale AI::4767076005",
+    "brand": "Scale AI",
+    "title": "Strategic Projects Lead, Engineering / Design / Architecture Superintelligence ",
+    "location": "San Francisco, CA; New York, NY",
+    "url": "https://job-boards.greenhouse.io/scaleai/jobs/4767076005",
+    "category": "Cool Startups / AI",
+    "role_type": "Other",
+    "first_seen": "2026-12-27T09:57:05.977020+00:00",
+    "status": "open"
+  },
+  "Scale AI::4767072005": {
+    "id": "Scale AI::4767072005",
+    "brand": "Scale AI",
+    "title": "Strategic Projects Lead, Finance Superintelligence ",
+    "location": "San Francisco, CA; New York, NY",
+    "url": "https://job-boards.greenhouse.io/scaleai/jobs/4767072005",
+    "category": "Cool Startups / AI",
+    "role_type": "Other",
+    "first_seen": "2026-12-27T09:57:05.977173+00:00",
+    "status": "open"
+  },
+  "Scale AI::4767070005": {
+    "id": "Scale AI::4767070005",
+    "brand": "Scale AI",
+    "title": "Strategic Projects Lead, Legal Superintelligence ",
+    "location": "San Francisco, CA; New York, NY",
+    "url": "https://job-boards.greenhouse.io/scaleai/jobs/4767070005",
+    "category": "Cool Startups / AI",
+    "role_type": "Other",
+    "first_seen": "2026-12-27T09:57:05.977447+00:00",
+    "status": "open"
+  },
+  "Scale AI::4767074005": {
+    "id": "Scale AI::4767074005",
+    "brand": "Scale AI",
+    "title": "Strategic Projects Lead, Scientific Superintelligence ",
+    "location": "San Francisco, CA; New York, NY",
+    "url": "https://job-boards.greenhouse.io/scaleai/jobs/4767074005",
+    "category": "Cool Startups / AI",
+    "role_type": "Other",
+    "first_seen": "2026-12-27T09:57:05.977609+00:00",
+    "status": "open"
+  },
+  "Scale AI::4767068005": {
+    "id": "Scale AI::4767068005",
+    "brand": "Scale AI",
+    "title": "Strategic Projects Lead, Superintelligence ",
+    "location": "San Francisco, CA; New York, NY",
+    "url": "https://job-boards.greenhouse.io/scaleai/jobs/4767068005",
+    "category": "Cool Startups / AI",
+    "role_type": "Other",
+    "first_seen": "2026-12-27T09:57:05.977764+00:00",
     "status": "open"
   }
 }
