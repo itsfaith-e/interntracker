@@ -1,5 +1,17 @@
 [
   {
+    "timestamp": "2026-12-27T02:46:59.966915+00:00",
+    "brands_checked": 246,
+    "new_jobs_found": 0,
+    "errors": [
+      {
+        "brand": "Later",
+        "error": "'NoneType' object has no attribute 'lower'"
+      }
+    ],
+    "new_jobs": []
+  },
+  {
     "timestamp": "2026-12-26T23:29:46.755019+00:00",
     "brands_checked": 246,
     "new_jobs_found": 2,
@@ -9980,24 +9992,6 @@
         "brand": "Apple",
         "title": "iPhone NPI OPM Intern",
         "url": "https://jobs.apple.com/en-us/search?team=Internships-STDNT-INTRN/en-us/details/200688447-3916/iphone-npi-opm-intern?team=STDNT"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-27T04:03:52.798349+00:00",
-    "brands_checked": 247,
-    "new_jobs_found": 2,
-    "errors": [],
-    "new_jobs": [
-      {
-        "brand": "Stripe",
-        "title": "Technical Operations Engineer",
-        "url": "https://stripe.com/jobs/search?gh_jid=8325807"
-      },
-      {
-        "brand": "Apple",
-        "title": "Engineering Intern (AI/ML & Automation) for Hardware - Shanghai",
-        "url": "https://jobs.apple.com/en-us/search?team=Internships-STDNT-INTRN/en-us/details/200688974-3715/engineering-intern-ai-ml-automation-for-hardware-shanghai?team=STDNT"
       }
     ]
   }
