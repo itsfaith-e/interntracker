@@ -87579,7 +87579,7 @@
     "category": "Consumer Apps",
     "role_type": "Other",
     "first_seen": "2026-11-10T12:17:11.159094+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Stripe::8370799": {
     "id": "Stripe::8370799",
