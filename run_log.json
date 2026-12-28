@@ -1,5 +1,38 @@
 [
   {
+    "timestamp": "2026-12-28T19:49:56.550572+00:00",
+    "brands_checked": 246,
+    "new_jobs_found": 4,
+    "errors": [
+      {
+        "brand": "Later",
+        "error": "'NoneType' object has no attribute 'lower'"
+      }
+    ],
+    "new_jobs": [
+      {
+        "brand": "Lucid Motors",
+        "title": "Process Engineer (Paint Shop Color Harmony)",
+        "url": "https://lucidmotors.com/careers/search/5300000007?gh_jid=5300000007"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Process Engineer (Paint Shop \u2013 Dirt Control)",
+        "url": "https://lucidmotors.com/careers/search/5299998007?gh_jid=5299998007"
+      },
+      {
+        "brand": "Lucid Motors",
+        "title": "Process Engineer (Spray Booth)",
+        "url": "https://lucidmotors.com/careers/search/5299996007?gh_jid=5299996007"
+      },
+      {
+        "brand": "Anthropic",
+        "title": "Strategic Sourcing Business Partner, Life Sciences",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5520359008"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-28T08:45:49.608987+00:00",
     "brands_checked": 246,
     "new_jobs_found": 1,
@@ -9831,44 +9864,6 @@
         "brand": "Mercury",
         "title": "Account Executive",
         "url": "https://job-boards.greenhouse.io/mercury/jobs/6235209004"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-28T11:02:36.410916+00:00",
-    "brands_checked": 247,
-    "new_jobs_found": 6,
-    "errors": [],
-    "new_jobs": [
-      {
-        "brand": "Kering",
-        "title": "BOUCHERON - Talent Development Intern F/H/X",
-        "url": "https://www.kering.com/en/talent/job-offers/en/talent/job-offers/europe/boucheron-talent-development-intern-fhx/"
-      },
-      {
-        "brand": "Kering",
-        "title": "BOUCHERON - VM Intern",
-        "url": "https://www.kering.com/en/talent/job-offers/en/talent/job-offers/asia/boucheron-vm-intern/"
-      },
-      {
-        "brand": "Stripe",
-        "title": "Account Executive, Startups (Grower)",
-        "url": "https://stripe.com/jobs/search?gh_jid=8280266"
-      },
-      {
-        "brand": "Stripe",
-        "title": "Head of AMER Startups (AI Sales)",
-        "url": "https://stripe.com/jobs/search?gh_jid=8267847"
-      },
-      {
-        "brand": "Stripe",
-        "title": "Software Engineer, New Grad",
-        "url": "https://stripe.com/jobs/search?gh_jid=8130876"
-      },
-      {
-        "brand": "Lucid Motors",
-        "title": "Body Repair Operations Manager - Europe",
-        "url": "https://lucidmotors.com/careers/search/5277952007?gh_jid=5277952007"
       }
     ]
   }

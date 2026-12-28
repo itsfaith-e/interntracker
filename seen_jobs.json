@@ -45152,7 +45152,7 @@
     "category": "Beauty",
     "role_type": "Other",
     "first_seen": "2026-07-11T13:32:20.517846+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Coty::workingstudentsupplychainmwd": {
     "id": "Coty::workingstudentsupplychainmwd",
@@ -56691,7 +56691,7 @@
     "category": "Entertainment",
     "role_type": "Other",
     "first_seen": "2026-08-13T22:44:50.026988+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Letterboxd::associateinvestigatortrustandsafety": {
     "id": "Letterboxd::associateinvestigatortrustandsafety",
@@ -61520,7 +61520,7 @@
     "category": "Premium Fashion",
     "role_type": "Other",
     "first_seen": "2026-08-28T17:38:10.258449+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Theory::seasonalsupportassociate": {
     "id": "Theory::seasonalsupportassociate",
@@ -73697,7 +73697,7 @@
     "category": "Luxury Fashion",
     "role_type": "Data Analytics",
     "first_seen": "2026-10-01T19:42:30.063326+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Kering::keringtalentacquisitioninternstage": {
     "id": "Kering::keringtalentacquisitioninternstage",
@@ -86204,7 +86204,7 @@
     "category": "Automotive",
     "role_type": "Other",
     "first_seen": "2026-11-05T17:36:25.698075+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Anthropic::5468939008": {
     "id": "Anthropic::5468939008",
@@ -89515,7 +89515,7 @@
     "category": "Consumer Apps",
     "role_type": "Other",
     "first_seen": "2026-11-17T01:02:05.424619+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Lucid Motors::5283649007": {
     "id": "Lucid Motors::5283649007",
@@ -92045,7 +92045,7 @@
     "category": "Productivity",
     "role_type": "Design",
     "first_seen": "2026-11-24T15:10:09.408399+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Proton::5047344101": {
     "id": "Proton::5047344101",
@@ -92056,7 +92056,7 @@
     "category": "Productivity",
     "role_type": "Other",
     "first_seen": "2026-11-24T15:10:09.408584+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Hasbro::4518510009": {
     "id": "Hasbro::4518510009",
@@ -92441,7 +92441,7 @@
     "category": "Entertainment",
     "role_type": "Other",
     "first_seen": "2026-11-25T09:01:13.971542+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Stripe::8411217": {
     "id": "Stripe::8411217",
@@ -99063,7 +99063,7 @@
     "category": "Automotive",
     "role_type": "Other",
     "first_seen": "2026-12-18T01:20:42.249928+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Anthropic::5513121008": {
     "id": "Anthropic::5513121008",
@@ -99778,7 +99778,7 @@
     "category": "Automotive",
     "role_type": "Project Management",
     "first_seen": "2026-12-22T02:52:28.450051+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Apple::escisaferdesignmanufacturingintern": {
     "id": "Apple::escisaferdesignmanufacturingintern",
@@ -100405,7 +100405,7 @@
     "category": "Entertainment",
     "role_type": "Other",
     "first_seen": "2026-12-26T23:32:43.450986+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Anthropic::5519901008": {
     "id": "Anthropic::5519901008",
@@ -100482,6 +100482,50 @@
     "category": "Cool Startups / AI",
     "role_type": "Other",
     "first_seen": "2026-12-28T08:49:12.016994+00:00",
+    "status": "open"
+  },
+  "Lucid Motors::5300000007": {
+    "id": "Lucid Motors::5300000007",
+    "brand": "Lucid Motors",
+    "title": "Process Engineer (Paint Shop Color Harmony)",
+    "location": "King Abdullah Economic City, 02",
+    "url": "https://lucidmotors.com/careers/search/5300000007?gh_jid=5300000007",
+    "category": "Automotive",
+    "role_type": "Other",
+    "first_seen": "2026-12-28T19:53:13.423784+00:00",
+    "status": "open"
+  },
+  "Lucid Motors::5299998007": {
+    "id": "Lucid Motors::5299998007",
+    "brand": "Lucid Motors",
+    "title": "Process Engineer (Paint Shop \u2013 Dirt Control)",
+    "location": "King Abdullah Economic City, 02",
+    "url": "https://lucidmotors.com/careers/search/5299998007?gh_jid=5299998007",
+    "category": "Automotive",
+    "role_type": "Other",
+    "first_seen": "2026-12-28T19:53:13.424300+00:00",
+    "status": "open"
+  },
+  "Lucid Motors::5299996007": {
+    "id": "Lucid Motors::5299996007",
+    "brand": "Lucid Motors",
+    "title": "Process Engineer (Spray Booth)",
+    "location": "King Abdullah Economic City, 02",
+    "url": "https://lucidmotors.com/careers/search/5299996007?gh_jid=5299996007",
+    "category": "Automotive",
+    "role_type": "Other",
+    "first_seen": "2026-12-28T19:53:13.425096+00:00",
+    "status": "open"
+  },
+  "Anthropic::5520359008": {
+    "id": "Anthropic::5520359008",
+    "brand": "Anthropic",
+    "title": "Strategic Sourcing Business Partner, Life Sciences",
+    "location": "San Francisco, CA; Seattle, WA",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5520359008",
+    "category": "Cool Startups / AI",
+    "role_type": "Other",
+    "first_seen": "2026-12-28T19:53:29.375563+00:00",
     "status": "open"
   }
 }
