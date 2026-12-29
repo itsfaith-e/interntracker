@@ -1,5 +1,28 @@
 [
   {
+    "timestamp": "2026-12-29T18:34:27.012153+00:00",
+    "brands_checked": 246,
+    "new_jobs_found": 2,
+    "errors": [
+      {
+        "brand": "Later",
+        "error": "'NoneType' object has no attribute 'lower'"
+      }
+    ],
+    "new_jobs": [
+      {
+        "brand": "Hasbro",
+        "title": "Contracts Administrator",
+        "url": "https://job-boards.greenhouse.io/hasbro/jobs/4544351009"
+      },
+      {
+        "brand": "Stripe",
+        "title": "Program Manager, Strategic Support",
+        "url": "https://stripe.com/jobs/search?gh_jid=8486682"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-29T10:31:16.435496+00:00",
     "brands_checked": 246,
     "new_jobs_found": 3,
@@ -9710,49 +9733,6 @@
         "brand": "Anthropic",
         "title": "Staff+ Software Engineer, Enterprise Connectivity",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5173120008"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-29T01:36:30.949700+00:00",
-    "brands_checked": 247,
-    "new_jobs_found": 7,
-    "errors": [],
-    "new_jobs": [
-      {
-        "brand": "Reformation",
-        "title": "Global Payroll Director ",
-        "url": "https://job-boards.greenhouse.io/reformation/jobs/8332617"
-      },
-      {
-        "brand": "Reformation",
-        "title": "Operations Associate, Temporary Part-Time - South Coast Plaza",
-        "url": "https://job-boards.greenhouse.io/reformation/jobs/8331682"
-      },
-      {
-        "brand": "Stripe",
-        "title": "Account Executive, Product Sales, Metronome",
-        "url": "https://stripe.com/jobs/search?gh_jid=8154295"
-      },
-      {
-        "brand": "Stripe",
-        "title": "Finance & Strategy Specialist",
-        "url": "https://stripe.com/jobs/search?gh_jid=8287914"
-      },
-      {
-        "brand": "Stripe",
-        "title": "Software Engineer, Fraud System Interventions",
-        "url": "https://stripe.com/jobs/search?gh_jid=8332718"
-      },
-      {
-        "brand": "Stripe",
-        "title": "Software Engineer - Full stack",
-        "url": "https://stripe.com/jobs/search?gh_jid=8332676"
-      },
-      {
-        "brand": "Stripe",
-        "title": "Technical Curriculum Developer, Technical Enablement",
-        "url": "https://stripe.com/jobs/search?gh_jid=8164666"
       }
     ]
   }
