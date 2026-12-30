@@ -45152,7 +45152,7 @@
     "category": "Beauty",
     "role_type": "Other",
     "first_seen": "2026-07-11T13:32:20.517846+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Coty::workingstudentsupplychainmwd": {
     "id": "Coty::workingstudentsupplychainmwd",
@@ -45911,7 +45911,7 @@
     "category": "Travel",
     "role_type": "Other",
     "first_seen": "2026-07-11T16:00:50.088389+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Stripe::8050878": {
     "id": "Stripe::8050878",
@@ -48738,7 +48738,7 @@
     "category": "Beauty",
     "role_type": "Other",
     "first_seen": "2026-07-21T04:23:03.662395+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Hasbro::4322307009": {
     "id": "Hasbro::4322307009",
@@ -49585,7 +49585,7 @@
     "category": "Beauty",
     "role_type": "Other",
     "first_seen": "2026-07-21T19:25:42.520655+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Lucid Motors::5192398007": {
     "id": "Lucid Motors::5192398007",
@@ -56691,7 +56691,7 @@
     "category": "Entertainment",
     "role_type": "Other",
     "first_seen": "2026-08-13T22:44:50.026988+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Letterboxd::associateinvestigatortrustandsafety": {
     "id": "Letterboxd::associateinvestigatortrustandsafety",
@@ -64281,7 +64281,7 @@
     "category": "Cool Startups / AI",
     "role_type": "Other",
     "first_seen": "2026-09-04T23:14:10.032126+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Anthropic::5411318008": {
     "id": "Anthropic::5411318008",
@@ -92441,7 +92441,7 @@
     "category": "Entertainment",
     "role_type": "Other",
     "first_seen": "2026-11-25T09:01:13.971542+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Stripe::8411217": {
     "id": "Stripe::8411217",
@@ -93563,7 +93563,7 @@
     "category": "Beauty",
     "role_type": "Marketing",
     "first_seen": "2026-12-02T12:56:53.915718+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Coty::informationsecurityanditcomplianceintern": {
     "id": "Coty::informationsecurityanditcomplianceintern",
@@ -93574,7 +93574,7 @@
     "category": "Beauty",
     "role_type": "IT & Technical Operations",
     "first_seen": "2026-12-02T12:56:53.915891+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Coty::internbusinessanalyst": {
     "id": "Coty::internbusinessanalyst",
@@ -93585,7 +93585,7 @@
     "category": "Beauty",
     "role_type": "Other",
     "first_seen": "2026-12-02T12:56:53.915987+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Shark Beauty::spring2027hroperationsaiinternneedhamma12012026": {
     "id": "Shark Beauty::spring2027hroperationsaiinternneedhamma12012026",
@@ -96148,7 +96148,7 @@
     "category": "Beauty",
     "role_type": "Other",
     "first_seen": "2026-12-09T15:18:09.545482+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Coty::internsalesdouglasteammwd": {
     "id": "Coty::internsalesdouglasteammwd",
@@ -96159,7 +96159,7 @@
     "category": "Beauty",
     "role_type": "Other",
     "first_seen": "2026-12-09T15:18:09.545636+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Coty::supplychaininternorderprocessing": {
     "id": "Coty::supplychaininternorderprocessing",
@@ -99118,7 +99118,7 @@
     "category": "Fashion Tech",
     "role_type": "Other",
     "first_seen": "2026-12-18T07:04:37.764545+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Kering::balenciagartwdevelopmentinternmarch2027": {
     "id": "Kering::balenciagartwdevelopmentinternmarch2027",
@@ -100559,7 +100559,7 @@
     "category": "Entertainment",
     "role_type": "Other",
     "first_seen": "2026-12-29T10:34:19.261322+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Hasbro::4544351009": {
     "id": "Hasbro::4544351009",
@@ -100592,6 +100592,17 @@
     "category": "Cool Startups",
     "role_type": "Other",
     "first_seen": "2026-12-30T00:14:15.983875+00:00",
+    "status": "open"
+  },
+  "Theory::supportassociategansevoort": {
+    "id": "Theory::supportassociategansevoort",
+    "brand": "Theory",
+    "title": "Support Associate - Gansevoort",
+    "location": "New York",
+    "url": "https://www.linkedin.com/jobs/view/support-associate-gansevoort-at-theory-4507332461?refId=O0BLYDr8hmeZ33Zb2Rh2RA%3D%3D&trackingId=5WVKsFiCRJZu5FSUtiB75A%3D%3D",
+    "category": "Premium Fashion",
+    "role_type": "Other",
+    "first_seen": "2026-12-30T07:01:04.377896+00:00",
     "status": "open"
   }
 }
