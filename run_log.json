@@ -1,5 +1,17 @@
 [
   {
+    "timestamp": "2026-12-30T21:12:42.959690+00:00",
+    "brands_checked": 246,
+    "new_jobs_found": 0,
+    "errors": [
+      {
+        "brand": "Later",
+        "error": "'NoneType' object has no attribute 'lower'"
+      }
+    ],
+    "new_jobs": []
+  },
+  {
     "timestamp": "2026-12-30T14:58:54.855891+00:00",
     "brands_checked": 246,
     "new_jobs_found": 0,
@@ -9539,49 +9551,6 @@
         "brand": "Lucid Motors",
         "title": "Service Technician, San Jose (2nd Shift)",
         "url": "https://lucidmotors.com/careers/search/5193506007?gh_jid=5193506007"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-30T00:10:52.191022+00:00",
-    "brands_checked": 247,
-    "new_jobs_found": 7,
-    "errors": [],
-    "new_jobs": [
-      {
-        "brand": "Stripe",
-        "title": "Account Executive - Commercial Grower",
-        "url": "https://stripe.com/jobs/search?gh_jid=8330791"
-      },
-      {
-        "brand": "Stripe",
-        "title": "Account Executive, Product Sales (Terminal)",
-        "url": "https://stripe.com/jobs/search?gh_jid=8316059"
-      },
-      {
-        "brand": "Stripe",
-        "title": "Account Executive - SMB (Grower)",
-        "url": "https://stripe.com/jobs/search?gh_jid=8330813"
-      },
-      {
-        "brand": "Stripe",
-        "title": "Procurement Contracts Manager ",
-        "url": "https://stripe.com/jobs/search?gh_jid=8329743"
-      },
-      {
-        "brand": "Stripe",
-        "title": "Software Engineer, Payments",
-        "url": "https://stripe.com/jobs/search?gh_jid=8260982"
-      },
-      {
-        "brand": "Anthropic",
-        "title": "Research Scientist, Life Sciences (Large Molecules, Antibody Design) ",
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5467092008"
-      },
-      {
-        "brand": "Anthropic",
-        "title": "Research Scientist, Life Sciences (Large Molecules, Process Development) ",
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5467099008"
       }
     ]
   }
