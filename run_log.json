@@ -1,5 +1,23 @@
 [
   {
+    "timestamp": "2026-12-31T01:50:53.587477+00:00",
+    "brands_checked": 246,
+    "new_jobs_found": 1,
+    "errors": [
+      {
+        "brand": "Later",
+        "error": "'NoneType' object has no attribute 'lower'"
+      }
+    ],
+    "new_jobs": [
+      {
+        "brand": "Robinhood",
+        "title": "Customer Experience Representative, Trump Accounts",
+        "url": "https://boards.greenhouse.io/robinhood/jobs/8522739?t=gh_src=&gh_jid=8522739"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-30T21:12:42.959690+00:00",
     "brands_checked": 246,
     "new_jobs_found": 0,
@@ -9533,24 +9551,6 @@
         "brand": "Anthropic",
         "title": "Customer Success Manager, Beneficial Deployments EMEA",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5462040008"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-30T06:14:59.386351+00:00",
-    "brands_checked": 247,
-    "new_jobs_found": 2,
-    "errors": [],
-    "new_jobs": [
-      {
-        "brand": "Stripe",
-        "title": "Account Executive Platforms, Grower",
-        "url": "https://stripe.com/jobs/search?gh_jid=8330815"
-      },
-      {
-        "brand": "Lucid Motors",
-        "title": "Service Technician, San Jose (2nd Shift)",
-        "url": "https://lucidmotors.com/careers/search/5193506007?gh_jid=5193506007"
       }
     ]
   }
