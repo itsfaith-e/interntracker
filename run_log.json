@@ -1,5 +1,23 @@
 [
   {
+    "timestamp": "2026-12-31T09:00:14.963747+00:00",
+    "brands_checked": 246,
+    "new_jobs_found": 1,
+    "errors": [
+      {
+        "brand": "Later",
+        "error": "'NoneType' object has no attribute 'lower'"
+      }
+    ],
+    "new_jobs": [
+      {
+        "brand": "Kering",
+        "title": "BOUCHERON PR Intern",
+        "url": "https://www.kering.com/en/talent/job-offers/en/talent/job-offers/asia/boucheron-pr-intern/"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-31T01:50:53.587477+00:00",
     "brands_checked": 246,
     "new_jobs_found": 1,
@@ -9498,59 +9516,6 @@
         "brand": "Klaviyo",
         "title": "Associate Growth Specialist, German-Speaker",
         "url": "https://www.klaviyo.com/careers/jobs/8048078003?gh_jid=8048078003"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-30T13:20:55.850911+00:00",
-    "brands_checked": 247,
-    "new_jobs_found": 9,
-    "errors": [],
-    "new_jobs": [
-      {
-        "brand": "Hasbro",
-        "title": "Key Account Manager m/w/d- Commercial Sales",
-        "url": "https://job-boards.greenhouse.io/hasbro/jobs/4363307009"
-      },
-      {
-        "brand": "Stripe",
-        "title": "Marketing Operations Program Manager",
-        "url": "https://stripe.com/jobs/search?gh_jid=8283786"
-      },
-      {
-        "brand": "Stripe",
-        "title": "Motion Designer, Stripe Identity",
-        "url": "https://stripe.com/jobs/search?gh_jid=8265389"
-      },
-      {
-        "brand": "Stripe",
-        "title": "Sales Manager, Platforms - UK",
-        "url": "https://stripe.com/jobs/search?gh_jid=8318694"
-      },
-      {
-        "brand": "Stripe",
-        "title": "Sales Manager, Platforms - UK & Ireland",
-        "url": "https://stripe.com/jobs/search?gh_jid=8289414"
-      },
-      {
-        "brand": "Stripe",
-        "title": "Startup Products Strategy & Operations, Insights & Analytics",
-        "url": "https://stripe.com/jobs/search?gh_jid=8234710"
-      },
-      {
-        "brand": "Stripe",
-        "title": "Startup Products Strategy & Operations, Product Strategy Internal",
-        "url": "https://stripe.com/jobs/search?gh_jid=8248415"
-      },
-      {
-        "brand": "Lucid Motors",
-        "title": "Delivery Associate",
-        "url": "https://lucidmotors.com/careers/search/5278710007?gh_jid=5278710007"
-      },
-      {
-        "brand": "Anthropic",
-        "title": "Customer Success Manager, Beneficial Deployments EMEA",
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5462040008"
       }
     ]
   }

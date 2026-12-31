@@ -43843,7 +43843,7 @@
     "category": "Productivity",
     "role_type": "Other",
     "first_seen": "2026-07-09T09:53:46.613020+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Airbnb::8050663": {
     "id": "Airbnb::8050663",
@@ -45119,7 +45119,7 @@
     "category": "Beauty",
     "role_type": "Ecommerce",
     "first_seen": "2026-07-11T13:32:20.517624+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Coty::realestateintern": {
     "id": "Coty::realestateintern",
@@ -45152,7 +45152,7 @@
     "category": "Beauty",
     "role_type": "Other",
     "first_seen": "2026-07-11T13:32:20.517846+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Coty::workingstudentsupplychainmwd": {
     "id": "Coty::workingstudentsupplychainmwd",
@@ -45460,7 +45460,7 @@
     "category": "Beauty",
     "role_type": "Other",
     "first_seen": "2026-07-11T13:32:20.520299+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Coty::ecommerceintern": {
     "id": "Coty::ecommerceintern",
@@ -79879,7 +79879,7 @@
     "category": "Consumer Tech",
     "role_type": "Software Engineering",
     "first_seen": "2026-10-19T16:54:21.450837+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Apple::aeonmodelingsoftwareintern": {
     "id": "Apple::aeonmodelingsoftwareintern",
@@ -84730,7 +84730,7 @@
     "category": "Beauty",
     "role_type": "Other",
     "first_seen": "2026-11-03T19:13:30.088531+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Shark Beauty::spring2027technicalprojectmanagementcoopjanuarytojuneneedham": {
     "id": "Shark Beauty::spring2027technicalprojectmanagementcoopjanuarytojuneneedham",
@@ -87579,7 +87579,7 @@
     "category": "Consumer Apps",
     "role_type": "Other",
     "first_seen": "2026-11-10T12:17:11.159094+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Stripe::8370799": {
     "id": "Stripe::8370799",
@@ -93013,7 +93013,7 @@
     "category": "Consumer Tech",
     "role_type": "Other",
     "first_seen": "2026-11-27T13:00:44.426512+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Coty::ecommercecommercialintern": {
     "id": "Coty::ecommercecommercialintern",
@@ -100614,6 +100614,17 @@
     "category": "Consumer Apps",
     "role_type": "Other",
     "first_seen": "2026-12-31T01:54:02.235644+00:00",
+    "status": "open"
+  },
+  "Kering::boucheronprintern": {
+    "id": "Kering::boucheronprintern",
+    "brand": "Kering",
+    "title": "BOUCHERON PR Intern",
+    "location": "See posting",
+    "url": "https://www.kering.com/en/talent/job-offers/en/talent/job-offers/asia/boucheron-pr-intern/",
+    "category": "Luxury Fashion",
+    "role_type": "Marketing",
+    "first_seen": "2026-12-31T09:00:17.055486+00:00",
     "status": "open"
   }
 }
