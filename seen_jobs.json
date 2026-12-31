@@ -35560,7 +35560,7 @@
     "category": "Cool Startups",
     "role_type": "Software Engineering",
     "first_seen": "2026-07-01T09:47:35.831611+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Vercel::5656954004": {
     "id": "Vercel::5656954004",
@@ -45911,7 +45911,7 @@
     "category": "Travel",
     "role_type": "Other",
     "first_seen": "2026-07-11T16:00:50.088389+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Stripe::8050878": {
     "id": "Stripe::8050878",
@@ -56691,7 +56691,7 @@
     "category": "Entertainment",
     "role_type": "Other",
     "first_seen": "2026-08-13T22:44:50.026988+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Letterboxd::associateinvestigatortrustandsafety": {
     "id": "Letterboxd::associateinvestigatortrustandsafety",
@@ -65799,7 +65799,7 @@
     "category": "Beauty",
     "role_type": "Other",
     "first_seen": "2026-09-10T19:06:23.863395+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Stripe::8126984": {
     "id": "Stripe::8126984",
@@ -82640,7 +82640,7 @@
     "category": "Consumer Apps",
     "role_type": "Other",
     "first_seen": "2026-10-27T20:31:35.137879+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Robinhood::8162450": {
     "id": "Robinhood::8162450",
@@ -82651,7 +82651,7 @@
     "category": "Consumer Apps",
     "role_type": "Other",
     "first_seen": "2026-10-27T20:31:35.147341+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Anthropic::5464894008": {
     "id": "Anthropic::5464894008",
@@ -92441,7 +92441,7 @@
     "category": "Entertainment",
     "role_type": "Other",
     "first_seen": "2026-11-25T09:01:13.971542+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Stripe::8411217": {
     "id": "Stripe::8411217",
@@ -100559,7 +100559,7 @@
     "category": "Entertainment",
     "role_type": "Other",
     "first_seen": "2026-12-29T10:34:19.261322+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Hasbro::4544351009": {
     "id": "Hasbro::4544351009",
@@ -100625,6 +100625,17 @@
     "category": "Luxury Fashion",
     "role_type": "Marketing",
     "first_seen": "2026-12-31T09:00:17.055486+00:00",
+    "status": "open"
+  },
+  "Anthropic::5514304008": {
+    "id": "Anthropic::5514304008",
+    "brand": "Anthropic",
+    "title": "SOX Lead, Technical Accounting",
+    "location": "San Francisco, CA",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514304008",
+    "category": "Cool Startups / AI",
+    "role_type": "Other",
+    "first_seen": "2026-12-31T22:50:25.512390+00:00",
     "status": "open"
   }
 }
