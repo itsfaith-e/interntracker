@@ -45240,7 +45240,7 @@
     "category": "Beauty",
     "role_type": "Marketing",
     "first_seen": "2026-07-11T13:32:20.518535+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Coty::merchandisingintern": {
     "id": "Coty::merchandisingintern",
@@ -45471,7 +45471,7 @@
     "category": "Beauty",
     "role_type": "Ecommerce",
     "first_seen": "2026-07-11T13:32:20.520369+00:00",
-    "status": "open"
+    "status": "removed"
   },
   "Coty::procurementinternshipmarketing": {
     "id": "Coty::procurementinternshipmarketing",
@@ -45911,7 +45911,7 @@
     "category": "Travel",
     "role_type": "Other",
     "first_seen": "2026-07-11T16:00:50.088389+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Stripe::8050878": {
     "id": "Stripe::8050878",
@@ -56691,7 +56691,7 @@
     "category": "Entertainment",
     "role_type": "Other",
     "first_seen": "2026-08-13T22:44:50.026988+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Letterboxd::associateinvestigatortrustandsafety": {
     "id": "Letterboxd::associateinvestigatortrustandsafety",
@@ -92441,7 +92441,7 @@
     "category": "Entertainment",
     "role_type": "Other",
     "first_seen": "2026-11-25T09:01:13.971542+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Stripe::8411217": {
     "id": "Stripe::8411217",
@@ -94542,7 +94542,7 @@
     "category": "Beauty",
     "role_type": "Other",
     "first_seen": "2026-12-04T17:47:04.857689+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Coty::retailmediainternmwd": {
     "id": "Coty::retailmediainternmwd",
@@ -94553,7 +94553,7 @@
     "category": "Beauty",
     "role_type": "Other",
     "first_seen": "2026-12-04T17:47:04.857754+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Airbnb::8444340": {
     "id": "Airbnb::8444340",
@@ -100559,7 +100559,7 @@
     "category": "Entertainment",
     "role_type": "Other",
     "first_seen": "2026-12-29T10:34:19.261322+00:00",
-    "status": "removed"
+    "status": "open"
   },
   "Hasbro::4544351009": {
     "id": "Hasbro::4544351009",

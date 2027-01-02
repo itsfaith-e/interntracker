@@ -1,5 +1,17 @@
 [
   {
+    "timestamp": "2027-01-02T08:17:47.485670+00:00",
+    "brands_checked": 246,
+    "new_jobs_found": 0,
+    "errors": [
+      {
+        "brand": "Later",
+        "error": "'NoneType' object has no attribute 'lower'"
+      }
+    ],
+    "new_jobs": []
+  },
+  {
     "timestamp": "2027-01-02T01:27:06.461355+00:00",
     "brands_checked": 246,
     "new_jobs_found": 0,
@@ -9371,13 +9383,6 @@
   },
   {
     "timestamp": "2026-11-01T01:55:39.907292+00:00",
-    "brands_checked": 247,
-    "new_jobs_found": 0,
-    "errors": [],
-    "new_jobs": []
-  },
-  {
-    "timestamp": "2026-10-31T22:44:45.704210+00:00",
     "brands_checked": 247,
     "new_jobs_found": 0,
     "errors": [],
