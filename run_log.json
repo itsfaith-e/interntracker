@@ -1,5 +1,17 @@
 [
   {
+    "timestamp": "2027-01-02T01:27:06.461355+00:00",
+    "brands_checked": 246,
+    "new_jobs_found": 0,
+    "errors": [
+      {
+        "brand": "Later",
+        "error": "'NoneType' object has no attribute 'lower'"
+      }
+    ],
+    "new_jobs": []
+  },
+  {
     "timestamp": "2027-01-01T20:16:05.275531+00:00",
     "brands_checked": 246,
     "new_jobs_found": 0,
@@ -9370,23 +9382,5 @@
     "new_jobs_found": 0,
     "errors": [],
     "new_jobs": []
-  },
-  {
-    "timestamp": "2026-10-31T19:27:43.843792+00:00",
-    "brands_checked": 247,
-    "new_jobs_found": 2,
-    "errors": [],
-    "new_jobs": [
-      {
-        "brand": "Disney",
-        "title": "Production Support Associate IESPNBristol,  ConnecticutOct. 30, 2026",
-        "url": "https://www.disneycareers.com/en/search-jobs/?orgIds=391&alcpm=6252001&ascf=%5b%7b%22Key%22%3a%22custom_fields.ProgramType%22%2c%22Value%22%3a%22Internship%22%7d%5d/en/job/bristol/production-support-associate-i/391/102653611520"
-      },
-      {
-        "brand": "Disney",
-        "title": "Production Support Associate IIESPNBristol,  ConnecticutOct. 30, 2026",
-        "url": "https://www.disneycareers.com/en/search-jobs/?orgIds=391&alcpm=6252001&ascf=%5b%7b%22Key%22%3a%22custom_fields.ProgramType%22%2c%22Value%22%3a%22Internship%22%7d%5d/en/job/bristol/production-support-associate-ii/391/102653609632"
-      }
-    ]
   }
 ]
